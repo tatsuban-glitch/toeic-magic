@@ -1,0 +1,14 @@
+# 英語と魔法の物語
+
+TOEIC 500点レベルの単語・文法を、RPG風のバトルで学ぶブラウザゲームです。
+
+AI駆動開発（Claude Code）の実践として、企画から振り返りまでを工程ごとに進めます。
+
+## ドキュメント
+
+| 工程 | ファイル |
+| --- | --- |
+| 企画 | [docs/01-project-plan.md](docs/01-project-plan.md) |
+| 運用ルール | [docs/00-dev-rules.md](docs/00-dev-rules.md) |
+| 要件定義 | docs/02-requirements.md（W2で作成） |
+| 設計 | docs/03-design.md（W3で作成） |
