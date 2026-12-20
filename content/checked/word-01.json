@@ -4,12 +4,7 @@
     "type": "word",
     "prompt": "deadline",
     "level": 500,
-    "choices": [
-      "予算",
-      "締め切り",
-      "会議室",
-      "出張"
-    ],
+    "choices": ["予算", "締め切り", "会議室", "出張"],
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
@@ -29,12 +24,7 @@
     "type": "word",
     "prompt": "refund",
     "level": 500,
-    "choices": [
-      "割引",
-      "請求",
-      "返金",
-      "送料"
-    ],
+    "choices": ["割引", "請求", "返金", "送料"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",
@@ -54,12 +44,7 @@
     "type": "word",
     "prompt": "receipt",
     "level": 500,
-    "choices": [
-      "領収書",
-      "注文書",
-      "招待状",
-      "名刺"
-    ],
+    "choices": ["領収書", "注文書", "招待状", "名刺"],
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
@@ -79,12 +64,7 @@
     "type": "word",
     "prompt": "department",
     "level": 500,
-    "choices": [
-      "支店",
-      "工場",
-      "取引先",
-      "部署"
-    ],
+    "choices": ["支店", "工場", "取引先", "部署"],
     "answer": 3,
     "quality": {
       "generatedBy": "claude",
@@ -104,12 +84,7 @@
     "type": "word",
     "prompt": "attend",
     "level": 500,
-    "choices": [
-      "欠席する",
-      "出席する",
-      "主催する",
-      "延期する"
-    ],
+    "choices": ["欠席する", "出席する", "主催する", "延期する"],
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
@@ -129,12 +104,7 @@
     "type": "word",
     "prompt": "submit",
     "level": 500,
-    "choices": [
-      "受け取る",
-      "修正する",
-      "提出する",
-      "印刷する"
-    ],
+    "choices": ["受け取る", "修正する", "提出する", "印刷する"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",
@@ -154,12 +124,7 @@
     "type": "word",
     "prompt": "confirm",
     "level": 500,
-    "choices": [
-      "確認する",
-      "変更する",
-      "断る",
-      "要求する"
-    ],
+    "choices": ["確認する", "変更する", "断る", "要求する"],
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
@@ -179,12 +144,7 @@
     "type": "word",
     "prompt": "reserve",
     "level": 500,
-    "choices": [
-      "支払う",
-      "取り消す",
-      "案内する",
-      "予約する"
-    ],
+    "choices": ["支払う", "取り消す", "案内する", "予約する"],
     "answer": 3,
     "quality": {
       "generatedBy": "claude",
@@ -204,12 +164,7 @@
     "type": "word",
     "prompt": "estimate",
     "level": 500,
-    "choices": [
-      "見積もり",
-      "請求書",
-      "報告書",
-      "領収書"
-    ],
+    "choices": ["見積もり", "請求書", "報告書", "領収書"],
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
@@ -229,12 +184,7 @@
     "type": "word",
     "prompt": "colleague",
     "level": 500,
-    "choices": [
-      "顧客",
-      "同僚",
-      "上司",
-      "競合他社"
-    ],
+    "choices": ["顧客", "同僚", "上司", "競合他社"],
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
@@ -254,12 +204,7 @@
     "type": "word",
     "prompt": "purchase",
     "level": 500,
-    "choices": [
-      "販売する",
-      "交換する",
-      "購入する",
-      "返品する"
-    ],
+    "choices": ["販売する", "交換する", "購入する", "返品する"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",
@@ -279,12 +224,7 @@
     "type": "word",
     "prompt": "deliver",
     "level": 500,
-    "choices": [
-      "保管する",
-      "注文する",
-      "梱包する",
-      "配達する"
-    ],
+    "choices": ["保管する", "注文する", "梱包する", "配達する"],
     "answer": 3,
     "quality": {
       "generatedBy": "claude",
@@ -304,12 +244,7 @@
     "type": "word",
     "prompt": "inventory",
     "level": 500,
-    "choices": [
-      "在庫",
-      "売上",
-      "利益",
-      "出荷"
-    ],
+    "choices": ["在庫", "売上", "利益", "出荷"],
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
@@ -329,12 +264,7 @@
     "type": "word",
     "prompt": "applicant",
     "level": 500,
-    "choices": [
-      "面接官",
-      "応募者",
-      "従業員",
-      "経営者"
-    ],
+    "choices": ["面接官", "応募者", "従業員", "経営者"],
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
@@ -354,12 +284,7 @@
     "type": "word",
     "prompt": "recommend",
     "level": 500,
-    "choices": [
-      "禁止する",
-      "比較する",
-      "勧める",
-      "説明する"
-    ],
+    "choices": ["禁止する", "比較する", "勧める", "説明する"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",
@@ -379,12 +304,7 @@
     "type": "word",
     "prompt": "extend",
     "level": 500,
-    "choices": [
-      "短縮する",
-      "締め切る",
-      "中止する",
-      "延長する"
-    ],
+    "choices": ["短縮する", "締め切る", "中止する", "延長する"],
     "answer": 3,
     "quality": {
       "generatedBy": "claude",
@@ -404,12 +324,7 @@
     "type": "word",
     "prompt": "budget",
     "level": 500,
-    "choices": [
-      "予算",
-      "給料",
-      "税金",
-      "借金"
-    ],
+    "choices": ["予算", "給料", "税金", "借金"],
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
@@ -429,12 +344,7 @@
     "type": "word",
     "prompt": "equipment",
     "level": 500,
-    "choices": [
-      "建物",
-      "設備",
-      "材料",
-      "書類"
-    ],
+    "choices": ["建物", "設備", "材料", "書類"],
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
@@ -454,12 +364,7 @@
     "type": "word",
     "prompt": "annual",
     "level": 500,
-    "choices": [
-      "毎週の",
-      "毎月の",
-      "年1回の",
-      "臨時の"
-    ],
+    "choices": ["毎週の", "毎月の", "年1回の", "臨時の"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",
@@ -479,12 +384,7 @@
     "type": "word",
     "prompt": "require",
     "level": 500,
-    "choices": [
-      "提供する",
-      "許可する",
-      "省略する",
-      "必要とする"
-    ],
+    "choices": ["提供する", "許可する", "省略する", "必要とする"],
     "answer": 3,
     "quality": {
       "generatedBy": "claude",

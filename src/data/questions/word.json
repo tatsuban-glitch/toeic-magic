@@ -2,61 +2,461 @@
   {
     "id": "w-0001",
     "type": "word",
-    "level": 500,
     "prompt": "postpone",
+    "level": 500,
     "choices": ["延期する", "提案する", "準備する", "取り消す"],
     "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    },
     "explanation": {
       "partOfSpeech": "動詞",
       "example": {
         "en": "The meeting was postponed until Friday.",
         "ja": "会議は金曜日まで延期された。"
       }
-    },
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": false,
-      "humanReviewed": false
     }
   },
   {
     "id": "w-0002",
     "type": "word",
-    "level": 500,
     "prompt": "invoice",
+    "level": 500,
     "choices": ["請求書", "契約書", "履歴書", "時刻表"],
     "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    },
     "explanation": {
       "partOfSpeech": "名詞",
       "example": {
         "en": "Please send the invoice by the end of the month.",
         "ja": "月末までに請求書を送ってください。"
       }
-    },
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": false,
-      "humanReviewed": false
     }
   },
   {
     "id": "w-0003",
     "type": "word",
-    "level": 500,
     "prompt": "available",
+    "level": 500,
     "choices": ["必要な", "利用できる", "高価な", "重要な"],
     "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    },
     "explanation": {
       "partOfSpeech": "形容詞",
       "example": {
         "en": "The conference room is available this afternoon.",
         "ja": "会議室は今日の午後、空いています。"
       }
-    },
+    }
+  },
+  {
+    "id": "w-0004",
+    "type": "word",
+    "prompt": "deadline",
+    "level": 500,
+    "choices": ["予算", "締め切り", "会議室", "出張"],
+    "answer": 1,
     "quality": {
       "generatedBy": "claude",
-      "crossChecked": false,
+      "crossChecked": true,
       "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The deadline for the report is next Monday.",
+        "ja": "報告書の締め切りは来週の月曜日だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0005",
+    "type": "word",
+    "prompt": "refund",
+    "level": 500,
+    "choices": ["割引", "請求", "返金", "送料"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The customer asked for a full refund.",
+        "ja": "その客は全額の返金を求めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0006",
+    "type": "word",
+    "prompt": "receipt",
+    "level": 500,
+    "choices": ["領収書", "注文書", "招待状", "名刺"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": true
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please keep your receipt in case you need to return the item.",
+        "ja": "商品を返品する場合に備えて、領収書を保管してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0007",
+    "type": "word",
+    "prompt": "department",
+    "level": 500,
+    "choices": ["支店", "工場", "取引先", "部署"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She works in the sales department.",
+        "ja": "彼女は営業部で働いている。"
+      }
+    }
+  },
+  {
+    "id": "w-0008",
+    "type": "word",
+    "prompt": "attend",
+    "level": 500,
+    "choices": ["欠席する", "出席する", "主催する", "延期する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "All employees are expected to attend the meeting.",
+        "ja": "全従業員が会議に出席することになっている。"
+      }
+    }
+  },
+  {
+    "id": "w-0009",
+    "type": "word",
+    "prompt": "submit",
+    "level": 500,
+    "choices": ["受け取る", "修正する", "提出する", "印刷する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please submit your application by May 31.",
+        "ja": "5月31日までに申込書を提出してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0010",
+    "type": "word",
+    "prompt": "confirm",
+    "level": 500,
+    "choices": ["確認する", "変更する", "断る", "要求する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I'm calling to confirm my reservation.",
+        "ja": "予約の確認のためにお電話しています。"
+      }
+    }
+  },
+  {
+    "id": "w-0011",
+    "type": "word",
+    "prompt": "reserve",
+    "level": 500,
+    "choices": ["支払う", "取り消す", "案内する", "予約する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I'd like to reserve a table for four.",
+        "ja": "4人分の席を予約したいのですが。"
+      }
+    }
+  },
+  {
+    "id": "w-0012",
+    "type": "word",
+    "prompt": "estimate",
+    "level": 500,
+    "choices": ["見積もり", "請求書", "報告書", "領収書"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": true
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company sent us an estimate for the repair work.",
+        "ja": "その会社は修理作業の見積もりを送ってきた。"
+      }
+    }
+  },
+  {
+    "id": "w-0013",
+    "type": "word",
+    "prompt": "colleague",
+    "level": 500,
+    "choices": ["顧客", "同僚", "上司", "競合他社"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "I had lunch with a colleague from the marketing team.",
+        "ja": "マーケティングチームの同僚と昼食をとった。"
+      }
+    }
+  },
+  {
+    "id": "w-0014",
+    "type": "word",
+    "prompt": "purchase",
+    "level": 500,
+    "choices": ["販売する", "交換する", "購入する", "返品する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "You can purchase tickets online.",
+        "ja": "チケットはオンラインで購入できる。"
+      }
+    }
+  },
+  {
+    "id": "w-0015",
+    "type": "word",
+    "prompt": "deliver",
+    "level": 500,
+    "choices": ["保管する", "注文する", "梱包する", "配達する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The package will be delivered tomorrow morning.",
+        "ja": "荷物は明日の朝に配達される。"
+      }
+    }
+  },
+  {
+    "id": "w-0016",
+    "type": "word",
+    "prompt": "inventory",
+    "level": 500,
+    "choices": ["在庫", "売上", "利益", "出荷"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We need to check the inventory before placing a new order.",
+        "ja": "新しく注文する前に、在庫を確認する必要がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0017",
+    "type": "word",
+    "prompt": "applicant",
+    "level": 500,
+    "choices": ["面接官", "応募者", "従業員", "経営者"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Each applicant will be interviewed next week.",
+        "ja": "各応募者は来週面接を受ける。"
+      }
+    }
+  },
+  {
+    "id": "w-0018",
+    "type": "word",
+    "prompt": "recommend",
+    "level": 500,
+    "choices": ["禁止する", "比較する", "勧める", "説明する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I highly recommend this restaurant.",
+        "ja": "このレストランを強くお勧めします。"
+      }
+    }
+  },
+  {
+    "id": "w-0019",
+    "type": "word",
+    "prompt": "extend",
+    "level": 500,
+    "choices": ["短縮する", "締め切る", "中止する", "延長する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The store extended its business hours.",
+        "ja": "その店は営業時間を延長した。"
+      }
+    }
+  },
+  {
+    "id": "w-0020",
+    "type": "word",
+    "prompt": "budget",
+    "level": 500,
+    "choices": ["予算", "給料", "税金", "借金"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The project was completed within budget.",
+        "ja": "その事業は予算内で完了した。"
+      }
+    }
+  },
+  {
+    "id": "w-0021",
+    "type": "word",
+    "prompt": "equipment",
+    "level": 500,
+    "choices": ["建物", "設備", "材料", "書類"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The office equipment will be replaced next month.",
+        "ja": "事務所の設備は来月入れ替えられる。"
+      }
+    }
+  },
+  {
+    "id": "w-0022",
+    "type": "word",
+    "prompt": "annual",
+    "level": 500,
+    "choices": ["毎週の", "毎月の", "年1回の", "臨時の"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The annual meeting is held in April.",
+        "ja": "年次総会は4月に開かれる。"
+      }
+    }
+  },
+  {
+    "id": "w-0023",
+    "type": "word",
+    "prompt": "require",
+    "level": 500,
+    "choices": ["提供する", "許可する", "省略する", "必要とする"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "This job requires experience in sales.",
+        "ja": "この仕事には営業の経験が必要だ。"
+      }
     }
   }
 ]
