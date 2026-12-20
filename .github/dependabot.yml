@@ -1,0 +1,30 @@
+version: 2
+updates:
+  # npmの依存パッケージ
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: saturday
+      time: '09:00'
+      timezone: Asia/Tokyo
+    open-pull-requests-limit: 5
+    labels: ['種類:機能', '優先度:低']
+    commit-message:
+      prefix: chore
+    groups:
+      # マイナー・パッチ更新は1つのPRにまとめる（PRの数を抑える）
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  # GitHub Actionsのアクション
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: saturday
+      time: '09:00'
+      timezone: Asia/Tokyo
+    labels: ['種類:機能', '優先度:低']
+    commit-message:
+      prefix: ci
