@@ -29,4 +29,5 @@ npm test          # 単体テスト（Vitest）
 npm run build     # 本番用にビルドする
 npm run format    # コードを整形する（Prettier）
 npm run questions:validate  # 問題データを検証する
+npm run questions:crosscheck -- <ファイル>  # Gemini APIでクロスチェックする（.env にキーが必要）
 ```

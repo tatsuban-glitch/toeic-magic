@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# APIキー（自分のPCにだけ置く）
+.env
+.env.*
+!.env.example
