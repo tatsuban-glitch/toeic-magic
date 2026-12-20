@@ -1,0 +1,36 @@
+[
+  {
+    "id": "g-0001",
+    "type": "grammar",
+    "level": 500,
+    "prompt": "The report must be submitted _____ Friday.",
+    "choices": ["by", "until", "since", "during"],
+    "answer": 0,
+    "explanation": {
+      "point": "期限の「〜までに」は by を使う。until は「〜までずっと」と状態や動作が続くことを表す。",
+      "translation": "報告書は金曜日までに提出しなければならない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0002",
+    "type": "grammar",
+    "level": 500,
+    "prompt": "Ms. Tanaka has worked at the company _____ 2015.",
+    "choices": ["for", "during", "since", "ago"],
+    "answer": 2,
+    "explanation": {
+      "point": "現在完了形で「〜以来」と起点を表すときは since を使う。for は期間の長さ（for ten years）に使う。",
+      "translation": "田中さんは2015年からその会社で働いている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

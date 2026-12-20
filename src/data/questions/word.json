@@ -1,0 +1,62 @@
+[
+  {
+    "id": "w-0001",
+    "type": "word",
+    "level": 500,
+    "prompt": "postpone",
+    "choices": ["延期する", "提案する", "準備する", "取り消す"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The meeting was postponed until Friday.",
+        "ja": "会議は金曜日まで延期された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0002",
+    "type": "word",
+    "level": 500,
+    "prompt": "invoice",
+    "choices": ["請求書", "契約書", "履歴書", "時刻表"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please send the invoice by the end of the month.",
+        "ja": "月末までに請求書を送ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0003",
+    "type": "word",
+    "level": 500,
+    "prompt": "available",
+    "choices": ["必要な", "利用できる", "高価な", "重要な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The conference room is available this afternoon.",
+        "ja": "会議室は今日の午後、空いています。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
