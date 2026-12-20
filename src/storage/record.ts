@@ -1,0 +1,121 @@
+/**
+ * 学習記録（R-05）。ブラウザのlocalStorageだけに保存し、外部には送らない。
+ * 形式は docs/03-design.md の「学習記録データ」のとおり。
+ */
+import { z } from 'zod'
+import type { BattleMode } from '../domain/battle.ts'
+
+export const STORAGE_KEY = 'toeic-magic:v1'
+/** 保存する回答の上限。超えたら古いものから消す（localStorageの容量対策） */
+export const MAX_ANSWERS = 5000
+
+const RecordedAnswerSchema = z.object({
+  questionId: z.string(),
+  correct: z.boolean(),
+  at: z.string(),
+})
+
+const LearningRecordSchema = z.object({
+  version: z.literal(1),
+  answers: z.array(RecordedAnswerSchema),
+  wrongIds: z.array(z.string()),
+})
+
+export type RecordedAnswer = z.infer<typeof RecordedAnswerSchema>
+export type LearningRecord = z.infer<typeof LearningRecordSchema>
+
+export function emptyRecord(): LearningRecord {
+  return { version: 1, answers: [], wrongIds: [] }
+}
+
+/** 保存された文字列を記録に戻す。ない・壊れている・形式が違うときは空の記録にする */
+export function parseRecord(raw: string | null): LearningRecord {
+  if (raw === null) return emptyRecord()
+  try {
+    const result = LearningRecordSchema.safeParse(JSON.parse(raw))
+    return result.success ? result.data : emptyRecord()
+  } catch {
+    return emptyRecord()
+  }
+}
+
+/** 記録を読む。localStorageが使えない環境でも止まらない */
+export function loadRecord(storage: Storage = localStorage): LearningRecord {
+  try {
+    return parseRecord(storage.getItem(STORAGE_KEY))
+  } catch {
+    return emptyRecord()
+  }
+}
+
+/** 記録を保存する。保存できなくても（容量超過、使用禁止の設定など）アプリは止めない */
+export function saveRecord(
+  record: LearningRecord,
+  storage: Storage = localStorage,
+): boolean {
+  try {
+    storage.setItem(STORAGE_KEY, JSON.stringify(record))
+    return true
+  } catch {
+    return false
+  }
+}
+
+export function clearRecord(storage: Storage = localStorage): void {
+  try {
+    storage.removeItem(STORAGE_KEY)
+  } catch {
+    // 消せない環境では何もしない
+  }
+}
+
+/**
+ * 回答を1件足した、新しい記録を返す。
+ * - 間違えた問題は「間違えた問題」の一覧に入れる（重複はさせない）
+ * - 復習モードで正解した問題は一覧から外す（要件の決定事項3）
+ */
+export function addAnswer(
+  record: LearningRecord,
+  answer: RecordedAnswer,
+  mode: BattleMode,
+): LearningRecord {
+  const answers = [...record.answers, answer].slice(-MAX_ANSWERS)
+  let wrongIds = record.wrongIds
+  if (!answer.correct && !wrongIds.includes(answer.questionId)) {
+    wrongIds = [...wrongIds, answer.questionId]
+  } else if (answer.correct && mode === 'review') {
+    wrongIds = wrongIds.filter((id) => id !== answer.questionId)
+  }
+  return { ...record, answers, wrongIds }
+}
+
+export type TypeStats = {
+  answered: number
+  correct: number
+  /** 正答率（0〜1）。回答が0件なら0 */
+  accuracy: number
+}
+
+export type RecordSummary = {
+  word: TypeStats
+  grammar: TypeStats
+  wrongCount: number
+}
+
+function stats(answers: readonly RecordedAnswer[]): TypeStats {
+  const correct = answers.filter((a) => a.correct).length
+  return {
+    answered: answers.length,
+    correct,
+    accuracy: answers.length === 0 ? 0 : correct / answers.length,
+  }
+}
+
+/** 単語・文法別の回答数と正答率、間違えた問題の件数を集計する。種類はIDの頭文字（w-／g-）で見分ける */
+export function summarizeRecord(record: LearningRecord): RecordSummary {
+  return {
+    word: stats(record.answers.filter((a) => a.questionId.startsWith('w-'))),
+    grammar: stats(record.answers.filter((a) => a.questionId.startsWith('g-'))),
+    wrongCount: record.wrongIds.length,
+  }
+}
