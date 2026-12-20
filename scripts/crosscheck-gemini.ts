@@ -36,7 +36,12 @@ writeText(promptFile, prompt)
 
 console.log(`${questions.length}問を ${config.model} に解かせている…`)
 try {
-  const answer = await askGemini(prompt, config)
+  const answer = await askGemini(prompt, config, {
+    onRetry: (status, waitMs) =>
+      console.warn(
+        `Geminiが一時的なエラー（${status}）を返した。${waitMs / 1000}秒後に再試行する`,
+      ),
+  })
   writeText(answersFile, answer.endsWith('\n') ? answer : `${answer}\n`)
 } catch (error) {
   console.error((error as Error).message)

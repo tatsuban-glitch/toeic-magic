@@ -1,5 +1,10 @@
 import { describe, expect, it, vi } from 'vitest'
-import { DEFAULT_MODEL, askGemini, readGeminiConfig } from './gemini.ts'
+import {
+  DEFAULT_MODEL,
+  RETRY_DELAYS,
+  askGemini,
+  readGeminiConfig,
+} from './gemini.ts'
 
 describe('readGeminiConfig', () => {
   it('キーがなければエラーにする', () => {
@@ -24,6 +29,8 @@ function jsonResponse(body: unknown, status = 200): Response {
   return new Response(JSON.stringify(body), { status })
 }
 
+const sleep = async () => {}
+
 describe('askGemini', () => {
   it('キーをヘッダーで送り、回答の文章をつなげて返す', async () => {
     const fetchFn = vi.fn<typeof fetch>().mockResolvedValue(
@@ -33,7 +40,7 @@ describe('askGemini', () => {
         ],
       }),
     )
-    await expect(askGemini('問題', config, fetchFn)).resolves.toBe(
+    await expect(askGemini('問題', config, { fetchFn, sleep })).resolves.toBe(
       '1: A\n2: C\n',
     )
 
@@ -50,15 +57,58 @@ describe('askGemini', () => {
     const fetchFn = vi
       .fn<typeof fetch>()
       .mockResolvedValue(new Response('quota exceeded', { status: 429 }))
-    await expect(askGemini('問題', config, fetchFn)).rejects.toThrow('429')
+    await expect(askGemini('問題', config, { fetchFn, sleep })).rejects.toThrow(
+      '429',
+    )
   })
 
   it('回答の文章がなければエラーにする', async () => {
     const fetchFn = vi
       .fn<typeof fetch>()
       .mockResolvedValue(jsonResponse({ candidates: [] }))
-    await expect(askGemini('問題', config, fetchFn)).rejects.toThrow(
+    await expect(askGemini('問題', config, { fetchFn, sleep })).rejects.toThrow(
       '回答の文章がなかった',
     )
+  })
+
+  it('混雑のエラーなら、時間を空けて再試行する', async () => {
+    const fetchFn = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(new Response('busy', { status: 503 }))
+      .mockResolvedValueOnce(new Response('busy', { status: 429 }))
+      .mockResolvedValue(
+        jsonResponse({
+          candidates: [{ content: { parts: [{ text: '1: A' }] } }],
+        }),
+      )
+    const waits: number[] = []
+    const result = await askGemini('問題', config, {
+      fetchFn,
+      sleep: async (ms) => {
+        waits.push(ms)
+      },
+    })
+    expect(result).toBe('1: A')
+    expect(waits).toEqual(RETRY_DELAYS.slice(0, 2))
+  })
+
+  it('再試行しても混雑が続けば、エラーにする', async () => {
+    const fetchFn = vi
+      .fn<typeof fetch>()
+      .mockImplementation(async () => new Response('busy', { status: 503 }))
+    await expect(askGemini('問題', config, { fetchFn, sleep })).rejects.toThrow(
+      '503',
+    )
+    expect(fetchFn).toHaveBeenCalledTimes(RETRY_DELAYS.length + 1)
+  })
+
+  it('キーの誤りなどは再試行しない', async () => {
+    const fetchFn = vi
+      .fn<typeof fetch>()
+      .mockResolvedValue(new Response('bad key', { status: 400 }))
+    await expect(askGemini('問題', config, { fetchFn, sleep })).rejects.toThrow(
+      '400',
+    )
+    expect(fetchFn).toHaveBeenCalledTimes(1)
   })
 })

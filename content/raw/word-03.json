@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0044",
+    "type": "word",
+    "level": 500,
+    "prompt": "apply",
+    "choices": ["申し込む", "断る", "辞める", "招待する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Many people applied for the job.",
+        "ja": "多くの人がその仕事に申し込んだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0045",
+    "type": "word",
+    "level": 500,
+    "prompt": "cancel",
+    "choices": ["予約する", "取り消す", "延長する", "確認する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The flight was canceled because of the storm.",
+        "ja": "嵐のため、その便は取り消された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0046",
+    "type": "word",
+    "level": 500,
+    "prompt": "inquire",
+    "choices": ["返事をする", "問い合わせる", "報告する", "承認する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I am writing to inquire about your services.",
+        "ja": "御社のサービスについて問い合わせるためにご連絡しています。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0047",
+    "type": "word",
+    "level": 500,
+    "prompt": "approve",
+    "choices": ["却下する", "提案する", "承認する", "検討する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The manager approved the new plan.",
+        "ja": "部長は新しい計画を承認した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0048",
+    "type": "word",
+    "level": 500,
+    "prompt": "notify",
+    "choices": ["知らせる", "隠す", "忘れる", "待つ"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please notify us of any change of address.",
+        "ja": "住所が変わったときはお知らせください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0049",
+    "type": "word",
+    "level": 500,
+    "prompt": "install",
+    "choices": ["撤去する", "修理する", "点検する", "設置する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "New air conditioners will be installed next week.",
+        "ja": "新しいエアコンが来週設置される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0050",
+    "type": "word",
+    "level": 500,
+    "prompt": "launch",
+    "choices": ["発売する", "回収する", "製造する", "値下げする"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company will launch a new smartphone in May.",
+        "ja": "その会社は5月に新しいスマートフォンを発売する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0051",
+    "type": "word",
+    "level": 500,
+    "prompt": "assign",
+    "choices": ["割り当てる", "引き受ける", "断る", "終える"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The manager assigned the task to Ms. Lee.",
+        "ja": "部長はその仕事をリーさんに割り当てた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0052",
+    "type": "word",
+    "level": 500,
+    "prompt": "fee",
+    "choices": ["給料", "利益", "料金", "寄付"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There is no fee for using the parking lot.",
+        "ja": "駐車場の利用に料金はかからない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0053",
+    "type": "word",
+    "level": 500,
+    "prompt": "branch",
+    "choices": ["本社", "支店", "工場", "倉庫"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The bank opened a new branch downtown.",
+        "ja": "その銀行は中心街に新しい支店を開いた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0054",
+    "type": "word",
+    "level": 500,
+    "prompt": "shipment",
+    "choices": ["返品", "注文", "在庫", "発送品"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The shipment will arrive on Tuesday.",
+        "ja": "発送品は火曜日に届く。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0055",
+    "type": "word",
+    "level": 500,
+    "prompt": "survey",
+    "choices": ["広告", "講演", "契約", "調査"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We conducted a survey of our customers.",
+        "ja": "私たちは顧客の調査を行った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0056",
+    "type": "word",
+    "level": 500,
+    "prompt": "contract",
+    "choices": ["請求", "見積もり", "契約", "報告"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Both companies signed the contract yesterday.",
+        "ja": "両社は昨日、契約に署名した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0057",
+    "type": "word",
+    "level": 500,
+    "prompt": "supervisor",
+    "choices": ["部下", "新入社員", "顧客", "上司"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please ask your supervisor for permission.",
+        "ja": "上司に許可を求めてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0058",
+    "type": "word",
+    "level": 500,
+    "prompt": "facility",
+    "choices": ["制度", "施設", "商品", "資金"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The sports facility is open to all employees.",
+        "ja": "そのスポーツ施設は全従業員が利用できる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0059",
+    "type": "word",
+    "level": 500,
+    "prompt": "revenue",
+    "choices": ["支出", "負債", "損失", "収益"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company's revenue increased by 10 percent.",
+        "ja": "その会社の収益は10パーセント増えた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0060",
+    "type": "word",
+    "level": 500,
+    "prompt": "profit",
+    "choices": ["利益", "損失", "費用", "借金"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The store made a large profit last month.",
+        "ja": "その店は先月大きな利益を上げた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0061",
+    "type": "word",
+    "level": 500,
+    "prompt": "convenient",
+    "choices": ["不便な", "高価な", "便利な", "退屈な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The hotel is in a convenient location.",
+        "ja": "そのホテルは便利な場所にある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0062",
+    "type": "word",
+    "level": 500,
+    "prompt": "additional",
+    "choices": ["基本の", "最後の", "追加の", "無料の"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "There is an additional charge for delivery.",
+        "ja": "配送には追加の料金がかかる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0063",
+    "type": "word",
+    "level": 500,
+    "prompt": "urgent",
+    "choices": ["定期の", "緊急の", "任意の", "簡単な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "I have an urgent message for Mr. Brown.",
+        "ja": "ブラウンさんに緊急の伝言があります。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

@@ -29,15 +29,29 @@ type GenerateContentResponse = {
   candidates?: { content?: { parts?: { text?: string }[] } }[]
 }
 
-/** プロンプトを1回送り、返ってきた文章を返す */
+/** 混雑などの一時的なエラー。時間を空けて再試行する */
+const RETRYABLE = new Set([429, 500, 503])
+/** 再試行までの待ち時間（ミリ秒）。この回数だけ再試行する */
+export const RETRY_DELAYS = [10_000, 30_000, 60_000]
+
+export type AskOptions = {
+  fetchFn?: typeof fetch
+  sleep?: (ms: number) => Promise<void>
+  onRetry?: (status: number, waitMs: number) => void
+}
+
+/** プロンプトを送り、返ってきた文章を返す。一時的なエラーなら再試行する */
 export async function askGemini(
   prompt: string,
   config: GeminiConfig,
-  fetchFn: typeof fetch = fetch,
+  {
+    fetchFn = fetch,
+    sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+    onRetry,
+  }: AskOptions = {},
 ): Promise<string> {
-  const response = await fetchFn(
-    `${ENDPOINT}/${encodeURIComponent(config.model)}:generateContent`,
-    {
+  const request = () =>
+    fetchFn(`${ENDPOINT}/${encodeURIComponent(config.model)}:generateContent`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -47,8 +61,15 @@ export async function askGemini(
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         generationConfig: { temperature: 0 },
       }),
-    },
-  )
+    })
+
+  let response = await request()
+  for (const waitMs of RETRY_DELAYS) {
+    if (!RETRYABLE.has(response.status)) break
+    onRetry?.(response.status, waitMs)
+    await sleep(waitMs)
+    response = await request()
+  }
   if (!response.ok) {
     // 応答の本文にキーは含まれないが、念のため長さを切って表示する
     const detail = (await response.text()).slice(0, 500)

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0024",
+    "type": "word",
+    "level": 500,
+    "prompt": "agenda",
+    "choices": ["議事録", "出席者", "議題", "会場"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The first item on the agenda is the new budget.",
+        "ja": "議題の最初の項目は新しい予算だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0025",
+    "type": "word",
+    "level": 500,
+    "prompt": "brochure",
+    "choices": ["掲示板", "申込書", "パンフレット", "名簿"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "You can find our prices in this brochure.",
+        "ja": "料金はこのパンフレットに載っています。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0026",
+    "type": "word",
+    "level": 500,
+    "prompt": "client",
+    "choices": ["上司", "部下", "顧客", "株主"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She is meeting an important client this afternoon.",
+        "ja": "彼女は今日の午後、大切な顧客と会う。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0027",
+    "type": "word",
+    "level": 500,
+    "prompt": "vendor",
+    "choices": ["購入者", "投資家", "監査役", "販売業者"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We buy our office supplies from a local vendor.",
+        "ja": "事務用品は地元の販売業者から買っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0028",
+    "type": "word",
+    "level": 500,
+    "prompt": "warehouse",
+    "choices": ["倉庫", "本社", "売店", "駐車場"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The products are stored in a warehouse near the port.",
+        "ja": "製品は港の近くの倉庫に保管されている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0029",
+    "type": "word",
+    "level": 500,
+    "prompt": "renovate",
+    "choices": ["解体する", "建設する", "移転する", "改装する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The hotel was renovated last year.",
+        "ja": "そのホテルは昨年改装された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0030",
+    "type": "word",
+    "level": 500,
+    "prompt": "negotiate",
+    "choices": ["署名する", "発表する", "延期する", "交渉する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We negotiated a lower price with the supplier.",
+        "ja": "私たちは仕入れ先と、より安い価格で交渉した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0031",
+    "type": "word",
+    "level": 500,
+    "prompt": "hire",
+    "choices": ["解雇する", "雇う", "昇進させる", "訓練する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company plans to hire ten new workers.",
+        "ja": "その会社は新しい従業員を10人雇う予定だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0032",
+    "type": "word",
+    "level": 500,
+    "prompt": "replace",
+    "choices": ["修理する", "取り替える", "処分する", "注文する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We need to replace the old printer.",
+        "ja": "古いプリンターを取り替える必要がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0033",
+    "type": "word",
+    "level": 500,
+    "prompt": "register",
+    "choices": ["解約する", "検索する", "登録する", "更新する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please register for the seminar by Friday.",
+        "ja": "金曜日までにセミナーに登録してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0034",
+    "type": "word",
+    "level": 500,
+    "prompt": "expand",
+    "choices": ["縮小する", "維持する", "拡大する", "分割する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company is expanding its business in Asia.",
+        "ja": "その会社はアジアで事業を拡大している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0035",
+    "type": "word",
+    "level": 500,
+    "prompt": "promote",
+    "choices": ["異動させる", "昇進させる", "解雇する", "採用する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "He was promoted to sales manager.",
+        "ja": "彼は営業部長に昇進した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0036",
+    "type": "word",
+    "level": 500,
+    "prompt": "venue",
+    "choices": ["日程", "参加費", "主催者", "会場"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The venue for the conference has not been decided yet.",
+        "ja": "会議の会場はまだ決まっていない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0037",
+    "type": "word",
+    "level": 500,
+    "prompt": "merchandise",
+    "choices": ["広告", "値札", "包装", "商品"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "All merchandise is 20 percent off this week.",
+        "ja": "今週はすべての商品が2割引きだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0038",
+    "type": "word",
+    "level": 500,
+    "prompt": "itinerary",
+    "choices": ["搭乗券", "旅程表", "領収書", "地図"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "I will email you the itinerary for your business trip.",
+        "ja": "出張の旅程表をメールでお送りします。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0039",
+    "type": "word",
+    "level": 500,
+    "prompt": "reception",
+    "choices": ["会計", "受付", "警備", "倉庫"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please ask at reception when you arrive.",
+        "ja": "到着したら受付でお尋ねください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0040",
+    "type": "word",
+    "level": 500,
+    "prompt": "complimentary",
+    "choices": ["無料の", "有料の", "高価な", "期間限定の"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Guests can enjoy a complimentary breakfast.",
+        "ja": "宿泊客は無料の朝食を楽しめる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0041",
+    "type": "word",
+    "level": 500,
+    "prompt": "temporary",
+    "choices": ["一時的な", "永久的な", "定期的な", "突然の"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "He found a temporary job for the summer.",
+        "ja": "彼は夏の間の一時的な仕事を見つけた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0042",
+    "type": "word",
+    "level": 500,
+    "prompt": "efficient",
+    "choices": ["効率的な", "高価な", "危険な", "複雑な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new system is more efficient than the old one.",
+        "ja": "新しいシステムは古いものより効率的だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0043",
+    "type": "word",
+    "level": 500,
+    "prompt": "previous",
+    "choices": ["以前の", "次の", "最新の", "最終の"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Sales were higher than in the previous year.",
+        "ja": "売上は前年より多かった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
