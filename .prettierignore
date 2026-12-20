@@ -1,0 +1,5 @@
+dist
+node_modules
+package-lock.json
+# ドキュメントは手で整形する（日本語の表が崩れるのを防ぐ）
+*.md
