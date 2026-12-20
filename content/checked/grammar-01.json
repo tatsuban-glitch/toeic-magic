@@ -191,7 +191,7 @@
     "type": "grammar",
     "prompt": "Please send me the report as _____ as possible.",
     "level": 500,
-    "choices": ["sooner", "soonest", "soon", "more soon"],
+    "choices": ["sooner", "soonest", "soon", "much sooner"],
     "answer": 2,
     "quality": {
       "generatedBy": "claude",

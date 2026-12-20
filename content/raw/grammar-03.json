@@ -89,11 +89,11 @@
     "type": "grammar",
     "level": 500,
     "prompt": "Ms. Park is one of the most _____ designers in the company.",
-    "choices": ["talent", "talents", "talented", "talently"],
+    "choices": ["create", "creation", "creative", "creatively"],
     "answer": 2,
     "explanation": {
-      "point": "名詞 designers を説明するのは形容詞（talented）。",
-      "translation": "パクさんは社内で最も才能のあるデザイナーの1人だ。"
+      "point": "名詞 designers を説明するのは形容詞（creative）。-ive は形容詞の語尾、-ly は副詞の語尾。",
+      "translation": "パクさんは社内で最も創造力のあるデザイナーの1人だ。"
     },
     "quality": {
       "generatedBy": "claude",
