@@ -11,4 +11,4 @@ AI駆動開発（Claude Code）の実践として、企画から振り返りま�
 | 企画 | [docs/01-project-plan.md](docs/01-project-plan.md) |
 | 運用ルール | [docs/00-dev-rules.md](docs/00-dev-rules.md) |
 | 要件定義 | [docs/02-requirements.md](docs/02-requirements.md) |
-| 設計 | docs/03-design.md（W3で作成） |
+| 設計 | [docs/03-design.md](docs/03-design.md) |
