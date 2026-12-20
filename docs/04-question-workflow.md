@@ -1,6 +1,6 @@
 # 問題生成の手順
 
-作成日：2026-12-20 / 作成者：T.S / 対応Issue：#33
+作成日：2026-12-20 / 作成者：T.S / 対応Issue：#33、#37
 
 設計書の「問題生成の手順」を、実際に回すための手順書です。20問を1回分として、単語100問・文法50問に届くまで繰り返します。
 
@@ -12,9 +12,7 @@
 | --- | --- | --- | --- |
 | 1. 生成 | Claude Code | （Claude Codeに依頼） | `content/raw/word-01.json` |
 | 2. 自動チェック | スクリプト | `npm run questions:validate -- content/raw/word-01.json` | （なし。エラーがあれば直す） |
-| 3. 書き出し | スクリプト | `npm run questions:export -- content/raw/word-01.json` | `content/crosscheck/word-01.prompt.txt` |
-| 4. クロスチェック | 別会社のAI | （Web画面に貼って回答を保存） | `content/crosscheck/word-01.answers.txt` |
-| 5. 突き合わせ | スクリプト | `npm run questions:import -- content/raw/word-01.json` | `content/checked/word-01.json`、`content/rejected/word-01.json` |
+| 3〜5. クロスチェック | スクリプト＋Gemini API | `npm run questions:crosscheck -- content/raw/word-01.json` | `content/crosscheck/word-01.prompt.txt`、`word-01.answers.txt`、`content/checked/word-01.json`、`content/rejected/word-01.json` |
 | 6. 抜き取り確認と採用 | PM・スクリプト | `npm run questions:sample -- content/checked/word-01.json` → 確認 → `npm run questions:adopt -- content/checked/word-01.json` | `content/review/word-01.md`、`src/data/questions/word.json` に追記 |
 
 最後に、採用した分をPRにしてマージします。`content/` の中間ファイルも一緒にコミットし、品質チェックの記録として残します。
@@ -31,14 +29,21 @@ Claude Codeに次のように依頼します。IDは採用済みの問題と重�
 
 形式のエラー（選択肢の数、正解の番号、重複など）があれば、その場で直してから次へ進みます。
 
-### 3〜4. クロスチェック
+### 3〜5. クロスチェック
 
-1. `content/crosscheck/word-01.prompt.txt` の中身をすべてコピーし、別会社のAI（無料版）のチャットに貼ります。正解は含まれていません
-2. 返ってきた回答（`1: B` のような行）を、`content/crosscheck/word-01.answers.txt` に保存します。説明の文が混ざっていても、回答の行だけを読み取ります
+`questions:crosscheck` が、正解を伏せた問題文の書き出し、Gemini APIでの解答、正解との突き合わせを1回で行います。問題文とGeminiの回答は `content/crosscheck/` にそのまま残ります。
 
-### 5. 突き合わせ
+**最初に1回だけの準備：**
 
-正解と回答が一致した問題だけが `content/checked/` に残り、`crossChecked` が `true` になります。一致しなかった問題は `content/rejected/` に、AIの回答と一緒に記録されます。除外した問題は、原則として作り直さずに捨てます（作り直す場合は、新しいIDで1. からやり直す）。
+1. Google AI Studio でGemini APIのキーを作ります
+2. `.env.example` をコピーして `.env` を作り、`GEMINI_API_KEY=` の後ろにキーを書き込みます。`.env` はGitに入りません。キーをチャットやIssueに貼らないでください
+3. モデルを変えたいときは `GEMINI_MODEL=` に書きます。空なら `scripts/lib/gemini.ts` の既定のモデルを使います
+
+このコマンドは自分のPCでだけ動かします。CIやVercelにはキーを置きません。
+
+**APIが使えないとき（手作業）：** `npm run questions:export -- content/raw/word-01.json` で `content/crosscheck/word-01.prompt.txt` を作り、中身を別会社のAIのチャットに貼ります。返ってきた回答（`1: B` のような行）を `content/crosscheck/word-01.answers.txt` に保存し、`npm run questions:import -- content/raw/word-01.json` で突き合わせます。説明の文が混ざっていても、回答の行だけを読み取ります。
+
+**突き合わせの結果：** 正解と回答が一致した問題だけが `content/checked/` に残り、`crossChecked` が `true` になります。一致しなかった問題は `content/rejected/` に、AIの回答と一緒に記録されます。除外した問題は、原則として作り直さずに捨てます（作り直す場合は、新しいIDで1. からやり直す）。
 
 ### 6. 抜き取り確認と採用
 

@@ -16,6 +16,7 @@
     "questions:validate": "node scripts/validate-questions.ts",
     "questions:export": "node scripts/crosscheck-export.ts",
     "questions:import": "node scripts/crosscheck-import.ts",
+    "questions:crosscheck": "node scripts/crosscheck-gemini.ts",
     "questions:sample": "node scripts/sample-review.ts",
     "questions:adopt": "node scripts/adopt.ts"
   },
