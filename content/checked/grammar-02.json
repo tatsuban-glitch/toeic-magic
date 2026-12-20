@@ -1,0 +1,342 @@
+[
+  {
+    "id": "g-0023",
+    "type": "grammar",
+    "prompt": "The president gave a _____ speech at the ceremony.",
+    "level": 500,
+    "choices": ["memory", "memorize", "memorably", "memorable"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "名詞 speech を説明するのは形容詞。-able は形容詞の語尾。",
+      "translation": "社長は式典で印象に残るスピーチをした。"
+    }
+  },
+  {
+    "id": "g-0024",
+    "type": "grammar",
+    "prompt": "We have not received the payment _____.",
+    "level": 500,
+    "choices": ["already", "just", "yet", "ever"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "否定文で「まだ（〜していない）」は yet。already は肯定文で「もう」。",
+      "translation": "私たちはまだ支払いを受け取っていない。"
+    }
+  },
+  {
+    "id": "g-0025",
+    "type": "grammar",
+    "prompt": "The manager will be out of the office _____ Friday.",
+    "level": 500,
+    "choices": ["by", "until", "since", "for"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "「〜まで（ずっと）」状態が続くときは until。by は「〜までに」と期限を表す。",
+      "translation": "部長は金曜日まで不在です。"
+    }
+  },
+  {
+    "id": "g-0026",
+    "type": "grammar",
+    "prompt": "_____ you finish the task, please let me know.",
+    "level": 500,
+    "choices": ["When", "During", "Despite", "Because of"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "後ろに主語と動詞（you finish）が続くので接続詞の When。ほかの3つは前置詞の働き。",
+      "translation": "その作業が終わったら、私に知らせてください。"
+    }
+  },
+  {
+    "id": "g-0027",
+    "type": "grammar",
+    "prompt": "The book was written _____ a famous chef.",
+    "level": 500,
+    "choices": ["by", "from", "with", "of"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "受け身の文で「〜によって」と行う人を表すのは by。",
+      "translation": "その本は有名な料理人によって書かれた。"
+    }
+  },
+  {
+    "id": "g-0028",
+    "type": "grammar",
+    "prompt": "The new software is easy _____.",
+    "level": 500,
+    "choices": ["using", "use", "used", "to use"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "easy to＋動詞の原形で「〜しやすい」。",
+      "translation": "新しいソフトウェアは使いやすい。"
+    }
+  },
+  {
+    "id": "g-0029",
+    "type": "grammar",
+    "prompt": "The conference room is too small _____ 50 people.",
+    "level": 500,
+    "choices": ["for", "to", "at", "with"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "too＋形容詞＋for＋名詞で「（名詞）には〜すぎる」。to の場合は後ろに動詞が来る。",
+      "translation": "その会議室は50人には狭すぎる。"
+    }
+  },
+  {
+    "id": "g-0030",
+    "type": "grammar",
+    "prompt": "Mr. Smith is the person _____ I spoke to yesterday.",
+    "level": 500,
+    "choices": ["whose", "whom", "which", "what"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人（the person）を受けて、spoke to の目的語になる関係代名詞は whom（who でもよい）。",
+      "translation": "スミスさんは私が昨日話した人だ。"
+    }
+  },
+  {
+    "id": "g-0031",
+    "type": "grammar",
+    "prompt": "The train was delayed _____ heavy snow.",
+    "level": 500,
+    "choices": ["because", "although", "because of", "so"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "後ろが名詞（heavy snow）なので because of。because の後ろは主語と動詞。",
+      "translation": "大雪のため、電車が遅れた。"
+    }
+  },
+  {
+    "id": "g-0032",
+    "type": "grammar",
+    "prompt": "There are _____ seats left for the concert.",
+    "level": 500,
+    "choices": ["little", "much", "few", "a little"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "数えられる名詞（seats）が「ほとんどない」は few。little と much は数えられない名詞に使う。",
+      "translation": "そのコンサートの席はほとんど残っていない。"
+    }
+  },
+  {
+    "id": "g-0033",
+    "type": "grammar",
+    "prompt": "The product is available in three different _____.",
+    "level": 500,
+    "choices": ["colorful", "colored", "colorfully", "colors"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "three different の後ろには名詞が来る。3つなので複数形。",
+      "translation": "その製品は3つの異なる色で手に入る。"
+    }
+  },
+  {
+    "id": "g-0034",
+    "type": "grammar",
+    "prompt": "She has been working here _____ five years.",
+    "level": 500,
+    "choices": ["since", "during", "ago", "for"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "期間の長さ（five years）には for。since は起点（since 2020）に使う。",
+      "translation": "彼女はここで5年間働いている。"
+    }
+  },
+  {
+    "id": "g-0035",
+    "type": "grammar",
+    "prompt": "The customers were _____ with the service.",
+    "level": 500,
+    "choices": ["satisfied", "satisfying", "satisfy", "satisfaction"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人が「満足している」は過去分詞 satisfied。satisfying は「（物事が）満足させる」。",
+      "translation": "客はそのサービスに満足していた。"
+    }
+  },
+  {
+    "id": "g-0036",
+    "type": "grammar",
+    "prompt": "Our company _____ a new branch in Kyoto next month.",
+    "level": 500,
+    "choices": ["opened", "will open", "has opened", "opening"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "next month（来月）は未来なので will open。",
+      "translation": "当社は来月、京都に新しい支店を開く。"
+    }
+  },
+  {
+    "id": "g-0037",
+    "type": "grammar",
+    "prompt": "Please read the instructions _____ before using the machine.",
+    "level": 500,
+    "choices": ["careful", "care", "carefully", "caring"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "動詞 read を説明するのは副詞（carefully）。",
+      "translation": "機械を使う前に、説明書をよく読んでください。"
+    }
+  },
+  {
+    "id": "g-0038",
+    "type": "grammar",
+    "prompt": "The museum is closed _____ Mondays.",
+    "level": 500,
+    "choices": ["in", "at", "during", "on"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "曜日には on を使う。Mondays と複数形にすると「毎週月曜日」。",
+      "translation": "その博物館は毎週月曜日が休館だ。"
+    }
+  },
+  {
+    "id": "g-0039",
+    "type": "grammar",
+    "prompt": "Mr. Wong is _____ experienced than the other candidates.",
+    "level": 500,
+    "choices": ["most", "very", "more", "many"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "than があるので比較級。experienced は長い語なので more を付ける。",
+      "translation": "ウォンさんはほかの候補者より経験が豊富だ。"
+    }
+  },
+  {
+    "id": "g-0040",
+    "type": "grammar",
+    "prompt": "The sales team _____ the target last quarter.",
+    "level": 500,
+    "choices": ["reached", "reach", "reaches", "will reach"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "last quarter（前の四半期）は過去なので過去形。",
+      "translation": "営業チームは前の四半期に目標を達成した。"
+    }
+  },
+  {
+    "id": "g-0041",
+    "type": "grammar",
+    "prompt": "Ms. Ito will give a presentation, and _____ will answer questions afterward.",
+    "level": 500,
+    "choices": ["her", "she", "hers", "herself"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "動詞 will answer の主語になるので主格の she。",
+      "translation": "伊藤さんが発表をし、そのあと彼女が質問に答える。"
+    }
+  },
+  {
+    "id": "g-0042",
+    "type": "grammar",
+    "prompt": "The new policy will take effect _____ April 1.",
+    "level": 500,
+    "choices": ["in", "on", "at", "for"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "日付（April 1）には on を使う。月だけなら in April。",
+      "translation": "新しい規定は4月1日に施行される。"
+    }
+  }
+]
