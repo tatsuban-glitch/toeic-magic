@@ -44,4 +44,4 @@ try {
 }
 console.log(`回答を保存した：${answersFile}`)
 
-importAnswers(source)
+await importAnswers(source)

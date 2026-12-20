@@ -7,7 +7,7 @@ import { contentPath, readQuestions, writeJson } from './io.ts'
  * content/checked と content/rejected に書き分ける。
  * questions:import と questions:crosscheck の両方から使う。
  */
-export function importAnswers(source: string): void {
+export async function importAnswers(source: string): Promise<void> {
   const answersFile = contentPath(source, 'crosscheck', '.answers.txt')
   if (!existsSync(answersFile)) {
     console.error(`回答のファイルがない：${answersFile}`)
@@ -25,8 +25,8 @@ export function importAnswers(source: string): void {
   const { passed, rejected } = compareAnswers(questions, answers)
   const checkedFile = contentPath(source, 'checked', '.json')
   const rejectedFile = contentPath(source, 'rejected', '.json')
-  writeJson(checkedFile, passed)
-  writeJson(
+  await writeJson(checkedFile, passed)
+  await writeJson(
     rejectedFile,
     rejected.map(({ question, otherAnswer }) => ({
       ...question,

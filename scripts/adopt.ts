@@ -47,7 +47,7 @@ for (const type of ['word', 'grammar'] as const) {
     for (const error of result.errors) console.error(`   ${error}`)
     process.exit(1)
   }
-  writeJson(target, merged)
+  await writeJson(target, merged)
   console.log(
     `${target} に${items.length}問を追加した（合計${merged.length}問）`,
   )

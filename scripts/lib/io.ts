@@ -1,5 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, dirname, extname, join } from 'node:path'
+import { format, resolveConfig } from 'prettier'
 import type { Question } from '../../src/data/schema.ts'
 import { validateQuestions } from '../../src/data/validate.ts'
 
@@ -19,8 +20,13 @@ export function writeText(file: string, text: string): void {
   writeFileSync(file, text, 'utf8')
 }
 
-export function writeJson(file: string, data: unknown): void {
-  writeText(file, `${JSON.stringify(data, null, 2)}\n`)
+/** JSONを書き出す。CIの整形チェックに通るよう、Prettierで整形してから保存する */
+export async function writeJson(file: string, data: unknown): Promise<void> {
+  const options = (await resolveConfig(file)) ?? {}
+  writeText(
+    file,
+    await format(JSON.stringify(data), { ...options, parser: 'json' }),
+  )
 }
 
 /** content/raw/word-01.json → content/<folder>/word-01<suffix> */

@@ -10,4 +10,4 @@ import { importAnswers } from './lib/crosscheck.ts'
 import { requireArgs } from './lib/io.ts'
 
 const [source] = requireArgs(1, 'npm run questions:import -- <問題ファイル>')
-importAnswers(source)
+await importAnswers(source)
