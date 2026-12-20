@@ -1,0 +1,172 @@
+[
+  {
+    "id": "g-0043",
+    "type": "grammar",
+    "prompt": "Employees can choose _____ working at home or at the office.",
+    "level": 500,
+    "choices": ["both", "either", "neither", "and"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "either A or B で「AかBのどちらか」。both は and、neither は nor と組み合わせる。",
+      "translation": "従業員は在宅勤務か出社のどちらかを選べる。"
+    }
+  },
+  {
+    "id": "g-0044",
+    "type": "grammar",
+    "prompt": "The printer on the third floor is not working _____.",
+    "level": 500,
+    "choices": ["proper", "properly", "property", "propriety"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "動詞 working を説明するのは副詞（properly）。property は「財産」という名詞。",
+      "translation": "3階のプリンターが正しく動いていない。"
+    }
+  },
+  {
+    "id": "g-0045",
+    "type": "grammar",
+    "prompt": "We need to hire someone _____ can speak Spanish.",
+    "level": 500,
+    "choices": ["which", "whose", "whom", "who"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人（someone）を受けて、can speak の主語になる関係代名詞は who。",
+      "translation": "スペイン語を話せる人を雇う必要がある。"
+    }
+  },
+  {
+    "id": "g-0046",
+    "type": "grammar",
+    "prompt": "The price includes breakfast _____ dinner.",
+    "level": 500,
+    "choices": ["but", "so", "because", "and"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "2つの名詞を「〜と…」と並べるのは and。",
+      "translation": "その料金には朝食と夕食が含まれている。"
+    }
+  },
+  {
+    "id": "g-0047",
+    "type": "grammar",
+    "prompt": "The flight to London has been _____.",
+    "level": 500,
+    "choices": ["delayed", "delay", "delaying", "delays"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "「遅らされた」は受け身なので has been＋過去分詞。",
+      "translation": "ロンドン行きの便は遅れている。"
+    }
+  },
+  {
+    "id": "g-0048",
+    "type": "grammar",
+    "prompt": "Ms. Park is one of the most _____ designers in the company.",
+    "level": 500,
+    "choices": ["create", "creation", "creative", "creatively"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "名詞 designers を説明するのは形容詞（creative）。-ive は形容詞の語尾、-ly は副詞の語尾。",
+      "translation": "パクさんは社内で最も創造力のあるデザイナーの1人だ。"
+    }
+  },
+  {
+    "id": "g-0049",
+    "type": "grammar",
+    "prompt": "_____ the meeting, we discussed the new budget.",
+    "level": 500,
+    "choices": ["While", "Although", "During", "Unless"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "後ろが名詞（the meeting）なので前置詞の During。While は後ろに主語と動詞が来る。",
+      "translation": "会議の間、私たちは新しい予算について話し合った。"
+    }
+  },
+  {
+    "id": "g-0050",
+    "type": "grammar",
+    "prompt": "If it _____ tomorrow, the picnic will be canceled.",
+    "level": 500,
+    "choices": ["rains", "will rain", "rained", "raining"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "条件を表す if の文では、未来のことでも現在形（rains）を使う。",
+      "translation": "明日雨が降ったら、ピクニックは中止になる。"
+    }
+  },
+  {
+    "id": "g-0051",
+    "type": "grammar",
+    "prompt": "The manager asked the staff to arrive ten minutes _____.",
+    "level": 500,
+    "choices": ["earliest", "early", "earliness", "more early"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "動詞 arrive を説明する副詞 early。ten minutes early で「10分早く」。",
+      "translation": "部長は職員に10分早く来るよう頼んだ。"
+    }
+  },
+  {
+    "id": "g-0052",
+    "type": "grammar",
+    "prompt": "Thank you for _____ our store.",
+    "level": 500,
+    "choices": ["visiting", "visit", "visited", "to visit"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "前置詞 for の後ろは動名詞（-ing）。",
+      "translation": "ご来店ありがとうございます。"
+    }
+  }
+]
