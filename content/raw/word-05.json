@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0084",
+    "type": "word",
+    "level": 500,
+    "prompt": "advertise",
+    "choices": ["販売する", "広告する", "調査する", "製造する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company advertises its products on TV.",
+        "ja": "その会社はテレビで製品を広告している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0085",
+    "type": "word",
+    "level": 500,
+    "prompt": "cooperate",
+    "choices": ["競争する", "反対する", "協力する", "命令する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The two departments cooperated on the project.",
+        "ja": "2つの部署はその事業で協力した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0086",
+    "type": "word",
+    "level": 500,
+    "prompt": "distribute",
+    "choices": ["回収する", "作成する", "配布する", "保管する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Handouts will be distributed at the meeting.",
+        "ja": "会議で資料が配布される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0087",
+    "type": "word",
+    "level": 500,
+    "prompt": "evaluate",
+    "choices": ["無視する", "評価する", "記録する", "提出する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Managers evaluate their staff once a year.",
+        "ja": "管理職は年に1回、部下を評価する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0088",
+    "type": "word",
+    "level": 500,
+    "prompt": "obtain",
+    "choices": ["失う", "貸す", "手に入れる", "捨てる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "You need to obtain a permit before you start.",
+        "ja": "始める前に許可証を手に入れる必要がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0089",
+    "type": "word",
+    "level": 500,
+    "prompt": "participate",
+    "choices": ["参加する", "欠席する", "主催する", "見学する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Over 100 people participated in the workshop.",
+        "ja": "100人を超える人がその研修会に参加した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0090",
+    "type": "word",
+    "level": 500,
+    "prompt": "relocate",
+    "choices": ["改装する", "閉店する", "移転する", "開店する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The office will relocate to a larger building.",
+        "ja": "事務所はもっと大きなビルに移転する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0091",
+    "type": "word",
+    "level": 500,
+    "prompt": "respond",
+    "choices": ["質問する", "返答する", "無視する", "催促する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please respond to this e-mail by Wednesday.",
+        "ja": "水曜日までにこのメールに返答してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0092",
+    "type": "word",
+    "level": 500,
+    "prompt": "achieve",
+    "choices": ["達成する", "諦める", "設定する", "見直す"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The team achieved its sales goal.",
+        "ja": "そのチームは販売目標を達成した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0093",
+    "type": "word",
+    "level": 500,
+    "prompt": "retire",
+    "choices": ["就職する", "退職する", "昇進する", "転勤する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Mr. Jones will retire next March.",
+        "ja": "ジョーンズさんは来年の3月に退職する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0094",
+    "type": "word",
+    "level": 500,
+    "prompt": "appointment",
+    "choices": ["予約", "会議", "契約", "請求"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "I have a dental appointment at three.",
+        "ja": "3時に歯医者の予約がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0095",
+    "type": "word",
+    "level": 500,
+    "prompt": "description",
+    "choices": ["説明", "質問", "注文", "翻訳"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A description of each product is on our website.",
+        "ja": "各製品の説明は当社のウェブサイトにある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0096",
+    "type": "word",
+    "level": 500,
+    "prompt": "opportunity",
+    "choices": ["危険", "義務", "機会", "結果"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "This is a great opportunity to learn new skills.",
+        "ja": "これは新しい技術を学ぶよい機会だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0097",
+    "type": "word",
+    "level": 500,
+    "prompt": "permission",
+    "choices": ["禁止", "命令", "警告", "許可"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "You need permission to use this room.",
+        "ja": "この部屋を使うには許可が必要だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0098",
+    "type": "word",
+    "level": 500,
+    "prompt": "policy",
+    "choices": ["予算", "方針", "利益", "記録"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please read our return policy carefully.",
+        "ja": "当店の返品の方針をよくお読みください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0099",
+    "type": "word",
+    "level": 500,
+    "prompt": "salary",
+    "choices": ["税金", "家賃", "手数料", "給料"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The job offers a good salary.",
+        "ja": "その仕事は給料がよい。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0100",
+    "type": "word",
+    "level": 500,
+    "prompt": "passenger",
+    "choices": ["乗客", "運転手", "乗務員", "歩行者"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "All passengers must show their tickets.",
+        "ja": "乗客は全員、切符を見せなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0101",
+    "type": "word",
+    "level": 500,
+    "prompt": "crowded",
+    "choices": ["空いている", "静かな", "清潔な", "混雑した"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The train was very crowded this morning.",
+        "ja": "今朝の電車はとても混雑していた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0102",
+    "type": "word",
+    "level": 500,
+    "prompt": "domestic",
+    "choices": ["国際的な", "個人的な", "海外の", "国内の"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Domestic flights leave from Terminal 2.",
+        "ja": "国内線は第2ターミナルから出発する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0103",
+    "type": "word",
+    "level": 500,
+    "prompt": "recent",
+    "choices": ["古代の", "将来の", "定期的な", "最近の"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "According to a recent survey, most customers are satisfied.",
+        "ja": "最近の調査によると、ほとんどの客が満足している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

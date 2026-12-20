@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0064",
+    "type": "word",
+    "level": 500,
+    "prompt": "accept",
+    "choices": ["受け入れる", "拒否する", "延期する", "要求する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We accept credit cards.",
+        "ja": "当店ではクレジットカードを受け付けています。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0065",
+    "type": "word",
+    "level": 500,
+    "prompt": "arrange",
+    "choices": ["中止する", "見逃す", "遅らせる", "手配する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I will arrange a taxi for you.",
+        "ja": "タクシーを手配しておきます。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0066",
+    "type": "word",
+    "level": 500,
+    "prompt": "complain",
+    "choices": ["感謝する", "謝罪する", "苦情を言う", "賛成する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Some customers complained about the noise.",
+        "ja": "何人かの客が騒音について苦情を言った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0067",
+    "type": "word",
+    "level": 500,
+    "prompt": "decline",
+    "choices": ["断る", "受け入れる", "提案する", "約束する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She declined the offer politely.",
+        "ja": "彼女はその申し出を丁寧に断った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0068",
+    "type": "word",
+    "level": 500,
+    "prompt": "hesitate",
+    "choices": ["急ぐ", "決める", "ためらう", "喜ぶ"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please do not hesitate to contact us.",
+        "ja": "ご遠慮なくご連絡ください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0069",
+    "type": "word",
+    "level": 500,
+    "prompt": "inspect",
+    "choices": ["製造する", "点検する", "販売する", "輸送する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The machines are inspected every month.",
+        "ja": "機械は毎月点検される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0070",
+    "type": "word",
+    "level": 500,
+    "prompt": "organize",
+    "choices": ["参加する", "中止する", "延期する", "企画する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Ms. Kim organized the company picnic.",
+        "ja": "キムさんが会社のピクニックを企画した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0071",
+    "type": "word",
+    "level": 500,
+    "prompt": "reduce",
+    "choices": ["増やす", "保つ", "減らす", "測る"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We must reduce our costs.",
+        "ja": "私たちは費用を減らさなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0072",
+    "type": "word",
+    "level": 500,
+    "prompt": "remind",
+    "choices": ["忘れる", "説明する", "思い出させる", "命令する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please remind me about the meeting tomorrow.",
+        "ja": "明日の会議のことを私に思い出させてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0073",
+    "type": "word",
+    "level": 500,
+    "prompt": "attach",
+    "choices": ["削除する", "転送する", "印刷する", "添付する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I have attached the file to this e-mail.",
+        "ja": "このメールにファイルを添付しました。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0074",
+    "type": "word",
+    "level": 500,
+    "prompt": "delay",
+    "choices": ["変更", "遅れ", "中止", "到着"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We apologize for the delay.",
+        "ja": "遅れてしまい申し訳ありません。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0075",
+    "type": "word",
+    "level": 500,
+    "prompt": "discount",
+    "choices": ["値上げ", "割引", "返金", "手数料"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Members receive a 10 percent discount.",
+        "ja": "会員は1割の割引を受けられる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0076",
+    "type": "word",
+    "level": 500,
+    "prompt": "employee",
+    "choices": ["雇用主", "顧客", "株主", "従業員"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company has about 200 employees.",
+        "ja": "その会社には約200人の従業員がいる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0077",
+    "type": "word",
+    "level": 500,
+    "prompt": "manufacturer",
+    "choices": ["小売業者", "消費者", "製造業者", "運送業者"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The manufacturer will repair the product for free.",
+        "ja": "製造業者がその製品を無料で修理する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0078",
+    "type": "word",
+    "level": 500,
+    "prompt": "headquarters",
+    "choices": ["本社", "支店", "工場", "営業所"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Our headquarters are located in Tokyo.",
+        "ja": "当社の本社は東京にある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0079",
+    "type": "word",
+    "level": 500,
+    "prompt": "questionnaire",
+    "choices": ["アンケート", "説明書", "申込書", "請求書"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please fill out this questionnaire.",
+        "ja": "このアンケートにご記入ください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0080",
+    "type": "word",
+    "level": 500,
+    "prompt": "lecture",
+    "choices": ["試験", "宿題", "休憩", "講義"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The lecture will start at 10 o'clock.",
+        "ja": "講義は10時に始まる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0081",
+    "type": "word",
+    "level": 500,
+    "prompt": "accurate",
+    "choices": ["曖昧な", "正確な", "遅い", "高価な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please make sure the information is accurate.",
+        "ja": "情報が正確であることを確かめてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0082",
+    "type": "word",
+    "level": 500,
+    "prompt": "reasonable",
+    "choices": ["手頃な", "高価な", "無料の", "割高な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The restaurant serves good food at reasonable prices.",
+        "ja": "そのレストランは手頃な値段でおいしい料理を出す。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0083",
+    "type": "word",
+    "level": 500,
+    "prompt": "punctual",
+    "choices": ["遅刻しがちな", "時間を守る", "忙しい", "親切な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Mr. Sato is always punctual for meetings.",
+        "ja": "佐藤さんは会議の時間をいつも守る。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
