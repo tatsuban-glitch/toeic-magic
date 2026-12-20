@@ -1,7 +1,15 @@
 :root {
   --color-bg: #1b1a2e;
+  --color-surface: #2a2847;
+  --color-border: #4a4670;
   --color-text: #f2f0ff;
   --color-muted: #a9a4c8;
+  --color-accent: #f5c84c;
+  --color-on-accent: #1b1a2e;
+  --color-enemy: #e8625a;
+  --color-player: #4cc38a;
+  --color-correct: #6fdca6;
+  --color-wrong: #ff8f87;
 
   font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
   line-height: 1.6;
