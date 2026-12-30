@@ -16,5 +16,24 @@
     "mage": "A night tower library: a circular stone room with tall bookshelves, floating candles, a big round window showing stars and a crescent moon, purple and indigo tones.",
     "dragon": "A volcanic mountain summit at dusk: dark red and gold sky, distant glowing lava rivers, jagged but rounded peaks, floating embers, a flat stone plateau in the middle."
   },
-  "appBackground": "Tall 9:16 mobile app wallpaper for a cute pop fantasy English quiz game, same flat vibrant cel-shaded sticker style. A calm magical night sky in deep indigo and violet: soft gradient, scattered tiny twinkling stars and small sparkles, a few faint rounded clouds near the bottom, a crescent moon small near the top corner. Very low detail and low contrast in the middle so buttons and text placed over it stay readable. No characters, no text, no UI, no frame."
+  "appBackground": "Tall 9:16 mobile app wallpaper for a cute pop fantasy English quiz game, same flat vibrant cel-shaded sticker style. A calm magical night sky in deep indigo and violet: soft gradient, scattered tiny twinkling stars and small sparkles, a few faint rounded clouds near the bottom, a crescent moon small near the top corner. Very low detail and low contrast in the middle so buttons and text placed over it stay readable. No characters, no text, no UI, no frame.",
+  "itemStyle": "Cute pop fantasy game item icon for a casual mobile quiz game, same style as chibi monster stickers. Original design that does not resemble any existing game or franchise item. Bold clean dark outlines, flat vibrant saturated colors, soft cel shading, glossy highlights, rounded friendly shapes, sticker-like look. Single object only, centered, slightly tilted, filling most of the square frame with a small margin. No text, no logo, no frame, no hands, no ground shadow, no background.",
+  "petStyle": "Cute pop chibi fantasy pet companion for a casual mobile quiz game. Original character design that does not resemble any existing game, anime or franchise character. Bold clean dark outlines, flat vibrant saturated colors, soft cel shading, glossy highlights, rounded friendly shapes, big sparkling eyes, happy and friendly, sticker-like look. Single small creature only, full body, front-facing, centered, filling most of the square frame with a small margin. No text, no logo, no frame, no ground shadow, no background scenery.",
+  "items": {
+    "oak-staff": "A simple wooden magic staff made of oak with a small green leaf sprout and a round amber gem at the top. Common item, humble but charming.",
+    "stardust-staff": "A slender silver-blue magic staff topped with a crescent and a glowing star crystal, tiny sparkles of stardust floating around it. Rare item.",
+    "dragonbone-staff": "A legendary magic staff carved from ivory dragon bone with red and gold wraps, topped by a fiery orange orb held by a small dragon claw. Super rare item, the most impressive staff.",
+    "cloth-robe": "A simple folded beige cloth wizard robe with a brown rope belt and patched sleeve, shown on its own floating like an icon. Common item.",
+    "moonlight-robe": "A flowing midnight-blue wizard robe with silver moon embroidery and a soft glowing hem, shown on its own floating like an icon. Rare item.",
+    "stargazer-robe": "A majestic violet wizard robe with golden constellation patterns, a high collar and a star clasp, softly glowing, shown on its own floating like an icon. Super rare item.",
+    "clover-charm": "A small round green good-luck charm amulet with a four-leaf clover inside, hanging on a short cord. Common item.",
+    "coin-charm": "A shiny golden coin charm amulet with a sparkle and a tiny red ribbon, hanging on a short cord. Rare item.",
+    "sage-charm": "A precious sage amulet: an open tiny book shape with a glowing blue gem in the center and golden filigree, hanging on a short cord. Super rare item."
+  },
+  "pets": {
+    "firefly-slime": "A tiny round yellow-green slime with a glowing firefly light on its head like an antenna, cheerful. Common pet.",
+    "owl": "A small round brown-and-cream owl wearing tiny round glasses and holding a little book, wise and cute. Rare pet.",
+    "cat": "A small black cat familiar with big golden eyes, a tiny purple witch-hat and a crescent moon pendant, playful. Rare pet.",
+    "mini-dragon": "A tiny chubby baby dragon, mint green with a cream belly, little wings and small horns, breathing a tiny spark. Super rare pet."
+  }
 }

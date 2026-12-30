@@ -440,7 +440,7 @@ describe('App', () => {
     }
     // 正解4問×10 ＋ 勝利30
     expect(screen.getByLabelText('星3つ')).toBeInTheDocument()
-    expect(screen.getByText('+70 EXP')).toBeInTheDocument()
+    expect(screen.getByText(/\+70 EXP・魔石\+30/)).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
     const list = screen.getByRole('list', { name: '今日のミッション' })
@@ -503,5 +503,40 @@ describe('App', () => {
     fireEvent.click(screen.getByRole('button', { name: '呪文で記録を戻す' }))
     fireEvent.click(screen.getByRole('button', { name: '戻す' }))
     expect(await screen.findByText(/呪文が正しくない/)).toBeInTheDocument()
+  })
+
+  it('ガチャを引くと装備が手に入り、身につけるとバトルに効く', () => {
+    // 最初の乱数でレアリティ（0.5→N）、次でその中の1つ目（樫の杖）を選ぶ
+    const values = [0.5, 0]
+    let n = 0
+    const random = () => (n < values.length ? values[n++] : 0.5)
+    render(
+      <App questions={questions} random={random} today={() => '2026-12-30'} />,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'ガチャ' }))
+    // 最初の100 ＋ ログインボーナス20
+    expect(screen.getByText('魔石 120')).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: '1回引く（魔石100）' }))
+    const result = screen.getByRole('status', { name: 'ガチャの結果' })
+    expect(result).toHaveTextContent('樫の杖（杖）')
+    expect(result).toHaveTextContent('NEW！')
+    expect(screen.getByText('魔石 20')).toBeInTheDocument()
+    expect(
+      screen.getByRole('button', { name: '1回引く（魔石100）' }),
+    ).toBeDisabled()
+
+    fireEvent.click(screen.getByRole('button', { name: '装備・ペット' }))
+    const staff = screen.getByRole('button', { name: /樫の杖/ })
+    expect(staff).toHaveAttribute('aria-pressed', 'false')
+    fireEvent.click(staff)
+    expect(staff).toHaveAttribute('aria-pressed', 'true')
+    expect(
+      screen.getByText(/いまの力：最初の正解の攻撃\+1/),
+    ).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    startStage1()
+    answerCorrectly()
+    expect(screen.getByRole('status')).toHaveTextContent('杖の力で2ダメージ')
   })
 })

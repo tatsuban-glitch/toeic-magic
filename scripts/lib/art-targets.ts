@@ -4,6 +4,7 @@
  * - title：タイトルの絵、4:3・背景透明 → src/assets/title.webp
  * - bg-<敵の種類>：その敵のステージの戦闘背景、16:9・不透明 → src/assets/backgrounds/<種類>.webp
  * - app-bg：画面全体の背景、9:16・不透明 → src/assets/app-bg.webp（#65）
+ * - item-<ID>：装備・ペットの絵、正方形・背景透明 → src/assets/items/<ID>.webp（#84）
  */
 import type { ImageShape } from './gemini.ts'
 
@@ -14,6 +15,10 @@ export type ArtPrompts = {
   backgroundStyle: string
   backgrounds: Record<string, string>
   appBackground: string
+  itemStyle?: string
+  petStyle?: string
+  items?: Record<string, string>
+  pets?: Record<string, string>
 }
 
 export type ArtTarget = {
@@ -63,6 +68,26 @@ export function resolveTarget(
       },
     }
   }
+  if (name.startsWith('item-')) {
+    const id = name.slice(5)
+    const item = prompts.items?.[id]
+    const pet = prompts.pets?.[id]
+    if (!item && !pet) return undefined
+    return {
+      name,
+      prompt: item
+        ? `${prompts.itemStyle}\n\n${item}`
+        : `${prompts.petStyle}\n\n${pet}`,
+      shape: { aspectRatio: '1:1', transparent: true },
+      output: {
+        file: `src/assets/items/${id}.webp`,
+        width: 256,
+        height: 256,
+        fit: 'contain',
+        quality: 82,
+      },
+    }
+  }
   if (name.startsWith('bg-')) {
     const kind = name.slice(3)
     const description = prompts.backgrounds[kind]
@@ -103,5 +128,8 @@ export function targetNames(prompts: ArtPrompts): string[] {
     'title',
     'app-bg',
     ...Object.keys(prompts.backgrounds).map((k) => `bg-${k}`),
+    ...Object.keys({ ...prompts.items, ...prompts.pets }).map(
+      (k) => `item-${k}`,
+    ),
   ]
 }

@@ -175,3 +175,4 @@ PRごとにGitHub Actionsで、Lint、型チェック、単体テスト、ビル
 | 2026-12-30 | ステージの難易度を `levels`（配列）にし、ボスは700点と800点の問題を混ぜて出す。600〜800点の問題を180問追加し、各レベル単語80問・文法40問に | PMの決定「ボスは700点と800点を混ぜよう。問題数をもっと増やして」（#72） |
 | 2026-12-30 | 学習記録に `xp`・`stars`・`daily`・`streak` を追加（古い記録は既定の値で読む）。計算は src/domain/progress.ts、記録の更新は record.ts の `login`・`addProgress`・`addStageWin`。ホームに `Profile`（レベル・ミッション）、結果画面に星と獲得経験値 | PMが選択したやり込み要素（#78〜#80） |
 | 2026-12-30 | 復活の呪文：src/storage/transfer.ts（記録のJSONを deflate-raw で縮め base64url、先頭 `TM1.`。読み込みはスキーマで検査）。学習記録画面に `TransferPanel` | 記録がブラウザ内だけで消えることへの対策（#82） |
+| 2026-12-30 | ガチャと装備・ペット：アイテムと効果・ガチャの計算は src/domain/gear.ts。学習記録に `stones`・`items`・`equipped`（古い記録は魔石100で読む）。`startBattle` に `BattleBonus`（守り・コンボ開始・攻撃増）を渡し、回答に `blocked`。星はHPの減りで数える。画面は `GachaScreen`・`GearScreen`、絵は src/assets/items/（`art:generate -- item-<ID>`） | PMの依頼（#84） |

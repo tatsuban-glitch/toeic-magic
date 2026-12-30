@@ -13,6 +13,8 @@ type Props = {
   stars?: StarResult
   /** このバトルでもらった経験値（#80） */
   xpGained?: number
+  /** このバトルでもらった魔石（#84） */
+  stonesGained?: number
   /** レベルが上がったとき、新しいレベル */
   levelUp?: number
   onRetry: () => void
@@ -35,6 +37,7 @@ export function ResultScreen({
   onNextStage,
   stars,
   xpGained,
+  stonesGained = 0,
   levelUp,
   onRetry,
   onHome,
@@ -65,6 +68,7 @@ export function ResultScreen({
       {xpGained !== undefined && xpGained > 0 && (
         <p className={styles.xpGain} role="status">
           +{xpGained} EXP
+          {stonesGained > 0 && `・魔石+${stonesGained}`}
           {levelUp !== undefined && `　レベルアップ！ Lv.${levelUp}`}
         </p>
       )}

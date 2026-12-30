@@ -69,9 +69,10 @@ export type StarResult = {
  */
 export function battleStars(state: BattleState): StarResult {
   const won = battleStatus(state) === 'won'
-  const misses = state.answers.filter((a) => !a.correct).length
-  const fewMisses = won && misses <= 1
-  const noDamage = won && misses === 0
+  // 守りで防いだ不正解はダメージに数えない（#84）
+  const taken = state.playerMaxHp - state.playerHp
+  const fewMisses = won && taken <= 1
+  const noDamage = won && taken === 0
   return {
     stars: won ? 1 + Number(fewMisses) + Number(noDamage) : 0,
     won,
