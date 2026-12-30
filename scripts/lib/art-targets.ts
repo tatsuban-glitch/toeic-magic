@@ -3,6 +3,7 @@
  * - 敵（slime など）：正方形・背景透明 → src/assets/enemies/<種類>.webp
  * - title：タイトルの絵、4:3・背景透明 → src/assets/title.webp
  * - bg-<敵の種類>：その敵のステージの戦闘背景、16:9・不透明 → src/assets/backgrounds/<種類>.webp
+ * - app-bg：画面全体の背景、9:16・不透明 → src/assets/app-bg.webp（#65）
  */
 import type { ImageShape } from './gemini.ts'
 
@@ -12,6 +13,7 @@ export type ArtPrompts = {
   title: string
   backgroundStyle: string
   backgrounds: Record<string, string>
+  appBackground: string
 }
 
 export type ArtTarget = {
@@ -44,6 +46,20 @@ export function resolveTarget(
         height: 480,
         fit: 'contain',
         quality: 82,
+      },
+    }
+  }
+  if (name === 'app-bg') {
+    return {
+      name,
+      prompt: prompts.appBackground,
+      shape: { aspectRatio: '9:16', transparent: false },
+      output: {
+        file: 'src/assets/app-bg.webp',
+        width: 540,
+        height: 960,
+        fit: 'cover',
+        quality: 70,
       },
     }
   }
@@ -85,6 +101,7 @@ export function targetNames(prompts: ArtPrompts): string[] {
   return [
     ...Object.keys(prompts.enemies),
     'title',
+    'app-bg',
     ...Object.keys(prompts.backgrounds).map((k) => `bg-${k}`),
   ]
 }

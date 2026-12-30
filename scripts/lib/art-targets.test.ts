@@ -7,6 +7,7 @@ const prompts: ArtPrompts = {
   title: 'TITLE',
   backgroundStyle: 'BG',
   backgrounds: { slime: 'MEADOW' },
+  appBackground: 'SKY',
 }
 
 describe('resolveTarget', () => {
@@ -33,12 +34,24 @@ describe('resolveTarget', () => {
     })
   })
 
+  it('画面全体の背景は9:16・不透明', () => {
+    const t = resolveTarget('app-bg', prompts)
+    expect(t?.prompt).toBe('SKY')
+    expect(t?.shape).toEqual({ aspectRatio: '9:16', transparent: false })
+    expect(t?.output.file).toBe('src/assets/app-bg.webp')
+  })
+
   it('知らない名前は undefined', () => {
     expect(resolveTarget('unknown', prompts)).toBeUndefined()
     expect(resolveTarget('bg-unknown', prompts)).toBeUndefined()
   })
 
   it('作れる絵の名前を一覧にする', () => {
-    expect(targetNames(prompts)).toEqual(['slime', 'title', 'bg-slime'])
+    expect(targetNames(prompts)).toEqual([
+      'slime',
+      'title',
+      'app-bg',
+      'bg-slime',
+    ])
   })
 })
