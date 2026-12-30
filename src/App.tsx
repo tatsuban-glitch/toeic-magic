@@ -9,6 +9,7 @@ import {
   nextTurn,
   startBattle,
   summarize,
+  type BattleBonus,
 } from './domain/battle.ts'
 import type { Random } from './domain/quiz.ts'
 import { reviewPool } from './domain/review.ts'
@@ -22,6 +23,9 @@ import {
 } from './domain/progress.ts'
 import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
 import { Profile } from './components/Profile.tsx'
+import { itemById, totalEffect } from './domain/gear.ts'
+import { GachaScreen } from './screens/GachaScreen.tsx'
+import { GearScreen } from './screens/GearScreen.tsx'
 import { TransferPanel } from './components/TransferPanel.tsx'
 import { decodeRecord, encodeRecord } from './storage/transfer.ts'
 import { BattleScreen } from './screens/BattleScreen.tsx'
@@ -40,12 +44,19 @@ import {
   emptyRecord,
   loadRecord,
   login,
+  pullGacha,
   saveRecord,
+  toggleEquip,
   summarizeRecord,
 } from './storage/record.ts'
 
 /** どの敵と戦うか。stage がなければ復習モード。xpAtStart は結果画面で増えた経験値を出すため */
-type Fight = { battle: BattleState; stage?: Stage; xpAtStart: number }
+type Fight = {
+  battle: BattleState
+  stage?: Stage
+  xpAtStart: number
+  stonesAtStart: number
+}
 
 type Screen =
   | { name: 'home' }
@@ -54,6 +65,8 @@ type Screen =
   | ({ name: 'result' } & Fight)
   | { name: 'record' }
   | { name: 'spellbook' }
+  | { name: 'gacha' }
+  | { name: 'gear' }
 
 type Props = {
   /** 出題する問題（すべてのレベル）。テストでは差し替える */
@@ -78,6 +91,14 @@ function App({
   })
   const [record, setRecord] = useState<LearningRecord>(initial.record)
   const level = levelInfo(record.xp)
+  const effect = totalEffect(record.equipped)
+  const bonus: BattleBonus = {
+    shield: effect.shield,
+    comboAt: effect.comboAt,
+    comboDamage: effect.comboDamage,
+    firstStrike: effect.firstStrike,
+  }
+  const pet = record.equipped.pet ? itemById(record.equipped.pet) : undefined
   const [sound, setSound] = useState(() => loadSoundEnabled())
 
   const toggleSound = () => {
@@ -129,10 +150,12 @@ function App({
         'normal',
         random,
         stage.hp,
-        playerMaxHp(level.level),
+        playerMaxHp(level.level) + effect.hp,
+        bonus,
       ),
       stage,
       xpAtStart: record.xp,
+      stonesAtStart: record.stones,
     })
 
   const startReview = () => {
@@ -145,9 +168,11 @@ function App({
         'review',
         random,
         undefined,
-        playerMaxHp(level.level),
+        playerMaxHp(level.level) + effect.hp,
+        bonus,
       ),
       xpAtStart: record.xp,
+      stonesAtStart: record.stones,
     })
   }
 
@@ -164,6 +189,8 @@ function App({
           onReview={startReview}
           onRecord={() => setScreen({ name: 'record' })}
           onSpellbook={() => setScreen({ name: 'spellbook' })}
+          onGacha={() => setScreen({ name: 'gacha' })}
+          onGear={() => setScreen({ name: 'gear' })}
           profile={
             <Profile
               level={level}
@@ -174,7 +201,8 @@ function App({
               )}
               rewarded={record.daily.date === today() && record.daily.rewarded}
               streakDays={record.streak.days}
-              loginBonus={initial.bonus?.xp}
+              loginBonus={initial.bonus}
+              stones={record.stones}
             />
           }
         />
@@ -192,6 +220,7 @@ function App({
       const { battle, stage } = screen
       return (
         <BattleScreen
+          pet={pet}
           battle={battle}
           enemy={stage ?? REVIEW_ENEMY}
           onAnswer={(i) => handleAnswer(screen, i)}
@@ -204,7 +233,7 @@ function App({
       )
     }
     case 'result': {
-      const { battle, stage, xpAtStart } = screen
+      const { battle, stage, xpAtStart, stonesAtStart } = screen
       const won = battleStatus(battle) === 'won'
       const before = levelInfo(xpAtStart).level
       const next = stage && won ? nextStage(stage.id) : undefined
@@ -216,12 +245,36 @@ function App({
           onNextStage={next ? () => startStage(next) : undefined}
           stars={stage ? battleStars(battle) : undefined}
           xpGained={record.xp - xpAtStart}
+          stonesGained={record.stones - stonesAtStart}
           levelUp={level.level > before ? level.level : undefined}
           onRetry={() => (stage ? startStage(stage) : startReview())}
           onHome={goHome}
         />
       )
     }
+    case 'gacha':
+      return (
+        <GachaScreen
+          stones={record.stones}
+          onPull={() => {
+            const result = pullGacha(record, random)
+            if (result) updateRecord(result.record)
+            return result
+          }}
+          onGear={() => setScreen({ name: 'gear' })}
+          onHome={goHome}
+        />
+      )
+    case 'gear':
+      return (
+        <GearScreen
+          items={record.items}
+          equipped={record.equipped}
+          onToggle={(id) => updateRecord(toggleEquip(record, id))}
+          onGacha={() => setScreen({ name: 'gacha' })}
+          onHome={goHome}
+        />
+      )
     case 'spellbook':
       return (
         <SpellbookScreen

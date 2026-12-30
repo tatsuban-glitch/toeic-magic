@@ -11,8 +11,10 @@ import {
   loadRecord,
   login,
   parseRecord,
+  pullGacha,
   saveRecord,
   summarizeRecord,
+  toggleEquip,
 } from './record.ts'
 
 const at = '2026-12-20T09:00:00.000Z'
@@ -181,7 +183,7 @@ describe('summarizeRecord', () => {
 describe('やり込み要素（#78〜#80）', () => {
   it('その日初めて開くとログインボーナス。前日に続けて開くと連続日数が増え、間が空くと1日目に戻る', () => {
     const first = login(emptyRecord(), '2026-12-30')
-    expect(first.bonus).toEqual({ days: 1, xp: 20 })
+    expect(first.bonus).toEqual({ days: 1, xp: 20, stones: 20 })
     expect(login(first.record, '2026-12-30').bonus).toBeUndefined()
     const next = login(first.record, '2026-12-31')
     expect(next.bonus?.days).toBe(2)
@@ -212,5 +214,65 @@ describe('やり込み要素（#78〜#80）', () => {
     })
     record = addProgress(record, '2026-12-31', { correct: true, combo: 1 })
     expect(record.daily).toMatchObject({ date: '2026-12-31', correct: 1 })
+  })
+})
+
+describe('ガチャと装備・ペット（#84）', () => {
+  it('魔石は最初に100。古い記録にも100を渡す', () => {
+    expect(emptyRecord().stones).toBe(100)
+    const old = { version: 1, answers: [], wrongIds: [] }
+    expect(parseRecord(JSON.stringify(old))).toMatchObject({
+      stones: 100,
+      items: [],
+      equipped: {},
+    })
+  })
+
+  it('ガチャは魔石100で引ける。かぶりは魔石に戻り、足りなければ引けない', () => {
+    const always = () => 0.5 // N の1つ目
+    const first = pullGacha(emptyRecord(), always)!
+    expect(first).toMatchObject({ duplicate: false, refund: 0 })
+    expect(first.record.stones).toBe(0)
+    expect(first.record.items).toEqual([first.item.id])
+    expect(pullGacha(first.record, always)).toBeUndefined()
+    const again = pullGacha({ ...first.record, stones: 100 }, always)!
+    expect(again).toMatchObject({ duplicate: true, refund: 20 })
+    expect(again.record.stones).toBe(20)
+    expect(again.record.items).toHaveLength(1)
+  })
+
+  it('持っているものだけ身につけられる。同じ枠は入れ替わり、もう一度押すと外れる', () => {
+    let record = { ...emptyRecord(), items: ['oak-staff', 'stardust-staff'] }
+    record = toggleEquip(record, 'oak-staff')
+    expect(record.equipped.staff).toBe('oak-staff')
+    record = toggleEquip(record, 'stardust-staff')
+    expect(record.equipped.staff).toBe('stardust-staff')
+    record = toggleEquip(record, 'stardust-staff')
+    expect(record.equipped.staff).toBeUndefined()
+    expect(toggleEquip(record, 'owl').equipped.pet).toBeUndefined()
+  })
+
+  it('勝利で星1つにつき魔石10。お守りで経験値、ペットで魔石が増える', () => {
+    const plain = addStageWin(emptyRecord(), '2026-12-30', 1, 3)
+    expect(plain.stones).toBe(130)
+    const geared = addStageWin(
+      {
+        ...emptyRecord(),
+        items: ['sage-charm', 'firefly-slime'],
+        equipped: { charm: 'sage-charm', pet: 'firefly-slime' },
+      },
+      '2026-12-30',
+      1,
+      3,
+    )
+    expect(geared.xp).toBe(39) // 30 の +30%
+    expect(geared.stones).toBe(133) // 30 の +10%
+  })
+
+  it('レベルが上がると魔石50', () => {
+    const record = { ...emptyRecord(), xp: 95 }
+    const next = addProgress(record, '2026-12-30', { correct: true, combo: 1 })
+    expect(next.xp).toBe(105)
+    expect(next.stones).toBe(150)
   })
 })

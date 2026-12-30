@@ -12,6 +12,8 @@ type Props = {
   onReview: () => void
   onRecord: () => void
   onSpellbook: () => void
+  onGacha?: () => void
+  onGear?: () => void
   /** レベル・ミッションの表示（#78・#80） */
   profile?: ReactNode
 }
@@ -24,6 +26,8 @@ export function HomeScreen({
   onReview,
   onRecord,
   onSpellbook,
+  onGacha,
+  onGear,
   profile,
 }: Props) {
   return (
@@ -59,6 +63,16 @@ export function HomeScreen({
         <p id="review-note" className={styles.note}>
           間違えた問題がまだないので、復習はできません。バトルで間違えた問題が、ここに出てきます。
         </p>
+      )}
+      {onGacha && (
+        <button type="button" className={styles.secondary} onClick={onGacha}>
+          ガチャ
+        </button>
+      )}
+      {onGear && (
+        <button type="button" className={styles.secondary} onClick={onGear}>
+          装備・ペット
+        </button>
       )}
       <button type="button" className={styles.secondary} onClick={onSpellbook}>
         魔法書

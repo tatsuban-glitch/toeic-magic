@@ -19,6 +19,25 @@ export const COMBO_DAMAGE = 2
 
 export type BattleMode = 'normal' | 'review'
 
+/** 装備・ペットからバトルに効く力（#84） */
+export type BattleBonus = {
+  /** 最初のN回の不正解でダメージを受けない */
+  shield: number
+  /** コンボが始まる正解の数。0なら既定の COMBO_THRESHOLD */
+  comboAt: number
+  /** コンボ中のダメージの上乗せ */
+  comboDamage: number
+  /** バトルの最初の正解のダメージの上乗せ */
+  firstStrike: number
+}
+
+export const NO_BONUS: BattleBonus = {
+  shield: 0,
+  comboAt: 0,
+  comboDamage: 0,
+  firstStrike: 0,
+}
+
 export type BattleAnswer = {
   questionId: string
   selectedIndex: number
@@ -27,6 +46,8 @@ export type BattleAnswer = {
   damage: number
   /** この回答の時点で続いている正解の数（不正解なら0） */
   combo: number
+  /** 不正解だったが、装備・ペットの守りでダメージを受けなかった（#84） */
+  blocked?: boolean
 }
 
 export type BattleState = {
@@ -43,6 +64,10 @@ export type BattleState = {
   /** 今続いている正解の数 */
   combo: number
   answers: BattleAnswer[]
+  /** 装備・ペットの力（#84） */
+  bonus: BattleBonus
+  /** 残っている守りの回数 */
+  shieldLeft: number
 }
 
 /**
@@ -64,6 +89,7 @@ export function startBattle(
   random: Random = Math.random,
   enemyHp: number = ENEMY_MAX_HP,
   playerHp: number = PLAYER_MAX_HP,
+  bonus: BattleBonus = NO_BONUS,
 ): BattleState {
   if (pool.length === 0) {
     throw new Error('出題できる問題がない')
@@ -82,7 +108,14 @@ export function startBattle(
     playerHp,
     combo: 0,
     answers: [],
+    bonus,
+    shieldLeft: bonus.shield,
   }
+}
+
+/** コンボで攻撃が強くなる正解の数 */
+export function comboThreshold(state: BattleState): number {
+  return state.bonus.comboAt || COMBO_THRESHOLD
 }
 
 /** 今の問題 */
@@ -116,16 +149,29 @@ export function answer(state: BattleState, selectedIndex: number): BattleState {
   const correct = selectedIndex === turn.correctIndex
   const combo = correct ? state.combo + 1 : 0
   // 復習モードは全問を解き直すのが目的なので、コンボで攻撃を強くしない
-  const boosted = state.mode === 'normal' && combo >= COMBO_THRESHOLD
-  const damage = !correct ? 0 : boosted ? COMBO_DAMAGE : 1
+  const boosted = state.mode === 'normal' && combo >= comboThreshold(state)
+  const firstCorrect = correct && !state.answers.some((a) => a.correct)
+  const damage = !correct
+    ? 0
+    : (boosted ? COMBO_DAMAGE + state.bonus.comboDamage : 1) +
+      (firstCorrect ? state.bonus.firstStrike : 0)
+  const blocked = !correct && state.shieldLeft > 0
   return {
     ...state,
     enemyHp: Math.max(0, state.enemyHp - damage),
-    playerHp: correct ? state.playerHp : state.playerHp - 1,
+    playerHp: correct || blocked ? state.playerHp : state.playerHp - 1,
+    shieldLeft: blocked ? state.shieldLeft - 1 : state.shieldLeft,
     combo,
     answers: [
       ...state.answers,
-      { questionId: turn.question.id, selectedIndex, correct, damage, combo },
+      {
+        questionId: turn.question.id,
+        selectedIndex,
+        correct,
+        damage,
+        combo,
+        ...(blocked ? { blocked } : {}),
+      },
     ],
   }
 }

@@ -11,8 +11,24 @@ import {
   XP_PER_WIN,
   allMissionsDone,
   emptyDaily,
+  levelInfo,
   previousDate,
 } from '../domain/progress.ts'
+import {
+  DUPLICATE_REFUND,
+  GACHA_COST,
+  type Item,
+  STARTING_STONES,
+  STONES_DAILY,
+  STONES_LEVEL_UP,
+  STONES_LOGIN,
+  STONES_PER_STAR,
+  boost,
+  itemById,
+  rollGacha,
+  totalEffect,
+} from '../domain/gear.ts'
+import type { Random } from '../domain/quiz.ts'
 
 export const STORAGE_KEY = 'toeic-magic:v1'
 /** 保存する回答の上限。超えたら古いものから消す（localStorageの容量対策） */
@@ -49,6 +65,20 @@ const LearningRecordSchema = z.object({
   streak: z
     .object({ last: z.string(), days: z.number().int().min(0) })
     .default({ last: '', days: 0 }),
+  // ここから下は #84 で追加
+  /** 魔石（ガチャに使う。課金はない） */
+  stones: z.number().int().min(0).default(STARTING_STONES),
+  /** 持っている装備・ペットのID */
+  items: z.array(z.string()).default([]),
+  /** 身につけている装備・ペット（枠ごとにID） */
+  equipped: z
+    .object({
+      staff: z.string().optional(),
+      robe: z.string().optional(),
+      charm: z.string().optional(),
+      pet: z.string().optional(),
+    })
+    .default({}),
 })
 
 export type RecordedAnswer = z.infer<typeof RecordedAnswerSchema>
@@ -64,6 +94,9 @@ export function emptyRecord(): LearningRecord {
     stars: {},
     daily: emptyDaily(''),
     streak: { last: '', days: 0 },
+    stones: STARTING_STONES,
+    items: [],
+    equipped: {},
   }
 }
 
@@ -175,6 +208,19 @@ export function summarizeRecord(record: LearningRecord): RecordSummary {
 
 // ---- やり込み要素（#78〜#80） ----
 
+/** 経験値を足す。レベルが上がった分だけ魔石も渡す（#84） */
+function gainXp(record: LearningRecord, amount: number): LearningRecord {
+  const before = levelInfo(record.xp).level
+  const xp = record.xp + amount
+  const ups = levelInfo(xp).level - before
+  return { ...record, xp, stones: record.stones + ups * STONES_LEVEL_UP }
+}
+
+/** バトルでもらう経験値。装備・ペットで増える */
+function battleXp(record: LearningRecord, amount: number): number {
+  return boost(amount, totalEffect(record.equipped).xpRate)
+}
+
 function dailyOf(record: LearningRecord, today: string) {
   return record.daily.date === today ? record.daily : emptyDaily(today)
 }
@@ -182,17 +228,20 @@ function dailyOf(record: LearningRecord, today: string) {
 /** ミッションを全部達成していて、まだごほうびを受け取っていなければ渡す */
 function rewardDaily(record: LearningRecord): LearningRecord {
   if (record.daily.rewarded || !allMissionsDone(record.daily)) return record
-  return {
-    ...record,
-    xp: record.xp + XP_DAILY_COMPLETE,
-    daily: { ...record.daily, rewarded: true },
-  }
+  return gainXp(
+    {
+      ...record,
+      stones: record.stones + STONES_DAILY,
+      daily: { ...record.daily, rewarded: true },
+    },
+    XP_DAILY_COMPLETE,
+  )
 }
 
 export type LoginResult = {
   record: LearningRecord
-  /** その日初めて開いたときだけ：連続日数ともらった経験値 */
-  bonus?: { days: number; xp: number }
+  /** その日初めて開いたときだけ：連続日数ともらった経験値・魔石 */
+  bonus?: { days: number; xp: number; stones: number }
 }
 
 /** アプリを開いたときに呼ぶ。その日初めてならログインボーナスを渡し、連続日数を数える */
@@ -201,13 +250,16 @@ export function login(record: LearningRecord, today: string): LoginResult {
   const days =
     record.streak.last === previousDate(today) ? record.streak.days + 1 : 1
   return {
-    record: {
-      ...record,
-      xp: record.xp + XP_LOGIN,
-      streak: { last: today, days },
-      daily: dailyOf(record, today),
-    },
-    bonus: { days, xp: XP_LOGIN },
+    record: gainXp(
+      {
+        ...record,
+        stones: record.stones + STONES_LOGIN,
+        streak: { last: today, days },
+        daily: dailyOf(record, today),
+      },
+      XP_LOGIN,
+    ),
+    bonus: { days, xp: XP_LOGIN, stones: STONES_LOGIN },
   }
 }
 
@@ -218,9 +270,9 @@ export function addProgress(
   { correct, combo }: { correct: boolean; combo: number },
 ): LearningRecord {
   const daily = dailyOf(record, today)
+  const gained = gainXp(record, correct ? battleXp(record, XP_PER_CORRECT) : 0)
   return rewardDaily({
-    ...record,
-    xp: record.xp + (correct ? XP_PER_CORRECT : 0),
+    ...gained,
     daily: {
       ...daily,
       correct: daily.correct + (correct ? 1 : 0),
@@ -238,10 +290,60 @@ export function addStageWin(
 ): LearningRecord {
   const daily = dailyOf(record, today)
   const key = String(stageId)
+  const gained = gainXp(record, battleXp(record, XP_PER_WIN))
+  const stones = boost(
+    STONES_PER_STAR * stars,
+    totalEffect(record.equipped).stoneRate,
+  )
   return rewardDaily({
-    ...record,
-    xp: record.xp + XP_PER_WIN,
+    ...gained,
+    stones: gained.stones + stones,
     stars: { ...record.stars, [key]: Math.max(record.stars[key] ?? 0, stars) },
     daily: { ...daily, wins: daily.wins + 1 },
   })
+}
+
+// ---- ガチャと装備・ペット（#84） ----
+
+export type GachaResult = {
+  record: LearningRecord
+  item: Item
+  /** もう持っていた（魔石に戻した） */
+  duplicate: boolean
+  /** かぶりで戻った魔石 */
+  refund: number
+}
+
+/** ガチャを1回引く。魔石が足りなければ undefined */
+export function pullGacha(
+  record: LearningRecord,
+  random: Random = Math.random,
+): GachaResult | undefined {
+  if (record.stones < GACHA_COST) return undefined
+  const item = rollGacha(random)
+  const duplicate = record.items.includes(item.id)
+  const refund = duplicate ? DUPLICATE_REFUND[item.rarity] : 0
+  return {
+    record: {
+      ...record,
+      stones: record.stones - GACHA_COST + refund,
+      items: duplicate ? record.items : [...record.items, item.id],
+    },
+    item,
+    duplicate,
+    refund,
+  }
+}
+
+/** 持っている装備・ペットを身につける。同じ枠のものは外れる。もう身につけていれば外す */
+export function toggleEquip(
+  record: LearningRecord,
+  itemId: string,
+): LearningRecord {
+  const item = itemById(itemId)
+  if (!item || !record.items.includes(itemId)) return record
+  const equipped = { ...record.equipped }
+  if (equipped[item.slot] === itemId) delete equipped[item.slot]
+  else equipped[item.slot] = itemId
+  return { ...record, equipped }
 }

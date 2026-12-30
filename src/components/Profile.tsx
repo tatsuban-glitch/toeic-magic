@@ -8,8 +8,10 @@ type Props = {
   rewarded: boolean
   /** ログインの連続日数 */
   streakDays: number
-  /** その日初めて開いたときのボーナス（経験値） */
-  loginBonus?: number
+  /** その日初めて開いたときのボーナス */
+  loginBonus?: { xp: number; stones: number }
+  /** 魔石（#84） */
+  stones: number
 }
 
 /** ホームの上に出す、レベル・経験値・ログインボーナス・今日のミッション（#78・#80） */
@@ -19,19 +21,23 @@ export function Profile({
   rewarded,
   streakDays,
   loginBonus,
+  stones,
 }: Props) {
   const percent = Math.round((level.current / level.needed) * 100)
   return (
     <section className={styles.card} aria-label="冒険の記録">
       {loginBonus !== undefined && (
         <p className={styles.bonus} role="status">
-          ログインボーナス：連続{streakDays}日目 +{loginBonus} EXP
+          ログインボーナス：連続{streakDays}日目 +{loginBonus.xp} EXP・魔石+
+          {loginBonus.stones}
         </p>
       )}
       <div className={styles.levelRow}>
         <span className={styles.level}>Lv.{level.level}</span>
         <span className={styles.title}>{level.title}</span>
-        <span className={styles.streak}>連続{streakDays}日</span>
+        <span className={styles.streak}>
+          連続{streakDays}日・魔石 {stones}
+        </span>
       </div>
       <div
         className={styles.track}

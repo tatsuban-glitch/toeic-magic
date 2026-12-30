@@ -2,11 +2,13 @@ import { Enemy, type EnemyKind } from '../components/Enemy.tsx'
 import { HpBar } from '../components/HpBar.tsx'
 import {
   type BattleState,
-  COMBO_THRESHOLD,
   battleStatus,
+  comboThreshold,
   currentTurn,
   isAnswered,
 } from '../domain/battle.ts'
+import { ItemArt } from '../components/ItemArt.tsx'
+import type { Item } from '../domain/gear.ts'
 import { Explanation } from './Explanation.tsx'
 import styles from './screens.module.css'
 
@@ -17,6 +19,8 @@ const DEFAULT_ENEMY: EnemyInfo = { kind: 'slime', name: '霧のスライム' }
 type Props = {
   battle: BattleState
   enemy?: EnemyInfo
+  /** 連れているペット（#84） */
+  pet?: Item
   onAnswer: (selectedIndex: number) => void
   onNext: () => void
   onFinish: () => void
@@ -25,6 +29,7 @@ type Props = {
 export function BattleScreen({
   battle,
   enemy = DEFAULT_ENEMY,
+  pet,
   onAnswer,
   onNext,
   onFinish,
@@ -34,7 +39,8 @@ export function BattleScreen({
   const finished = battleStatus(battle) !== 'playing'
   const lastAnswer = answered ? battle.answers[battle.index] : undefined
   const { question } = turn
-  const damaged = lastAnswer !== undefined && !lastAnswer.correct
+  const damaged =
+    lastAnswer !== undefined && !lastAnswer.correct && !lastAnswer.blocked
 
   return (
     <main className={`${styles.screen} ${damaged ? styles.damaged : ''}`}>
@@ -59,6 +65,13 @@ export function BattleScreen({
           max={battle.playerMaxHp}
           variant="player"
         />
+        {pet && (
+          <p className={styles.petBadge}>
+            <ItemArt item={pet} size="small" />
+            {pet.name}がいっしょに戦っている
+            {battle.shieldLeft > 0 && `（守り あと${battle.shieldLeft}回）`}
+          </p>
+        )}
       </div>
 
       <p className={styles.progress}>
@@ -68,7 +81,7 @@ export function BattleScreen({
       {battle.combo >= 2 && (
         <p className={styles.combo} aria-live="polite">
           {battle.combo}コンボ
-          {battle.mode === 'normal' && battle.combo >= COMBO_THRESHOLD
+          {battle.mode === 'normal' && battle.combo >= comboThreshold(battle)
             ? '！ 攻撃力アップ'
             : ''}
         </p>
@@ -87,6 +100,7 @@ export function BattleScreen({
           correct={lastAnswer.correct}
           damage={lastAnswer.damage}
           combo={lastAnswer.combo}
+          blocked={lastAnswer.blocked}
           isLast={finished}
           onNext={finished ? onFinish : onNext}
         />

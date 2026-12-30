@@ -445,3 +445,155 @@
   word-break: break-all;
   resize: vertical;
 }
+
+/* ガチャと装備・ペット（#84） */
+.stones {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: bold;
+  text-align: center;
+}
+
+.gachaResult {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 2px solid var(--panel-border);
+  border-radius: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+  text-align: center;
+  animation: gacha-pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.gachaSr {
+  border-color: #ffd34d;
+  box-shadow:
+    0 0 24px rgb(255 211 77 / 0.55),
+    var(--panel-shadow);
+}
+
+@keyframes gacha-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6) rotate(-4deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gachaResult {
+    animation: none;
+  }
+}
+
+.rarity {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+
+.itemName {
+  margin: 0;
+  font-weight: bold;
+}
+
+.gachaNew {
+  margin: 0;
+  color: var(--color-correct);
+  font-weight: bold;
+}
+
+.gearList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.gearItem {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  width: 100%;
+  padding: 0.375rem 0.625rem;
+  border: 2px solid var(--panel-border);
+  border-radius: 0.875rem;
+  background: var(--panel-bg);
+  color: var(--color-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.gearOn {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 10px rgb(255 211 77 / 0.45);
+}
+
+.gearText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  font-size: 0.8125rem;
+}
+
+.gearText strong {
+  font-size: 0.9375rem;
+}
+
+.rarityTag {
+  margin-left: 0.375rem;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+}
+
+.gearState {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+.gearOn .gearState {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+.gearLocked {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.375rem 0.625rem;
+  border: 2px dashed var(--panel-border);
+  border-radius: 0.875rem;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.gearMystery {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.625rem;
+  background: #1a1833;
+  font-weight: bold;
+}
+
+.petBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
