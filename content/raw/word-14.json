@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0264",
+    "type": "word",
+    "level": 600,
+    "prompt": "adequate",
+    "choices": ["十分な", "不足した", "高価な", "危険な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Make sure there is adequate lighting in the room.",
+        "ja": "部屋に十分な明かりがあることを確かめてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0265",
+    "type": "word",
+    "level": 600,
+    "prompt": "alternative",
+    "choices": ["主な目的", "最終結果", "代わりの手段", "追加料金"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We need an alternative to air travel.",
+        "ja": "飛行機の代わりになる手段が必要だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0266",
+    "type": "word",
+    "level": 600,
+    "prompt": "appliance",
+    "choices": ["事務用品", "家電製品", "建築資材", "食料品"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The store sells kitchen appliances.",
+        "ja": "その店は台所用の家電製品を売っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0267",
+    "type": "word",
+    "level": 600,
+    "prompt": "assess",
+    "choices": ["拒否する", "隠す", "延期する", "評価する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The team will assess the risks of the plan.",
+        "ja": "チームはその計画の危険を評価する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0268",
+    "type": "word",
+    "level": 600,
+    "prompt": "authorize",
+    "choices": ["禁止する", "要約する", "許可する", "延長する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Only the manager can authorize refunds.",
+        "ja": "返金を許可できるのは部長だけだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0269",
+    "type": "word",
+    "level": 600,
+    "prompt": "beverage",
+    "choices": ["飲み物", "お菓子", "調味料", "食器"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Hot beverages are served in the lobby.",
+        "ja": "ロビーで温かい飲み物が出される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0270",
+    "type": "word",
+    "level": 600,
+    "prompt": "candidate",
+    "choices": ["経営者", "通訳者", "出席者", "候補者"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We interviewed five candidates for the job.",
+        "ja": "その仕事のために5人の候補者を面接した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0271",
+    "type": "word",
+    "level": 600,
+    "prompt": "clarify",
+    "choices": ["複雑にする", "明確にする", "取り消す", "繰り返す"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Could you clarify what you mean?",
+        "ja": "おっしゃる意味をはっきりさせていただけますか。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0272",
+    "type": "word",
+    "level": 600,
+    "prompt": "component",
+    "choices": ["説明書", "部品", "完成品", "梱包材"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The factory imports electronic components.",
+        "ja": "その工場は電子部品を輸入している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0273",
+    "type": "word",
+    "level": 600,
+    "prompt": "consult",
+    "choices": ["命令する", "反論する", "相談する", "無視する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please consult your doctor before taking this medicine.",
+        "ja": "この薬を飲む前に医師に相談してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0274",
+    "type": "word",
+    "level": 600,
+    "prompt": "courteous",
+    "choices": ["礼儀正しい", "無礼な", "怠惰な", "不注意な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The hotel staff were very courteous.",
+        "ja": "ホテルの従業員はとても礼儀正しかった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0275",
+    "type": "word",
+    "level": 600,
+    "prompt": "deposit",
+    "choices": ["借金", "税金", "罰金", "預金"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She made a deposit at the bank.",
+        "ja": "彼女は銀行に預金した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0276",
+    "type": "word",
+    "level": 600,
+    "prompt": "enroll",
+    "choices": ["退会する", "欠席する", "卒業する", "入会する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Many employees enrolled in the language course.",
+        "ja": "多くの社員がその語学講座に申し込んだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0277",
+    "type": "word",
+    "level": 600,
+    "prompt": "exceed",
+    "choices": ["下回る", "超える", "保つ", "減らす"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Sales exceeded our expectations.",
+        "ja": "売上は予想を上回った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0278",
+    "type": "word",
+    "level": 600,
+    "prompt": "expire",
+    "choices": ["更新される", "始まる", "期限が切れる", "延長される"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "My driver's license expires next month.",
+        "ja": "私の運転免許証は来月期限が切れる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0279",
+    "type": "word",
+    "level": 600,
+    "prompt": "fragile",
+    "choices": ["壊れやすい", "丈夫な", "重い", "柔らかい"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please handle the fragile items with care.",
+        "ja": "壊れやすい品物は丁寧に扱ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0280",
+    "type": "word",
+    "level": 600,
+    "prompt": "identify",
+    "choices": ["隠す", "忘れる", "特定する", "交換する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We need to identify the cause of the problem.",
+        "ja": "問題の原因を特定する必要がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0281",
+    "type": "word",
+    "level": 600,
+    "prompt": "indicate",
+    "choices": ["隠す", "否定する", "忘れる", "示す"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The survey indicates that customers are satisfied.",
+        "ja": "調査は顧客が満足していることを示している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0282",
+    "type": "word",
+    "level": 600,
+    "prompt": "invest",
+    "choices": ["投資する", "浪費する", "借りる", "寄付する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company invested heavily in new technology.",
+        "ja": "その会社は新しい技術に多額の投資をした。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0283",
+    "type": "word",
+    "level": 600,
+    "prompt": "modify",
+    "choices": ["保存する", "修正する", "印刷する", "削除する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We modified the design based on customer feedback.",
+        "ja": "顧客の意見をもとに設計を修正した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

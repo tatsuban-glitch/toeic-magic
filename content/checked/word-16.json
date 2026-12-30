@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0304",
+    "type": "word",
+    "prompt": "accessible",
+    "level": 700,
+    "choices": ["利用しやすい", "立ち入り禁止の", "高価な", "古びた"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The building is accessible by wheelchair.",
+        "ja": "その建物は車いすで利用できる。"
+      }
+    }
+  },
+  {
+    "id": "w-0305",
+    "type": "word",
+    "prompt": "affiliate",
+    "level": 700,
+    "choices": ["競合他社", "取引銀行", "系列会社", "下請け業者"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company has affiliates in ten countries.",
+        "ja": "その会社は10か国に系列会社がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0306",
+    "type": "word",
+    "prompt": "ambiguous",
+    "level": 700,
+    "choices": ["明確な", "あいまいな", "簡潔な", "正確な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The instructions were ambiguous.",
+        "ja": "その指示はあいまいだった。"
+      }
+    }
+  },
+  {
+    "id": "w-0307",
+    "type": "word",
+    "prompt": "bulk",
+    "level": 700,
+    "choices": ["少量", "見本", "特注", "大量"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We buy paper in bulk to save money.",
+        "ja": "費用を節約するため紙をまとめ買いしている。"
+      }
+    }
+  },
+  {
+    "id": "w-0308",
+    "type": "word",
+    "prompt": "commodity",
+    "level": 700,
+    "choices": ["負債", "設備", "商品", "報酬"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Coffee is one of the most traded commodities.",
+        "ja": "コーヒーは最も取引されている商品の1つだ。"
+      }
+    }
+  },
+  {
+    "id": "w-0309",
+    "type": "word",
+    "prompt": "compile",
+    "level": 700,
+    "choices": ["まとめる", "破棄する", "隠す", "分ける"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She compiled a list of potential clients.",
+        "ja": "彼女は見込み客の一覧をまとめた。"
+      }
+    }
+  },
+  {
+    "id": "w-0310",
+    "type": "word",
+    "prompt": "confidential",
+    "level": 700,
+    "choices": ["公開の", "無料の", "一時的な", "機密の"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This information is strictly confidential.",
+        "ja": "この情報は極秘だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0311",
+    "type": "word",
+    "prompt": "consensus",
+    "level": 700,
+    "choices": ["対立", "合意", "命令", "誤解"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The team reached a consensus on the budget.",
+        "ja": "チームは予算について合意に達した。"
+      }
+    }
+  },
+  {
+    "id": "w-0312",
+    "type": "word",
+    "prompt": "credential",
+    "level": 700,
+    "choices": ["請求書", "資格証明", "苦情", "推測"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please bring your credentials to the interview.",
+        "ja": "面接には資格を証明する書類を持参してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0313",
+    "type": "word",
+    "prompt": "deduct",
+    "level": 700,
+    "choices": ["加える", "倍にする", "差し引く", "返す"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Taxes are deducted from your salary.",
+        "ja": "税金は給料から差し引かれる。"
+      }
+    }
+  },
+  {
+    "id": "w-0314",
+    "type": "word",
+    "prompt": "defer",
+    "level": 700,
+    "choices": ["延期する", "早める", "取り消す", "決定する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The decision was deferred until next month.",
+        "ja": "その決定は来月まで延期された。"
+      }
+    }
+  },
+  {
+    "id": "w-0315",
+    "type": "word",
+    "prompt": "diligent",
+    "level": 700,
+    "choices": ["怠惰な", "無礼な", "無関心な", "勤勉な"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "He is a diligent and reliable worker.",
+        "ja": "彼は勤勉で信頼できる働き手だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0316",
+    "type": "word",
+    "prompt": "enhance",
+    "level": 700,
+    "choices": ["損なう", "隠す", "減らす", "高める"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new design enhances the product's appeal.",
+        "ja": "新しいデザインが製品の魅力を高めている。"
+      }
+    }
+  },
+  {
+    "id": "w-0317",
+    "type": "word",
+    "prompt": "entitle",
+    "level": 700,
+    "choices": ["罰を与える", "資格を与える", "名前を消す", "義務を免じる"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Members are entitled to a 10 percent discount.",
+        "ja": "会員は10パーセントの割引を受けられる。"
+      }
+    }
+  },
+  {
+    "id": "w-0318",
+    "type": "word",
+    "prompt": "exempt",
+    "level": 700,
+    "choices": ["義務のある", "高額な", "免除された", "違法な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Small businesses are exempt from this tax.",
+        "ja": "小規模事業者はこの税を免除されている。"
+      }
+    }
+  },
+  {
+    "id": "w-0319",
+    "type": "word",
+    "prompt": "forecast",
+    "level": 700,
+    "choices": ["予測", "記録", "反省", "結論"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The sales forecast for next year is positive.",
+        "ja": "来年の売上予測は明るい。"
+      }
+    }
+  },
+  {
+    "id": "w-0320",
+    "type": "word",
+    "prompt": "hospitality",
+    "level": 700,
+    "choices": ["無関心", "競争", "もてなし", "規律"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Thank you for your warm hospitality.",
+        "ja": "温かいおもてなしをありがとうございました。"
+      }
+    }
+  },
+  {
+    "id": "w-0321",
+    "type": "word",
+    "prompt": "inaugural",
+    "level": 700,
+    "choices": ["最後の", "臨時の", "非公式の", "最初の"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The inaugural flight departed on time.",
+        "ja": "初便は定刻に出発した。"
+      }
+    }
+  },
+  {
+    "id": "w-0322",
+    "type": "word",
+    "prompt": "inclement",
+    "level": 700,
+    "choices": ["荒れ模様の", "穏やかな", "乾燥した", "暖かい"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The event was canceled due to inclement weather.",
+        "ja": "悪天候のためその催しは中止された。"
+      }
+    }
+  },
+  {
+    "id": "w-0323",
+    "type": "word",
+    "prompt": "influx",
+    "level": 700,
+    "choices": ["流出", "流入", "停滞", "減少"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The city saw an influx of tourists this summer.",
+        "ja": "この夏、その都市には観光客が押し寄せた。"
+      }
+    }
+  }
+]

@@ -9,10 +9,10 @@ import word from './word.json'
  */
 export const allQuestions = [...word, ...grammar] as Question[]
 
-/** 指定した難易度の問題だけに絞る */
-export function questionsForLevel(
+/** 指定した難易度（複数なら、そのどれか）の問題だけに絞る */
+export function questionsForLevels(
   questions: readonly Question[],
-  level: number,
+  levels: readonly number[],
 ): Question[] {
-  return questions.filter((q) => q.level === level)
+  return questions.filter((q) => levels.includes(q.level))
 }

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { loadSoundEnabled, playSfx, saveSoundEnabled } from './audio/sfx.ts'
 import type { Question } from './data/schema.ts'
-import { allQuestions, questionsForLevel } from './data/questions/index.ts'
+import { allQuestions, questionsForLevels } from './data/questions/index.ts'
 import {
   type BattleState,
   answer,
@@ -91,7 +91,7 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
       name: 'battle',
       // そのステージの難易度の問題だけを出す（#68）
       battle: startBattle(
-        questionsForLevel(questions, stage.level),
+        questionsForLevels(questions, stage.levels),
         'normal',
         random,
         stage.hp,

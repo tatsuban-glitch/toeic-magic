@@ -1,4 +1,4 @@
-import { STAGES, type Stage, isUnlocked } from '../domain/stages.ts'
+import { STAGES, type Stage, isUnlocked, levelLabel } from '../domain/stages.ts'
 import styles from './screens.module.css'
 
 type Props = {
@@ -30,7 +30,7 @@ export function StageScreen({ clearedStage, onSelect, onHome }: Props) {
               >
                 <span className={styles.stageNo}>
                   ステージ{stage.id}
-                  {stage.boss && ' ・ ボス'} ・ {stage.level}点レベル
+                  {stage.boss && ' ・ ボス'} ・ {levelLabel(stage)}
                 </span>
                 <span className={styles.stageName}>
                   {unlocked ? stage.name : '？？？'}

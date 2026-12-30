@@ -1,0 +1,407 @@
+[
+  {
+    "id": "w-0344",
+    "type": "word",
+    "level": 800,
+    "prompt": "accolade",
+    "choices": ["栄誉", "非難", "罰金", "警告"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The restaurant has received many accolades.",
+        "ja": "そのレストランは多くの栄誉を受けている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0345",
+    "type": "word",
+    "level": 800,
+    "prompt": "adverse",
+    "choices": ["有利な", "中立の", "不利な", "無関係な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The storm had an adverse effect on sales.",
+        "ja": "嵐は売上に悪い影響を与えた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0346",
+    "type": "word",
+    "level": 800,
+    "prompt": "allegation",
+    "choices": ["証明", "申し立て", "謝罪", "撤回"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company denied the allegations.",
+        "ja": "その会社は申し立てを否定した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0347",
+    "type": "word",
+    "level": 800,
+    "prompt": "apportion",
+    "choices": ["独占する", "没収する", "隠す", "配分する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The costs will be apportioned among the partners.",
+        "ja": "費用は共同経営者の間で配分される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0348",
+    "type": "word",
+    "level": 800,
+    "prompt": "arbitration",
+    "choices": ["訴訟の取り下げ", "合併", "仲裁", "宣伝"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The dispute was settled through arbitration.",
+        "ja": "その紛争は仲裁によって解決した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0349",
+    "type": "word",
+    "level": 800,
+    "prompt": "augment",
+    "choices": ["増やす", "減らす", "保つ", "分ける"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She took a part-time job to augment her income.",
+        "ja": "彼女は収入を増やすためにパートの仕事を始めた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0350",
+    "type": "word",
+    "level": 800,
+    "prompt": "cohesive",
+    "choices": ["ばらばらな", "攻撃的な", "消極的な", "まとまりのある"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The team is small but cohesive.",
+        "ja": "そのチームは小さいがまとまりがある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0351",
+    "type": "word",
+    "level": 800,
+    "prompt": "comprehensive",
+    "choices": ["部分的な", "包括的な", "表面的な", "一時的な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The report provides a comprehensive analysis.",
+        "ja": "その報告書は包括的な分析を示している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0352",
+    "type": "word",
+    "level": 800,
+    "prompt": "concur",
+    "choices": ["反対する", "同意する", "延期する", "辞退する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I concur with your assessment.",
+        "ja": "あなたの評価に同意します。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0353",
+    "type": "word",
+    "level": 800,
+    "prompt": "consignment",
+    "choices": ["完成品", "見本品", "委託品", "不良品"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The first consignment of goods arrived today.",
+        "ja": "最初の委託品が今日届いた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0354",
+    "type": "word",
+    "level": 800,
+    "prompt": "cordial",
+    "choices": ["心からの", "冷淡な", "形式だけの", "敵対的な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We received a cordial welcome.",
+        "ja": "私たちは心のこもった歓迎を受けた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0355",
+    "type": "word",
+    "level": 800,
+    "prompt": "culminate",
+    "choices": [
+      "最初から失敗する",
+      "途中でやめる",
+      "後戻りする",
+      "最終的に〜に至る"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Years of research culminated in a new drug.",
+        "ja": "長年の研究が実を結び、新薬が生まれた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0356",
+    "type": "word",
+    "level": 800,
+    "prompt": "deficit",
+    "choices": ["黒字", "配当", "貯蓄", "赤字"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company reported a budget deficit.",
+        "ja": "その会社は予算の赤字を報告した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0357",
+    "type": "word",
+    "level": 800,
+    "prompt": "depreciate",
+    "choices": ["価値が上がる", "価値が下がる", "安定する", "倍増する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Cars depreciate quickly in the first year.",
+        "ja": "車は最初の1年で急速に価値が下がる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0358",
+    "type": "word",
+    "level": 800,
+    "prompt": "detrimental",
+    "choices": ["有益な", "無害な", "有害な", "必要な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Stress can be detrimental to your health.",
+        "ja": "ストレスは健康に害を及ぼしうる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0359",
+    "type": "word",
+    "level": 800,
+    "prompt": "discontinue",
+    "choices": ["生産を中止する", "増産する", "発売する", "値下げする"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The manufacturer discontinued the old model.",
+        "ja": "メーカーは古い型の生産を中止した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0360",
+    "type": "word",
+    "level": 800,
+    "prompt": "disseminate",
+    "choices": ["隠す", "集める", "広める", "制限する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The results will be disseminated to all staff.",
+        "ja": "結果は全職員に周知される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0361",
+    "type": "word",
+    "level": 800,
+    "prompt": "equitable",
+    "choices": ["不公平な", "恣意的な", "過剰な", "公平な"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We want an equitable distribution of work.",
+        "ja": "仕事を公平に分担したい。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0362",
+    "type": "word",
+    "level": 800,
+    "prompt": "escalate",
+    "choices": ["段階的に拡大する", "急に消える", "安定する", "縮小する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The dispute escalated into a strike.",
+        "ja": "その争いはストライキにまで発展した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0363",
+    "type": "word",
+    "level": 800,
+    "prompt": "facilitate",
+    "choices": ["妨げる", "促進する", "遅らせる", "禁止する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new software will facilitate communication.",
+        "ja": "新しいソフトウェアが意思疎通を容易にする。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

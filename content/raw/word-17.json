@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0324",
+    "type": "word",
+    "level": 700,
+    "prompt": "itemize",
+    "choices": ["項目別にする", "まとめて捨てる", "値上げする", "暗記する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please itemize all your expenses.",
+        "ja": "経費をすべて項目別に書き出してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0325",
+    "type": "word",
+    "level": 700,
+    "prompt": "liaison",
+    "choices": ["反対派", "監視役", "連絡係", "競争相手"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She acts as a liaison between the two departments.",
+        "ja": "彼女は2つの部署の連絡係を務めている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0326",
+    "type": "word",
+    "level": 700,
+    "prompt": "merger",
+    "choices": ["分割", "合併", "倒産", "設立"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The merger created the largest bank in the country.",
+        "ja": "その合併で国内最大の銀行が生まれた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0327",
+    "type": "word",
+    "level": 700,
+    "prompt": "negligible",
+    "choices": ["莫大な", "重大な", "急激な", "ごくわずかな"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The difference in price is negligible.",
+        "ja": "価格の差はごくわずかだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0328",
+    "type": "word",
+    "level": 700,
+    "prompt": "oblige",
+    "choices": ["禁止する", "免除する", "義務づける", "提案する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The law obliges employers to provide safety training.",
+        "ja": "法律は雇用主に安全研修の実施を義務づけている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0329",
+    "type": "word",
+    "level": 700,
+    "prompt": "optimal",
+    "choices": ["最適な", "最悪の", "平凡な", "不要な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We are looking for the optimal solution.",
+        "ja": "私たちは最適な解決策を探している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0330",
+    "type": "word",
+    "level": 700,
+    "prompt": "overdue",
+    "choices": ["前払いの", "無料の", "予定どおりの", "期限を過ぎた"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This library book is two weeks overdue.",
+        "ja": "この図書館の本は返却期限を2週間過ぎている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0331",
+    "type": "word",
+    "level": 700,
+    "prompt": "perishable",
+    "choices": ["長持ちする", "腐りやすい", "冷凍の", "高級な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Perishable goods must be kept in the refrigerator.",
+        "ja": "腐りやすい食品は冷蔵庫で保存しなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0332",
+    "type": "word",
+    "level": 700,
+    "prompt": "prestigious",
+    "choices": ["無名の", "名声のある", "新設の", "小規模の"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She graduated from a prestigious university.",
+        "ja": "彼女は名門大学を卒業した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0333",
+    "type": "word",
+    "level": 700,
+    "prompt": "procurement",
+    "choices": ["販売", "廃棄", "調達", "返品"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "He is in charge of procurement at the factory.",
+        "ja": "彼は工場で資材の調達を担当している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0334",
+    "type": "word",
+    "level": 700,
+    "prompt": "quota",
+    "choices": ["ノルマ", "休暇", "賞与", "経費"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The sales team met its quota for the month.",
+        "ja": "営業チームは今月のノルマを達成した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0335",
+    "type": "word",
+    "level": 700,
+    "prompt": "reinstate",
+    "choices": ["解雇する", "異動させる", "昇進させる", "復職させる"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The worker was reinstated after the investigation.",
+        "ja": "その社員は調査の後、復職した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0336",
+    "type": "word",
+    "level": 700,
+    "prompt": "reputable",
+    "choices": ["悪名高い", "新しい", "高価な", "評判の良い"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Always buy from a reputable dealer.",
+        "ja": "必ず評判の良い販売店から買ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0337",
+    "type": "word",
+    "level": 700,
+    "prompt": "revise",
+    "choices": ["出版する", "改訂する", "翻訳する", "廃止する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The price list has been revised.",
+        "ja": "価格表が改訂された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0338",
+    "type": "word",
+    "level": 700,
+    "prompt": "simultaneously",
+    "choices": ["交互に", "後で", "同時に", "徐々に"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "副詞",
+      "example": {
+        "en": "The film will be released in five countries simultaneously.",
+        "ja": "その映画は5か国で同時に公開される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0339",
+    "type": "word",
+    "level": 700,
+    "prompt": "subsidize",
+    "choices": ["助成する", "課税する", "罰する", "禁止する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The government subsidizes public transportation.",
+        "ja": "政府は公共交通機関に補助金を出している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0340",
+    "type": "word",
+    "level": 700,
+    "prompt": "tariff",
+    "choices": ["運賃", "家賃", "関税", "利息"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The country raised tariffs on imported cars.",
+        "ja": "その国は輸入車の関税を引き上げた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0341",
+    "type": "word",
+    "level": 700,
+    "prompt": "testimonial",
+    "choices": ["苦情の手紙", "請求書", "契約書", "推薦の言葉"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The website features testimonials from customers.",
+        "ja": "そのウェブサイトには顧客の推薦の言葉が載っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0342",
+    "type": "word",
+    "level": 700,
+    "prompt": "utilize",
+    "choices": ["利用する", "廃棄する", "制限する", "修理する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We should utilize our resources more effectively.",
+        "ja": "資源をもっと有効に活用すべきだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0343",
+    "type": "word",
+    "level": 700,
+    "prompt": "voucher",
+    "choices": ["領収書", "引換券", "身分証", "診断書"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Guests will receive a meal voucher.",
+        "ja": "宿泊客は食事券を受け取れる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
