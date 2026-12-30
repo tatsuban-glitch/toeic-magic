@@ -9,6 +9,7 @@ type Props = {
   onStart: () => void
   onReview: () => void
   onRecord: () => void
+  onSpellbook: () => void
 }
 
 export function HomeScreen({
@@ -18,6 +19,7 @@ export function HomeScreen({
   onStart,
   onReview,
   onRecord,
+  onSpellbook,
 }: Props) {
   return (
     <main className={styles.screen}>
@@ -44,6 +46,9 @@ export function HomeScreen({
           間違えた問題がまだないので、復習はできません。バトルで間違えた問題が、ここに出てきます。
         </p>
       )}
+      <button type="button" className={styles.secondary} onClick={onSpellbook}>
+        魔法書
+      </button>
       <button type="button" className={styles.secondary} onClick={onRecord}>
         学習記録
       </button>
