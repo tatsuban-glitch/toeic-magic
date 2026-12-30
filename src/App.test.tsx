@@ -14,7 +14,7 @@ import { makeGrammar, makeWord, seededRandom } from './test/factories.ts'
 const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1)
 // テスト用の問題は、正解の選択肢が「正解」または「right」で始まる。
 // 500点レベルは単語1〜8・文法1〜4。ほかのレベルは番号を100ずつずらす（600点は101〜）
-const LEVELS = [500, 600, 700, 800, 900]
+const LEVELS = [500, 600, 700, 800]
 const questions = LEVELS.flatMap((level, i) => [
   ...range(8).map((n) => makeWord(i * 100 + n, level)),
   ...range(4).map((n) => makeGrammar(i * 100 + n, level)),
@@ -330,7 +330,7 @@ describe('App', () => {
     )
   })
 
-  it('ステージごとに、その難易度の問題だけが出る（1面は500点、2面は600点…）', () => {
+  it('ステージごとに、その難易度の問題だけが出る（1面は500点…4面とボスは800点）', () => {
     localStorage.setItem(
       STORAGE_KEY,
       JSON.stringify({
@@ -341,7 +341,8 @@ describe('App', () => {
       }),
     )
     renderApp()
-    STAGES.forEach((stage, i) => {
+    STAGES.forEach((stage) => {
+      const i = LEVELS.indexOf(stage.level)
       fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
       fireEvent.click(
         screen.getByRole('button', { name: new RegExp(`ステージ${stage.id}`) }),
@@ -398,7 +399,7 @@ describe('App', () => {
   it('正解した問題が魔法書に集まる', () => {
     renderApp()
     fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
-    expect(screen.getByText('0 / 60')).toBeInTheDocument()
+    expect(screen.getByText('0 / 48')).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
 
     startStage1()
@@ -413,6 +414,6 @@ describe('App', () => {
     }
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
     fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
-    expect(screen.getByText('1 / 60')).toBeInTheDocument()
+    expect(screen.getByText('1 / 48')).toBeInTheDocument()
   })
 })
