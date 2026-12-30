@@ -26,6 +26,7 @@ npm run dev       # 開発サーバーを起動する
 npm run lint      # Lint（oxlint）
 npm run typecheck # 型チェック
 npm test          # 単体テスト（Vitest）
+npm run test:e2e  # E2Eテスト（Playwright。ローカルではMicrosoft Edgeを使う）
 npm run build     # 本番用にビルドする
 npm run format    # コードを整形する（Prettier）
 npm run questions:validate  # 問題データを検証する
