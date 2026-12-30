@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Question } from './data/schema.ts'
 import { allQuestions } from './data/questions/index.ts'
 import {
+  type BattleMode,
   type BattleState,
   answer,
   nextTurn,
@@ -9,6 +10,7 @@ import {
   summarize,
 } from './domain/battle.ts'
 import type { Random } from './domain/quiz.ts'
+import { reviewPool } from './domain/review.ts'
 import { BattleScreen } from './screens/BattleScreen.tsx'
 import { HomeScreen } from './screens/HomeScreen.tsx'
 import { RecordScreen } from './screens/RecordScreen.tsx'
@@ -62,18 +64,23 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
     setScreen({ name: 'battle', battle: next })
   }
 
-  const start = () =>
-    setScreen({
-      name: 'battle',
-      battle: startBattle(questions, 'normal', random),
-    })
+  const reviewQuestions = reviewPool(questions, record.wrongIds)
+
+  const start = (mode: BattleMode) => {
+    const pool = mode === 'review' ? reviewQuestions : questions
+    // 復習で全部正解して一覧が空になったら、ホームへ戻す
+    if (pool.length === 0) return setScreen({ name: 'home' })
+    setScreen({ name: 'battle', battle: startBattle(pool, mode, random) })
+  }
   const goHome = () => setScreen({ name: 'home' })
 
   switch (screen.name) {
     case 'home':
       return (
         <HomeScreen
-          onStart={start}
+          reviewCount={reviewQuestions.length}
+          onStart={() => start('normal')}
+          onReview={() => start('review')}
           onRecord={() => setScreen({ name: 'record' })}
         />
       )
@@ -92,7 +99,7 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
       return (
         <ResultScreen
           summary={summarize(screen.battle)}
-          onRetry={start}
+          onRetry={() => start(screen.battle.mode)}
           onHome={goHome}
         />
       )

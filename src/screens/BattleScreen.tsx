@@ -41,6 +41,7 @@ export function BattleScreen({ battle, onAnswer, onNext, onFinish }: Props) {
       </div>
 
       <p className={styles.progress}>
+        {battle.mode === 'review' && '復習モード ・ '}
         {battle.index + 1} / {battle.turns.length} 問目
       </p>
 
