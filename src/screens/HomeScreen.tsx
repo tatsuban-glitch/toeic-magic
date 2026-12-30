@@ -3,6 +3,9 @@ import styles from './screens.module.css'
 type Props = {
   /** 復習できる（間違えた）問題の数 */
   reviewCount: number
+  /** 効果音がオンか */
+  sound: boolean
+  onToggleSound: () => void
   onStart: () => void
   onReview: () => void
   onRecord: () => void
@@ -10,6 +13,8 @@ type Props = {
 
 export function HomeScreen({
   reviewCount,
+  sound,
+  onToggleSound,
   onStart,
   onReview,
   onRecord,
@@ -41,6 +46,14 @@ export function HomeScreen({
       )}
       <button type="button" className={styles.secondary} onClick={onRecord}>
         学習記録
+      </button>
+      <button
+        type="button"
+        className={styles.soundToggle}
+        onClick={onToggleSound}
+        aria-pressed={sound}
+      >
+        効果音：{sound ? 'オン' : 'オフ'}
       </button>
     </main>
   )

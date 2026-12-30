@@ -251,4 +251,28 @@ describe('App', () => {
       JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
     ).toHaveLength(3)
   })
+
+  it('バトルでは敵の姿と名前を表示する', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    expect(
+      screen.getByRole('img', { name: '霧のスライム' }),
+    ).toBeInTheDocument()
+  })
+
+  it('効果音は初期はオフで、切り替えるとブラウザに保存される', () => {
+    renderApp()
+    const toggle = screen.getByRole('button', { name: '効果音：オフ' })
+    expect(toggle).toHaveAttribute('aria-pressed', 'false')
+    fireEvent.click(toggle)
+    expect(
+      screen.getByRole('button', { name: '効果音：オン' }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    expect(localStorage.getItem('toeic-magic:sound')).toBe('on')
+
+    // 音がオンでも、音を鳴らせない環境（テスト環境）で止まらない
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    answerCorrectly()
+    expect(screen.getByRole('status')).toHaveTextContent('正解')
+  })
 })
