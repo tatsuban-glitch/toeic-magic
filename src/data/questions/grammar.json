@@ -910,7 +910,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "肯定文の現在完了で「もう～した」は already。yet は否定文・疑問文で使う。",
@@ -1136,7 +1136,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "be used to ～ の to は前置詞なので、後ろは -ing 形（～に慣れている）。",
@@ -1340,7 +1340,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "後ろが文（it was …）なので接続詞の because。because of と due to は名詞をとる。",
@@ -1459,7 +1459,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "「改装が終わるまでずっと」閉まっている、という継続なので until。by は「～までに」で継続には使わない。",
@@ -1663,7 +1663,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "So ＋形容詞が文頭に来ると倒置（was the campaign）。",
@@ -1697,7 +1697,7 @@
     "quality": {
       "generatedBy": "claude",
       "crossChecked": true,
-      "humanReviewed": false
+      "humanReviewed": true
     },
     "explanation": {
       "point": "カンマの後で前置詞 of の目的語になり、物（offices）を指すのは which。them では文がつながらない。",
@@ -1906,361 +1906,6 @@
     "explanation": {
       "point": "No sooner ～ than … で「～するとすぐに…」。",
       "translation": "その製品が発売されるとすぐに、注文が殺到し始めた。"
-    }
-  },
-  {
-    "id": "g-0113",
-    "type": "grammar",
-    "prompt": "Little _____ that the merger would be announced the following day.",
-    "level": 900,
-    "choices": [
-      "the staff knew",
-      "did the staff know",
-      "the staff did know",
-      "knew the staff"
-    ],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "否定の意味の Little が文頭に来ると倒置（did the staff know）。",
-      "translation": "翌日に合併が発表されるとは、社員はまったく知らなかった。"
-    }
-  },
-  {
-    "id": "g-0114",
-    "type": "grammar",
-    "prompt": "Under no circumstances _____ confidential documents be removed from the office.",
-    "level": 900,
-    "choices": ["do", "are", "should", "have"],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "否定の語句が文頭に来ると倒置。後ろが be なので助動詞の should。",
-      "translation": "いかなる場合も、機密書類を事務所から持ち出してはならない。"
-    }
-  },
-  {
-    "id": "g-0115",
-    "type": "grammar",
-    "prompt": "_____ in the field for over 30 years, Dr. Chen is a leading expert on supply chains.",
-    "level": 900,
-    "choices": ["Worked", "Having worked", "Being worked", "To work"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "今より前から続いてきたことは、完了形の分詞構文 Having ＋過去分詞。",
-      "translation": "その分野で30年以上働いてきたチェン博士は、供給網の第一人者だ。"
-    }
-  },
-  {
-    "id": "g-0116",
-    "type": "grammar",
-    "prompt": "Were the company _____ its prices, it would lose many loyal customers.",
-    "level": 900,
-    "choices": ["raising", "raise", "to raise", "raised"],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "Were ～ to … は If ～ were to …（仮にも～したら）の倒置。to の後は動詞の原形。",
-      "translation": "仮にその会社が値上げしたら、多くの常連客を失うだろう。"
-    }
-  },
-  {
-    "id": "g-0117",
-    "type": "grammar",
-    "prompt": "The report was _____ comprehensive that no further research was needed.",
-    "level": 900,
-    "choices": ["such", "so", "too", "very"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "形容詞（comprehensive）と that をつなぐのは so ～ that …。such は名詞を伴う。",
-      "translation": "その報告書はとても網羅的だったので、追加の調査は必要なかった。"
-    }
-  },
-  {
-    "id": "g-0118",
-    "type": "grammar",
-    "prompt": "_____ the proposal is accepted or not, we will proceed with the research.",
-    "level": 900,
-    "choices": ["If", "Unless", "Whether", "Even"],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "～ or not と組み合わせて「～であろうとなかろうと」になるのは Whether。",
-      "translation": "提案が受け入れられるかどうかにかかわらず、調査は進める。"
-    }
-  },
-  {
-    "id": "g-0119",
-    "type": "grammar",
-    "prompt": "The figures for this quarter are comparable to _____ of the previous year.",
-    "level": 900,
-    "choices": ["those", "that", "these", "them"],
-    "answer": 0,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "前に出た複数の名詞（The figures）の繰り返しを避けるのは those。単数なら that。",
-      "translation": "今期の数字は前年の数字に匹敵する。"
-    }
-  },
-  {
-    "id": "g-0120",
-    "type": "grammar",
-    "prompt": "Not until the audit was completed _____ the extent of the losses.",
-    "level": 900,
-    "choices": [
-      "management realized",
-      "did management realize",
-      "management did realize",
-      "realized management"
-    ],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "Not until ～ が文頭に来ると後ろは倒置（did management realize）。",
-      "translation": "監査が終わって初めて、経営陣は損失の大きさに気づいた。"
-    }
-  },
-  {
-    "id": "g-0121",
-    "type": "grammar",
-    "prompt": "The more thoroughly the data is analyzed, _____ the conclusions will be.",
-    "level": 900,
-    "choices": [
-      "more reliable",
-      "the most reliable",
-      "the more reliable",
-      "most reliable"
-    ],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "the 比較級 ～, the 比較級 … の形。後半にも the が必要。",
-      "translation": "データを徹底的に分析するほど、結論は信頼できるものになる。"
-    }
-  },
-  {
-    "id": "g-0122",
-    "type": "grammar",
-    "prompt": "_____ the economic downturn, the company managed to increase its market share.",
-    "level": 900,
-    "choices": ["Even though", "In spite of", "Whereas", "Albeit"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "後ろが名詞（the economic downturn）なので前置詞の In spite of。Even though と Whereas は文をつなぐ。",
-      "translation": "景気の落ち込みにもかかわらず、その会社は市場占有率を伸ばした。"
-    }
-  },
-  {
-    "id": "g-0123",
-    "type": "grammar",
-    "prompt": "The new regulations, _____ to take effect next month, have caused concern among retailers.",
-    "level": 900,
-    "choices": ["scheduling", "scheduled", "schedule", "to schedule"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "規制は「予定されている」側なので過去分詞（scheduled to ～）。",
-      "translation": "来月施行予定の新しい規制が、小売業者の間に懸念を広げている。"
-    }
-  },
-  {
-    "id": "g-0124",
-    "type": "grammar",
-    "prompt": "Ms. Ortiz would rather the meeting _____ postponed until next week.",
-    "level": 900,
-    "choices": ["is", "be", "has been", "were"],
-    "answer": 3,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "would rather ＋主語＋過去形（仮定法過去）で「～ならいいのに」。be 動詞は were。",
-      "translation": "オルティスさんは、会議を来週に延ばしてほしいと思っている。"
-    }
-  },
-  {
-    "id": "g-0125",
-    "type": "grammar",
-    "prompt": "Such _____ the demand for the product that production was doubled.",
-    "level": 900,
-    "choices": ["did", "was", "had", "it was"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "Such が文頭に来ると倒置（was the demand）。Such ～ that … で「とても～なので…」。",
-      "translation": "その製品の需要がとても大きかったので、生産を倍にした。"
-    }
-  },
-  {
-    "id": "g-0126",
-    "type": "grammar",
-    "prompt": "The firm is looking for candidates _____ expertise lies in international law.",
-    "level": 900,
-    "choices": ["whose", "who", "whom", "which"],
-    "answer": 0,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "「その候補者の専門知識」という所有の関係なので whose。",
-      "translation": "その事務所は、国際法を専門とする候補者を探している。"
-    }
-  },
-  {
-    "id": "g-0127",
-    "type": "grammar",
-    "prompt": "It is high time the company _____ its outdated policies.",
-    "level": 900,
-    "choices": ["revise", "revised", "revises", "will revise"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "It is high time ＋主語＋過去形 で「もう～してもよい頃だ」。",
-      "translation": "その会社は、もう古くなった方針を見直すべき時だ。"
-    }
-  },
-  {
-    "id": "g-0128",
-    "type": "grammar",
-    "prompt": "All the applicants, _____ were highly qualified, were invited for an interview.",
-    "level": 900,
-    "choices": ["most of them", "most of which", "most whom", "most of whom"],
-    "answer": 3,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "カンマの後で人（applicants）を指し、文をつなぐのは most of whom。most of them では文がつながらない。",
-      "translation": "応募者は全員が面接に呼ばれた。そのほとんどが優れた資格を持っていた。"
-    }
-  },
-  {
-    "id": "g-0129",
-    "type": "grammar",
-    "prompt": "The budget is limited; _____, the project will proceed as planned.",
-    "level": 900,
-    "choices": ["although", "despite", "nevertheless", "because"],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "セミコロンの後で「それでも」と前の文を受けるのは副詞の nevertheless。",
-      "translation": "予算は限られている。それでも、事業は予定どおり進む。"
-    }
-  },
-  {
-    "id": "g-0130",
-    "type": "grammar",
-    "prompt": "Seldom _____ a product generate as much interest as this one.",
-    "level": 900,
-    "choices": ["has", "does", "is", "do"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "否定の意味の Seldom が文頭に来ると倒置。後ろが動詞の原形（generate）で主語が単数なので does。",
-      "translation": "これほど関心を集める製品はめったにない。"
-    }
-  },
-  {
-    "id": "g-0131",
-    "type": "grammar",
-    "prompt": "The supervisor demanded that the error _____ corrected before the end of the day.",
-    "level": 900,
-    "choices": ["is", "was", "be", "being"],
-    "answer": 2,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "demand that の後ろは動詞の原形（仮定法現在）。誤りは「直される」側なので be corrected。",
-      "translation": "上司は、その誤りをその日のうちに直すよう求めた。"
-    }
-  },
-  {
-    "id": "g-0132",
-    "type": "grammar",
-    "prompt": "Lest any confusion _____, the instructions have been printed in three languages.",
-    "level": 900,
-    "choices": ["arises", "arise", "arose", "arising"],
-    "answer": 1,
-    "quality": {
-      "generatedBy": "claude",
-      "crossChecked": true,
-      "humanReviewed": false
-    },
-    "explanation": {
-      "point": "lest（～しないように）の後ろは動詞の原形（または should ＋原形）。",
-      "translation": "混乱が起きないように、説明書は3か国語で印刷されている。"
     }
   }
 ]
