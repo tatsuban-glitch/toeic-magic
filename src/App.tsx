@@ -1,10 +1,12 @@
 import { useState } from 'react'
+import { loadSoundEnabled, playSfx, saveSoundEnabled } from './audio/sfx.ts'
 import type { Question } from './data/schema.ts'
 import { playableQuestions } from './data/questions/index.ts'
 import {
   type BattleMode,
   type BattleState,
   answer,
+  battleStatus,
   nextTurn,
   startBattle,
   summarize,
@@ -41,6 +43,12 @@ type Props = {
 function App({ questions = playableQuestions, random = Math.random }: Props) {
   const [screen, setScreen] = useState<Screen>({ name: 'home' })
   const [record, setRecord] = useState<LearningRecord>(() => loadRecord())
+  const [sound, setSound] = useState(() => loadSoundEnabled())
+
+  const toggleSound = () => {
+    saveSoundEnabled(!sound)
+    setSound(!sound)
+  }
 
   const updateRecord = (next: LearningRecord) => {
     saveRecord(next)
@@ -50,6 +58,7 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
   const handleAnswer = (battle: BattleState, selectedIndex: number) => {
     const next = answer(battle, selectedIndex)
     const latest = next.answers[next.answers.length - 1]
+    if (sound) playSfx(latest.correct ? 'hit' : 'miss')
     updateRecord(
       addAnswer(
         record,
@@ -79,6 +88,8 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
       return (
         <HomeScreen
           reviewCount={reviewQuestions.length}
+          sound={sound}
+          onToggleSound={toggleSound}
           onStart={() => start('normal')}
           onReview={() => start('review')}
           onRecord={() => setScreen({ name: 'record' })}
@@ -91,7 +102,10 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
           battle={battle}
           onAnswer={(i) => handleAnswer(battle, i)}
           onNext={() => setScreen({ name: 'battle', battle: nextTurn(battle) })}
-          onFinish={() => setScreen({ name: 'result', battle })}
+          onFinish={() => {
+            if (sound) playSfx(battleStatus(battle) === 'won' ? 'win' : 'lose')
+            setScreen({ name: 'result', battle })
+          }}
         />
       )
     }

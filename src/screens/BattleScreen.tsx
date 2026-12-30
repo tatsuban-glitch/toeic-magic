@@ -1,3 +1,4 @@
+import { Enemy, type EnemyKind } from '../components/Enemy.tsx'
 import { HpBar } from '../components/HpBar.tsx'
 import {
   type BattleState,
@@ -9,28 +10,48 @@ import {
 import { Explanation } from './Explanation.tsx'
 import styles from './screens.module.css'
 
+export type EnemyInfo = { kind: EnemyKind; name: string }
+
+const DEFAULT_ENEMY: EnemyInfo = { kind: 'slime', name: '霧のスライム' }
+
 type Props = {
   battle: BattleState
+  enemy?: EnemyInfo
   onAnswer: (selectedIndex: number) => void
   onNext: () => void
   onFinish: () => void
 }
 
-export function BattleScreen({ battle, onAnswer, onNext, onFinish }: Props) {
+export function BattleScreen({
+  battle,
+  enemy = DEFAULT_ENEMY,
+  onAnswer,
+  onNext,
+  onFinish,
+}: Props) {
   const turn = currentTurn(battle)
   const answered = isAnswered(battle)
   const finished = battleStatus(battle) !== 'playing'
   const lastAnswer = answered ? battle.answers[battle.index] : undefined
   const { question } = turn
+  const damaged = lastAnswer !== undefined && !lastAnswer.correct
 
   return (
-    <main className={styles.screen}>
+    <main className={`${styles.screen} ${damaged ? styles.damaged : ''}`}>
       <div className={styles.hpArea}>
         <HpBar
           label="敵"
+          caption={enemy.name}
           hp={battle.enemyHp}
           max={battle.enemyMaxHp}
           variant="enemy"
+        />
+        <Enemy
+          kind={enemy.kind}
+          name={enemy.name}
+          hit={lastAnswer?.correct ?? false}
+          damage={1}
+          defeated={battle.enemyHp <= 0}
         />
         <HpBar
           label="自分"
