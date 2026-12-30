@@ -31,4 +31,6 @@ npm run build     # 本番用にビルドする
 npm run format    # コードを整形する（Prettier）
 npm run questions:validate  # 問題データを検証する
 npm run questions:crosscheck -- <ファイル>  # Gemini APIでクロスチェックする（.env にキーが必要）
+npm run art:generate -- <敵の種類> [枚数]  # 敵の絵を生成する（有料、上限2ドル）
+npm run art:optimize -- <敵の種類> <番号>  # 選んだ絵をアプリ用のWebPにする
 ```

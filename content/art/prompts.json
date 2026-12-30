@@ -1,0 +1,10 @@
+{
+  "style": "Cute pop chibi fantasy monster for a casual mobile quiz game. Original character design that does not resemble any existing game, anime or franchise character. Bold clean dark outlines, flat vibrant saturated colors, soft cel shading, glossy highlights, rounded friendly shapes, big expressive eyes, sticker-like look. Single character only, full body, front-facing, centered, filling most of the square frame with a small margin. No text, no logo, no frame, no ground shadow, no background scenery.",
+  "enemies": {
+    "slime": "A small round mist slime: a bouncy pale blue-mint jelly blob with wisps of white mist floating around it, sleepy cheerful face. Stage 1, the weakest and cutest enemy.",
+    "goblin": "A forest goblin kid: green skin, big pointed ears, a leaf hood and a tiny wooden club, mischievous grin. Stage 2, a little cheeky.",
+    "golem": "A stone golem: chunky body made of rounded grey and sand-colored rocks with moss patches, glowing amber eyes, sturdy and slightly grumpy. Stage 3.",
+    "mage": "A shadow mage: a small figure in a deep purple hooded robe with star patterns, face hidden in shadow except glowing yellow eyes, holding a crooked staff with a floating crystal. Stage 4, mysterious.",
+    "dragon": "An ancient dragon boss: chubby but majestic red and gold dragon with small wings, curved horns, a gem on its forehead, confident pose. Stage 5, the final boss, looks the strongest but still cute."
+  }
+}

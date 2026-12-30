@@ -33,3 +33,6 @@ dist-ssr
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# 画像生成の元画像（1枚約2MB）。選んだ絵は src/assets/enemies に縮めて入れる
+/content/art/raw/
