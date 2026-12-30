@@ -1,4 +1,5 @@
 import titleArt from '../assets/title.webp'
+import type { ReactNode } from 'react'
 import styles from './screens.module.css'
 
 type Props = {
@@ -11,6 +12,8 @@ type Props = {
   onReview: () => void
   onRecord: () => void
   onSpellbook: () => void
+  /** レベル・ミッションの表示（#78・#80） */
+  profile?: ReactNode
 }
 
 export function HomeScreen({
@@ -21,6 +24,7 @@ export function HomeScreen({
   onReview,
   onRecord,
   onSpellbook,
+  profile,
 }: Props) {
   return (
     <main className={styles.screen}>
@@ -41,6 +45,7 @@ export function HomeScreen({
       <button type="button" className={styles.primary} onClick={onStart}>
         バトル開始
       </button>
+      {profile}
       <button
         type="button"
         className={styles.secondary}

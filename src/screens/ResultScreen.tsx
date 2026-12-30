@@ -1,4 +1,5 @@
 import type { BattleStatus, BattleSummary } from '../domain/battle.ts'
+import { type StarResult, starText } from '../domain/progress.ts'
 import styles from './screens.module.css'
 
 type Props = {
@@ -8,6 +9,12 @@ type Props = {
   /** 最後のステージ（ボス）を倒したか */
   allCleared?: boolean
   onNextStage?: () => void
+  /** ステージで勝ったときの星（#79） */
+  stars?: StarResult
+  /** このバトルでもらった経験値（#80） */
+  xpGained?: number
+  /** レベルが上がったとき、新しいレベル */
+  levelUp?: number
   onRetry: () => void
   onHome: () => void
 }
@@ -26,6 +33,9 @@ export function ResultScreen({
   nextStageName,
   allCleared = false,
   onNextStage,
+  stars,
+  xpGained,
+  levelUp,
   onRetry,
   onHome,
 }: Props) {
@@ -40,6 +50,24 @@ export function ResultScreen({
           ? '全ステージクリア！ すべての敵を倒した'
           : headline.message}
       </p>
+      {stars?.won && (
+        <div className={styles.starBox}>
+          <p className={styles.starLine} aria-label={`星${stars.stars}つ`}>
+            {starText(stars.stars)}
+          </p>
+          <ul className={styles.starList}>
+            <li>勝利 ✓</li>
+            <li>ダメージ1回以下 {stars.fewMisses ? '✓' : '―'}</li>
+            <li>ノーダメージ {stars.noDamage ? '✓' : '―'}</li>
+          </ul>
+        </div>
+      )}
+      {xpGained !== undefined && xpGained > 0 && (
+        <p className={styles.xpGain} role="status">
+          +{xpGained} EXP
+          {levelUp !== undefined && `　レベルアップ！ Lv.${levelUp}`}
+        </p>
+      )}
       <dl className={styles.stats}>
         <div>
           <dt>正答数</dt>

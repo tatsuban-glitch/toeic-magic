@@ -3,7 +3,6 @@ import { HpBar } from '../components/HpBar.tsx'
 import {
   type BattleState,
   COMBO_THRESHOLD,
-  PLAYER_MAX_HP,
   battleStatus,
   currentTurn,
   isAnswered,
@@ -57,7 +56,7 @@ export function BattleScreen({
         <HpBar
           label="自分"
           hp={battle.playerHp}
-          max={PLAYER_MAX_HP}
+          max={battle.playerMaxHp}
           variant="player"
         />
       </div>
