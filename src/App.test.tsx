@@ -103,15 +103,26 @@ describe('App', () => {
     )
   })
 
-  it('7問正解すると勝利の結果画面になり、もう一度・ホームへを選べる', () => {
+  it('続けて正解するとコンボで攻撃が強くなり、5問で勝利する。もう一度・ホームへを選べる', () => {
     renderApp()
     fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
-    for (let i = 0; i < 7; i++) {
+    answerCorrectly()
+    proceed()
+    answerCorrectly()
+    expect(screen.getByText('2コンボ')).toBeInTheDocument()
+    proceed()
+    answerCorrectly()
+    expect(screen.getByRole('status')).toHaveTextContent(
+      '正解！ 3コンボで2ダメージ',
+    )
+    expect(screen.getByText('3コンボ！ 攻撃力アップ')).toBeInTheDocument()
+    proceed()
+    for (let i = 0; i < 2; i++) {
       answerCorrectly()
       proceed()
     }
     expect(screen.getByRole('heading', { name: '勝利！' })).toBeInTheDocument()
-    expect(screen.getByText('7 / 7')).toBeInTheDocument()
+    expect(screen.getByText('5 / 5')).toBeInTheDocument()
     expect(screen.getByText('100%')).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: 'もう一度' }))
@@ -220,6 +231,7 @@ describe('App', () => {
       'aria-valuenow',
       '4',
     )
+    // 4問なので敵のHPも4。復習ではコンボで強くならないので、4問すべて解き直す
     for (let i = 0; i < 4; i++) {
       answerCorrectly()
       proceed()

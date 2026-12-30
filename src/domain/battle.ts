@@ -12,6 +12,10 @@ export const ENEMY_MAX_HP = 7
 export const PLAYER_MAX_HP = 4
 /** 1回のバトルで出題する最大の問題数 */
 export const MAX_QUESTIONS = 10
+/** 通常バトルでこの数だけ続けて正解すると、攻撃が強くなる（コンボ。要件の決定事項6） */
+export const COMBO_THRESHOLD = 3
+/** コンボ中の正解で与えるダメージ */
+export const COMBO_DAMAGE = 2
 
 export type BattleMode = 'normal' | 'review'
 
@@ -19,6 +23,10 @@ export type BattleAnswer = {
   questionId: string
   selectedIndex: number
   correct: boolean
+  /** 敵に与えたダメージ（不正解なら0） */
+  damage: number
+  /** この回答の時点で続いている正解の数（不正解なら0） */
+  combo: number
 }
 
 export type BattleState = {
@@ -30,6 +38,8 @@ export type BattleState = {
   enemyMaxHp: number
   enemyHp: number
   playerHp: number
+  /** 今続いている正解の数 */
+  combo: number
   answers: BattleAnswer[]
 }
 
@@ -65,6 +75,7 @@ export function startBattle(
     enemyMaxHp,
     enemyHp: enemyMaxHp,
     playerHp: PLAYER_MAX_HP,
+    combo: 0,
     answers: [],
   }
 }
@@ -79,7 +90,9 @@ export function isAnswered(state: BattleState): boolean {
   return state.answers.length > state.index
 }
 
-/** 今の問題に回答する。正解なら敵、不正解なら自分のHPが1減る */
+/**
+ * 今の問題に回答する。正解なら敵のHPが1（コンボ中は2）減り、不正解なら自分のHPが1減ってコンボが途切れる
+ */
 export function answer(state: BattleState, selectedIndex: number): BattleState {
   if (battleStatus(state) !== 'playing') {
     throw new Error('バトルはもう終わっている')
@@ -96,13 +109,18 @@ export function answer(state: BattleState, selectedIndex: number): BattleState {
     throw new Error(`選択肢の番号が正しくない：${selectedIndex}`)
   }
   const correct = selectedIndex === turn.correctIndex
+  const combo = correct ? state.combo + 1 : 0
+  // 復習モードは全問を解き直すのが目的なので、コンボで攻撃を強くしない
+  const boosted = state.mode === 'normal' && combo >= COMBO_THRESHOLD
+  const damage = !correct ? 0 : boosted ? COMBO_DAMAGE : 1
   return {
     ...state,
-    enemyHp: correct ? state.enemyHp - 1 : state.enemyHp,
+    enemyHp: Math.max(0, state.enemyHp - damage),
     playerHp: correct ? state.playerHp : state.playerHp - 1,
+    combo,
     answers: [
       ...state.answers,
-      { questionId: turn.question.id, selectedIndex, correct },
+      { questionId: turn.question.id, selectedIndex, correct, damage, combo },
     ],
   }
 }
