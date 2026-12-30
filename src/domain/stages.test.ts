@@ -9,6 +9,10 @@ describe('ステージ', () => {
     expect(STAGES.at(-1)?.boss).toBe(true)
   })
 
+  it('ステージが進むほど難易度が上がる（500点〜900点）', () => {
+    expect(STAGES.map((s) => s.level)).toEqual([500, 600, 700, 800, 900])
+  })
+
   it('1面は最初から挑戦でき、それ以降は前のステージを倒すと解放される', () => {
     expect(isUnlocked(1, 0)).toBe(true)
     expect(isUnlocked(2, 0)).toBe(false)

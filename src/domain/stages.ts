@@ -6,16 +6,21 @@ export type Stage = {
   kind: EnemyKind
   /** 敵のHP */
   hp: number
+  /** 出題する問題の難易度（TOEICの目標スコア）。#68 */
+  level: number
   boss?: boolean
 }
 
-/** ステージ（#56）。弱い敵から順に倒していき、最後はボス */
+/**
+ * ステージ（#56）。弱い敵から順に倒していき、最後はボス。
+ * 敵が強くなるほど、問題の難易度も500点から900点へ上がる（#68）
+ */
 export const STAGES: readonly Stage[] = [
-  { id: 1, name: '霧のスライム', kind: 'slime', hp: 5 },
-  { id: 2, name: '森のゴブリン', kind: 'goblin', hp: 6 },
-  { id: 3, name: '石のゴーレム', kind: 'golem', hp: 7 },
-  { id: 4, name: '影の魔導士', kind: 'mage', hp: 8 },
-  { id: 5, name: '古の竜', kind: 'dragon', hp: 9, boss: true },
+  { id: 1, name: '霧のスライム', kind: 'slime', hp: 5, level: 500 },
+  { id: 2, name: '森のゴブリン', kind: 'goblin', hp: 6, level: 600 },
+  { id: 3, name: '石のゴーレム', kind: 'golem', hp: 7, level: 700 },
+  { id: 4, name: '影の魔導士', kind: 'mage', hp: 8, level: 800 },
+  { id: 5, name: '古の竜', kind: 'dragon', hp: 9, level: 900, boss: true },
 ]
 
 /** 復習モードで戦う敵 */

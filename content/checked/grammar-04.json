@@ -1,0 +1,347 @@
+[
+  {
+    "id": "g-0053",
+    "type": "grammar",
+    "prompt": "Please turn off the lights _____ you leave the room.",
+    "level": 600,
+    "choices": ["during", "when", "until", "since"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "「部屋を出るときに」なので接続詞の when。during は名詞をとり、文はつなげない。",
+      "translation": "部屋を出るときは電気を消してください。"
+    }
+  },
+  {
+    "id": "g-0054",
+    "type": "grammar",
+    "prompt": "I have _____ finished the monthly report.",
+    "level": 600,
+    "choices": ["yet", "still", "already", "ever"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "肯定文の現在完了で「もう～した」は already。yet は否定文・疑問文で使う。",
+      "translation": "月例報告書はもう書き終えた。"
+    }
+  },
+  {
+    "id": "g-0055",
+    "type": "grammar",
+    "prompt": "The number of visitors _____ increased this year.",
+    "level": 600,
+    "choices": ["have", "has", "are", "were"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "The number of ～（～の数）は単数として扱う。現在完了なので has increased。",
+      "translation": "今年は来場者の数が増えた。"
+    }
+  },
+  {
+    "id": "g-0056",
+    "type": "grammar",
+    "prompt": "All employees are required _____ the training session.",
+    "level": 600,
+    "choices": ["attend", "attending", "attended", "to attend"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "be required to ＋動詞の原形で「～することを求められる」。",
+      "translation": "全従業員はその研修会に出席することが求められている。"
+    }
+  },
+  {
+    "id": "g-0057",
+    "type": "grammar",
+    "prompt": "The manager suggested _____ the meeting to next week.",
+    "level": 600,
+    "choices": ["move", "moving", "to move", "moved"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "suggest の後ろに動詞を続けるときは -ing 形（動名詞）。to 不定詞は使わない。",
+      "translation": "部長は会議を来週に移すことを提案した。"
+    }
+  },
+  {
+    "id": "g-0058",
+    "type": "grammar",
+    "prompt": "The package _____ yesterday afternoon.",
+    "level": 600,
+    "choices": [
+      "delivered",
+      "is delivering",
+      "was delivered",
+      "has delivering"
+    ],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "荷物は「届けられる」側なので受け身。yesterday があるので過去形の was delivered。",
+      "translation": "その荷物は昨日の午後に届けられた。"
+    }
+  },
+  {
+    "id": "g-0059",
+    "type": "grammar",
+    "prompt": "Ms. Tanaka, _____ joined the team last month, is a skilled engineer.",
+    "level": 600,
+    "choices": ["which", "who", "whose", "whom"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人（Ms. Tanaka）を説明し、後ろの動詞 joined の主語になるのは who。",
+      "translation": "先月チームに加わった田中さんは、腕の良い技術者だ。"
+    }
+  },
+  {
+    "id": "g-0060",
+    "type": "grammar",
+    "prompt": "The company has _____ employees than it did last year.",
+    "level": 600,
+    "choices": ["less", "little", "fewer", "few"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "数えられる名詞（employees）の「より少ない」は fewer。less は数えられない名詞に使う。",
+      "translation": "その会社の従業員は昨年より少ない。"
+    }
+  },
+  {
+    "id": "g-0061",
+    "type": "grammar",
+    "prompt": "The store will be closed _____ the holidays.",
+    "level": 600,
+    "choices": ["while", "during", "within", "among"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "後ろが名詞（the holidays）で「～の間」なので前置詞の during。while は文をつなぐ。",
+      "translation": "その店は休暇の間、閉まる。"
+    }
+  },
+  {
+    "id": "g-0062",
+    "type": "grammar",
+    "prompt": "This is the _____ useful guidebook I have ever read.",
+    "level": 600,
+    "choices": ["more", "much", "most", "very"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "the と I have ever read（今まで読んだ中で）があるので最上級の most。",
+      "translation": "これは今まで読んだ中で最も役に立つ案内書だ。"
+    }
+  },
+  {
+    "id": "g-0063",
+    "type": "grammar",
+    "prompt": "If the shipment _____ late, we will contact you.",
+    "level": 600,
+    "choices": ["arrive", "arrived", "arriving", "arrives"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "条件を表す if の中は、未来のことでも現在形。主語が単数なので arrives。",
+      "translation": "もし発送品が遅れて届いたら、こちらからご連絡します。"
+    }
+  },
+  {
+    "id": "g-0064",
+    "type": "grammar",
+    "prompt": "The seminar was so popular _____ all the seats were filled.",
+    "level": 600,
+    "choices": ["which", "that", "as", "then"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "so ～ that … で「とても～なので…」。",
+      "translation": "そのセミナーはとても人気で、全席が埋まった。"
+    }
+  },
+  {
+    "id": "g-0065",
+    "type": "grammar",
+    "prompt": "Would you mind _____ the window?",
+    "level": 600,
+    "choices": ["open", "to open", "opened", "opening"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "mind の後ろに動詞を続けるときは -ing 形。",
+      "translation": "窓を開けていただけますか。"
+    }
+  },
+  {
+    "id": "g-0066",
+    "type": "grammar",
+    "prompt": "Both the sales team _____ the marketing team attended the meeting.",
+    "level": 600,
+    "choices": ["or", "and", "nor", "but"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "both A and B で「AもBも両方」。",
+      "translation": "営業チームもマーケティングチームも会議に出席した。"
+    }
+  },
+  {
+    "id": "g-0067",
+    "type": "grammar",
+    "prompt": "Mr. Sato is used to _____ long hours.",
+    "level": 600,
+    "choices": ["work", "works", "worked", "working"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "be used to ～ の to は前置詞なので、後ろは -ing 形（～に慣れている）。",
+      "translation": "佐藤さんは長時間働くことに慣れている。"
+    }
+  },
+  {
+    "id": "g-0068",
+    "type": "grammar",
+    "prompt": "Customers _____ purchase two items will receive a discount.",
+    "level": 600,
+    "choices": ["which", "whose", "who", "what"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人（Customers）を説明し、後ろの動詞 purchase の主語になるのは who。",
+      "translation": "2点購入したお客様は割引を受けられる。"
+    }
+  },
+  {
+    "id": "g-0069",
+    "type": "grammar",
+    "prompt": "The program is designed for employees _____ to improve their skills.",
+    "level": 600,
+    "choices": ["wish", "wished", "wishes", "wishing"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "名詞 employees を後ろから説明する -ing 形（～している従業員）。",
+      "translation": "その研修は、技能を高めたい従業員向けに作られている。"
+    }
+  },
+  {
+    "id": "g-0070",
+    "type": "grammar",
+    "prompt": "The manager had the staff _____ the boxes to the warehouse.",
+    "level": 600,
+    "choices": ["carry", "carried", "carrying", "to carry"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "have 人 ＋動詞の原形 で「人に～させる」。",
+      "translation": "部長はスタッフに箱を倉庫へ運ばせた。"
+    }
+  },
+  {
+    "id": "g-0071",
+    "type": "grammar",
+    "prompt": "The documents _____ on the desk need to be signed.",
+    "level": 600,
+    "choices": ["leaving", "left", "leave", "to leave"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "書類は「置かれた」側なので過去分詞 left が後ろから説明する。",
+      "translation": "机の上に置かれた書類に署名が必要だ。"
+    }
+  },
+  {
+    "id": "g-0072",
+    "type": "grammar",
+    "prompt": "Mr. Lee was _____ busy to attend the dinner.",
+    "level": 600,
+    "choices": ["very", "too", "so", "such"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "後ろに to attend があるので too ～ to …（忙しすぎて出られない）。so は that と組み合わせる。",
+      "translation": "リーさんは忙しすぎて夕食会に出られなかった。"
+    }
+  }
+]

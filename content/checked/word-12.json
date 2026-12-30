@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0224",
+    "type": "word",
+    "prompt": "acquiesce",
+    "level": 900,
+    "choices": ["黙認する", "抗議する", "提案する", "撤退する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The manager reluctantly acquiesced to their demands.",
+        "ja": "部長はしぶしぶ彼らの要求を受け入れた。"
+      }
+    }
+  },
+  {
+    "id": "w-0225",
+    "type": "word",
+    "prompt": "ameliorate",
+    "level": 900,
+    "choices": ["悪化させる", "放置する", "改善する", "記録する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new policy aims to ameliorate working conditions.",
+        "ja": "新しい方針は労働条件の改善を目指している。"
+      }
+    }
+  },
+  {
+    "id": "w-0226",
+    "type": "word",
+    "prompt": "amortize",
+    "level": 900,
+    "choices": ["借り入れる", "(負債などを)償却する", "投資する", "課税する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The cost of the equipment will be amortized over five years.",
+        "ja": "設備の費用は5年かけて償却される。"
+      }
+    }
+  },
+  {
+    "id": "w-0227",
+    "type": "word",
+    "prompt": "appraise",
+    "level": 900,
+    "choices": ["購入する", "修理する", "宣伝する", "査定する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "An expert was hired to appraise the property.",
+        "ja": "その物件を査定するため専門家が雇われた。"
+      }
+    }
+  },
+  {
+    "id": "w-0228",
+    "type": "word",
+    "prompt": "austerity",
+    "level": 900,
+    "choices": ["繁栄", "浪費", "緊縮", "好景気"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The government introduced austerity measures.",
+        "ja": "政府は緊縮策を導入した。"
+      }
+    }
+  },
+  {
+    "id": "w-0229",
+    "type": "word",
+    "prompt": "belated",
+    "level": 900,
+    "choices": ["遅ればせの", "早すぎる", "定期的な", "予定どおりの"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please accept my belated congratulations.",
+        "ja": "遅ればせながらお祝い申し上げます。"
+      }
+    }
+  },
+  {
+    "id": "w-0230",
+    "type": "word",
+    "prompt": "burgeoning",
+    "level": 900,
+    "choices": ["衰退している", "停滞している", "消えかけた", "急成長している"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The city has a burgeoning tech industry.",
+        "ja": "その都市ではIT産業が急成長している。"
+      }
+    }
+  },
+  {
+    "id": "w-0231",
+    "type": "word",
+    "prompt": "clientele",
+    "level": 900,
+    "choices": ["従業員", "顧客層", "株主", "競合他社"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The restaurant attracts a wealthy clientele.",
+        "ja": "そのレストランには裕福な客が集まる。"
+      }
+    }
+  },
+  {
+    "id": "w-0232",
+    "type": "word",
+    "prompt": "cognizant",
+    "level": 900,
+    "choices": ["無知な", "認識している", "反対している", "疑っている"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We are cognizant of the risks involved.",
+        "ja": "私たちは伴う危険を認識している。"
+      }
+    }
+  },
+  {
+    "id": "w-0233",
+    "type": "word",
+    "prompt": "contingency",
+    "level": 900,
+    "choices": ["定例行事", "確実なこと", "不測の事態", "通常業務"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We have a plan for every contingency.",
+        "ja": "あらゆる不測の事態に備えた計画がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0234",
+    "type": "word",
+    "prompt": "conducive",
+    "level": 900,
+    "choices": ["助けになる", "有害な", "無関係な", "不利な"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "A quiet office is conducive to productive work.",
+        "ja": "静かな職場は生産的な仕事の助けになる。"
+      }
+    }
+  },
+  {
+    "id": "w-0235",
+    "type": "word",
+    "prompt": "delegate",
+    "level": 900,
+    "choices": ["独占する", "取り消す", "隠す", "(権限を)委任する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Good managers know how to delegate tasks.",
+        "ja": "優れた管理職は仕事の任せ方を知っている。"
+      }
+    }
+  },
+  {
+    "id": "w-0236",
+    "type": "word",
+    "prompt": "discretion",
+    "level": 900,
+    "choices": ["義務", "偏見", "怠慢", "裁量"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Bonuses are paid at the manager's discretion.",
+        "ja": "ボーナスは部長の裁量で支払われる。"
+      }
+    }
+  },
+  {
+    "id": "w-0237",
+    "type": "word",
+    "prompt": "disparity",
+    "level": 900,
+    "choices": ["類似", "格差", "調和", "平等"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There is a wide disparity in income between the regions.",
+        "ja": "地域間で収入に大きな格差がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0238",
+    "type": "word",
+    "prompt": "divest",
+    "level": 900,
+    "choices": ["買収する", "相続する", "(資産を)売却する", "投資する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company decided to divest its retail division.",
+        "ja": "その会社は小売部門を売却することに決めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0239",
+    "type": "word",
+    "prompt": "elicit",
+    "level": 900,
+    "choices": ["引き出す", "抑える", "隠す", "否定する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The survey is designed to elicit honest opinions.",
+        "ja": "その調査は率直な意見を引き出すよう作られている。"
+      }
+    }
+  },
+  {
+    "id": "w-0240",
+    "type": "word",
+    "prompt": "exorbitant",
+    "level": 900,
+    "choices": ["手頃な", "無料の", "法外な", "妥当な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The hotel charges exorbitant prices for room service.",
+        "ja": "そのホテルはルームサービスに法外な料金を取る。"
+      }
+    }
+  },
+  {
+    "id": "w-0241",
+    "type": "word",
+    "prompt": "expenditure",
+    "level": 900,
+    "choices": ["収入", "貯蓄", "利益", "支出"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company plans to reduce its expenditure on advertising.",
+        "ja": "会社は広告への支出を減らす予定だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0242",
+    "type": "word",
+    "prompt": "fiscal",
+    "level": 900,
+    "choices": ["会計の", "物理的な", "地理的な", "医学の"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The fiscal year ends in March.",
+        "ja": "会計年度は3月に終わる。"
+      }
+    }
+  },
+  {
+    "id": "w-0243",
+    "type": "word",
+    "prompt": "impeccable",
+    "level": 900,
+    "choices": ["欠点だらけの", "申し分のない", "平凡な", "不注意な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The hotel is known for its impeccable service.",
+        "ja": "そのホテルは申し分のないサービスで知られている。"
+      }
+    }
+  }
+]

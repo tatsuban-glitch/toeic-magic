@@ -11,7 +11,11 @@ export function StageScreen({ clearedStage, onSelect, onHome }: Props) {
   return (
     <main className={styles.screen}>
       <h1 className={styles.title}>ステージ選択</h1>
-      <p className={styles.lead}>敵を倒すと、次のステージに進める。</p>
+      <p className={styles.lead}>
+        敵を倒すと、次のステージに進める。
+        <br />
+        先へ進むほど、問題が難しくなる。
+      </p>
       <ol className={styles.stageList}>
         {STAGES.map((stage) => {
           const unlocked = isUnlocked(stage.id, clearedStage)
@@ -26,7 +30,7 @@ export function StageScreen({ clearedStage, onSelect, onHome }: Props) {
               >
                 <span className={styles.stageNo}>
                   ステージ{stage.id}
-                  {stage.boss && ' ・ ボス'}
+                  {stage.boss && ' ・ ボス'} ・ {stage.level}点レベル
                 </span>
                 <span className={styles.stageName}>
                   {unlocked ? stage.name : '？？？'}

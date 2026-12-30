@@ -1,0 +1,342 @@
+[
+  {
+    "id": "g-0093",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "Only after the inspection was completed _____ the factory allowed to resume operations.",
+    "choices": ["did", "was", "had", "has"],
+    "answer": 1,
+    "explanation": {
+      "point": "Only after ～ が文頭に来ると後ろは倒置。the factory was allowed の was が前に出る。",
+      "translation": "検査が終わって初めて、工場は操業の再開を許された。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0094",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "Rarely _____ such a large number of applicants for a single position.",
+    "choices": ["we have seen", "have we seen", "we saw", "did we saw"],
+    "answer": 1,
+    "explanation": {
+      "point": "否定の意味の Rarely が文頭に来ると倒置（have we seen）。",
+      "translation": "1つの職にこれほど多くの応募者が来ることはめったにない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0095",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The manager asked that all expense reports _____ by the 25th.",
+    "choices": ["are submitted", "submitted", "be submitted", "submitting"],
+    "answer": 2,
+    "explanation": {
+      "point": "ask that の後ろは動詞の原形（仮定法現在）。報告書は「提出される」側なので be submitted。",
+      "translation": "部長は、経費報告書をすべて25日までに提出するよう求めた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0096",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "_____ the contract been signed earlier, the project would have started on time.",
+    "choices": ["If", "Had", "Has", "Should"],
+    "answer": 1,
+    "explanation": {
+      "point": "If the contract had been signed の倒置。If を省くと Had が文頭に来る。",
+      "translation": "契約がもっと早く結ばれていれば、事業は予定どおり始まっていただろう。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0097",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The shipment, _____ was expected on Monday, has been delayed again.",
+    "choices": ["that", "what", "which", "whose"],
+    "answer": 2,
+    "explanation": {
+      "point": "カンマの後で物（The shipment）を説明し、was の主語になるのは which。that はカンマの後に使えない。",
+      "translation": "月曜日に届く予定だった発送品が、また遅れている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0098",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "So successful _____ the campaign that the company extended it.",
+    "choices": ["was", "it was", "has", "being"],
+    "answer": 0,
+    "explanation": {
+      "point": "So ＋形容詞が文頭に来ると倒置（was the campaign）。",
+      "translation": "その宣伝活動は大成功だったので、会社は期間を延長した。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0099",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "Employees are encouraged to report any problems, _____ minor they may seem.",
+    "choices": ["whatever", "however", "although", "no matter"],
+    "answer": 1,
+    "explanation": {
+      "point": "however ＋形容詞 で「どんなに～でも」。no matter なら how が必要。",
+      "translation": "どんなに小さく見えても、問題はすべて報告するよう勧められている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0100",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The firm has two offices, neither of _____ is in the city center.",
+    "choices": ["them", "which", "that", "whom"],
+    "answer": 1,
+    "explanation": {
+      "point": "カンマの後で前置詞 of の目的語になり、物（offices）を指すのは which。them では文がつながらない。",
+      "translation": "その会社には事務所が2つあるが、どちらも都心にはない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0101",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "_____ to the public in 1990, the museum attracts thousands of visitors every year.",
+    "choices": ["Opening", "Opened", "Having opened", "To open"],
+    "answer": 1,
+    "explanation": {
+      "point": "博物館は「開かれた」側なので過去分詞で始まる分詞構文（Opened）。",
+      "translation": "1990年に一般公開されたその博物館には、毎年何千人もが訪れる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0102",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The new director is said _____ at several international firms before joining us.",
+    "choices": ["to work", "working", "to have worked", "having worked"],
+    "answer": 2,
+    "explanation": {
+      "point": "言われている時点より前のことは、完了形の不定詞 to have ＋過去分詞。",
+      "translation": "新しい部長は、入社前にいくつもの国際企業で働いていたそうだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0103",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "Should you _____ any assistance, please contact our support team.",
+    "choices": ["requires", "required", "requiring", "require"],
+    "answer": 3,
+    "explanation": {
+      "point": "Should you ～ は If you should ～ の倒置。should の後は動詞の原形。",
+      "translation": "お手伝いが必要な場合は、サポート担当にご連絡ください。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0104",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "It was not until the end of the meeting _____ the decision was announced.",
+    "choices": ["when", "that", "which", "then"],
+    "answer": 1,
+    "explanation": {
+      "point": "It was not until ～ that … で「～になって初めて…」。",
+      "translation": "会議の終わりになって初めて、決定が発表された。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0105",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The budget report is _____ more detailed than last year's.",
+    "choices": ["considerable", "consider", "considerably", "consideration"],
+    "answer": 2,
+    "explanation": {
+      "point": "比較級（more detailed）を強めるのは副詞の considerably。",
+      "translation": "予算報告書は昨年のものよりかなり詳しい。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0106",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The committee will review the proposals, _____ of which will be evaluated on cost and quality.",
+    "choices": ["each", "every", "either", "much"],
+    "answer": 0,
+    "explanation": {
+      "point": "each of which で「そのそれぞれ」。every は of と組み合わせない。either は2つ、much は数えられない名詞に使う。",
+      "translation": "委員会は提案を審査し、それぞれを費用と品質で評価する。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0107",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "Whoever _____ the highest sales this quarter will receive a bonus.",
+    "choices": ["achieve", "achieves", "achieving", "to achieve"],
+    "answer": 1,
+    "explanation": {
+      "point": "Whoever（～する人は誰でも）は単数として扱うので achieves。",
+      "translation": "今期に最も高い売上を上げた人は、誰でもボーナスを受け取る。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0108",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The equipment, _____ properly maintained, can last for over 20 years.",
+    "choices": ["unless", "despite", "if", "whereas"],
+    "answer": 2,
+    "explanation": {
+      "point": "if properly maintained（適切に手入れされれば）は if it is properly maintained の省略。",
+      "translation": "その設備は、適切に手入れすれば20年以上もつ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0109",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The CEO, along with her assistants, _____ attending the conference.",
+    "choices": ["are", "were", "is", "have been"],
+    "answer": 2,
+    "explanation": {
+      "point": "along with ～ は主語に含まれないので、主語は The CEO（単数）。動詞は is。",
+      "translation": "CEOは、助手たちとともに会議に出席している。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0110",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "The factory has reduced its energy use by _____ new machinery.",
+    "choices": ["install", "installed", "to install", "installing"],
+    "answer": 3,
+    "explanation": {
+      "point": "前置詞 by の後ろは -ing 形（～することによって）。",
+      "translation": "その工場は新しい機械を入れて、エネルギー使用量を減らした。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0111",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "_____ his lack of experience, Mr. Ito was appointed project leader.",
+    "choices": ["Although", "Notwithstanding", "Even though", "Nevertheless"],
+    "answer": 1,
+    "explanation": {
+      "point": "後ろが名詞（his lack of experience）なので前置詞の Notwithstanding（～にもかかわらず）。Although と Even though は文を、Nevertheless は副詞でつなげない。",
+      "translation": "経験不足にもかかわらず、伊藤さんは事業の責任者に任命された。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0112",
+    "type": "grammar",
+    "level": 800,
+    "prompt": "No sooner had the product been launched _____ orders began to pour in.",
+    "choices": ["when", "than", "then", "that"],
+    "answer": 1,
+    "explanation": {
+      "point": "No sooner ～ than … で「～するとすぐに…」。",
+      "translation": "その製品が発売されるとすぐに、注文が殺到し始めた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
