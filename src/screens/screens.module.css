@@ -19,9 +19,9 @@
 
 .titleArt {
   display: block;
-  width: min(15rem, 70%);
+  width: min(12rem, 60%);
   height: auto;
-  margin: 1rem auto -1rem;
+  margin: 0 auto -1rem;
   user-select: none;
 }
 
@@ -391,4 +391,37 @@
 
 .spellList .spellSentence {
   display: block;
+}
+
+/* 星3評価と経験値（#79・#80） */
+.starBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.starLine {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 2.25rem;
+  letter-spacing: 0.25em;
+  text-shadow: 0 3px 0 #5a3a00;
+}
+
+.starList {
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.xpGain {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: bold;
+  text-align: center;
 }

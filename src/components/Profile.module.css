@@ -1,0 +1,96 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--panel-border);
+  border-radius: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+}
+
+.bonus {
+  margin: 0 0 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border: 2px solid #fff0b8;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--color-on-accent);
+  font-size: 0.8125rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.levelRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.level {
+  color: var(--color-accent);
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.title {
+  flex: 1;
+  font-weight: bold;
+}
+
+.streak,
+.xp,
+.reward {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.xp,
+.reward {
+  margin: 0;
+}
+
+.track {
+  height: 0.625rem;
+  border: 2px solid #110f26;
+  border-radius: 999px;
+  background: #1a1833;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgb(255 255 255 / 0.35) 0 40%, transparent 40%),
+    var(--accent-bg);
+  transition: width 0.4s ease;
+}
+
+.heading {
+  margin: 0.375rem 0 0;
+  font-size: 0.875rem;
+}
+
+.missions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+}
+
+.missions li {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.missionLabel {
+  flex: 1;
+}
+
+.done {
+  color: var(--color-correct);
+}

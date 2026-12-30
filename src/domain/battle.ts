@@ -37,6 +37,8 @@ export type BattleState = {
   index: number
   enemyMaxHp: number
   enemyHp: number
+  /** 自分のHPの最大値（レベルで増える、#80） */
+  playerMaxHp: number
   playerHp: number
   /** 今続いている正解の数 */
   combo: number
@@ -61,6 +63,7 @@ export function startBattle(
   mode: BattleMode = 'normal',
   random: Random = Math.random,
   enemyHp: number = ENEMY_MAX_HP,
+  playerHp: number = PLAYER_MAX_HP,
 ): BattleState {
   if (pool.length === 0) {
     throw new Error('出題できる問題がない')
@@ -75,7 +78,8 @@ export function startBattle(
     index: 0,
     enemyMaxHp,
     enemyHp: enemyMaxHp,
-    playerHp: PLAYER_MAX_HP,
+    playerMaxHp: playerHp,
+    playerHp,
     combo: 0,
     answers: [],
   }

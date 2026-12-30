@@ -13,7 +13,15 @@ import {
 import type { Random } from './domain/quiz.ts'
 import { reviewPool } from './domain/review.ts'
 import { learnedQuestions } from './domain/spellbook.ts'
+import {
+  battleStars,
+  levelInfo,
+  localDate,
+  missions,
+  playerMaxHp,
+} from './domain/progress.ts'
 import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
+import { Profile } from './components/Profile.tsx'
 import { BattleScreen } from './screens/BattleScreen.tsx'
 import { HomeScreen } from './screens/HomeScreen.tsx'
 import { RecordScreen } from './screens/RecordScreen.tsx'
@@ -23,16 +31,19 @@ import { StageScreen } from './screens/StageScreen.tsx'
 import {
   type LearningRecord,
   addAnswer,
+  addProgress,
+  addStageWin,
   clearRecord,
   clearStage,
   emptyRecord,
   loadRecord,
+  login,
   saveRecord,
   summarizeRecord,
 } from './storage/record.ts'
 
-/** どの敵と戦うか。stage がなければ復習モード */
-type Fight = { battle: BattleState; stage?: Stage }
+/** どの敵と戦うか。stage がなければ復習モード。xpAtStart は結果画面で増えた経験値を出すため */
+type Fight = { battle: BattleState; stage?: Stage; xpAtStart: number }
 
 type Screen =
   | { name: 'home' }
@@ -47,11 +58,24 @@ type Props = {
   questions?: readonly Question[]
   /** 乱数。テストでは差し替える */
   random?: Random
+  /** 今日の日付（YYYY-MM-DD）。テストでは差し替える */
+  today?: () => string
 }
 
-function App({ questions = allQuestions, random = Math.random }: Props) {
+function App({
+  questions = allQuestions,
+  random = Math.random,
+  today = () => localDate(),
+}: Props) {
   const [screen, setScreen] = useState<Screen>({ name: 'home' })
-  const [record, setRecord] = useState<LearningRecord>(() => loadRecord())
+  // 開いたときにログインボーナスを受け取る（その日初めてのときだけ）
+  const [initial] = useState(() => {
+    const result = login(loadRecord(), today())
+    if (result.bonus) saveRecord(result.record)
+    return result
+  })
+  const [record, setRecord] = useState<LearningRecord>(initial.record)
+  const level = levelInfo(record.xp)
   const [sound, setSound] = useState(() => loadSoundEnabled())
 
   const toggleSound = () => {
@@ -64,7 +88,8 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
     setRecord(next)
   }
 
-  const handleAnswer = ({ battle, stage }: Fight, selectedIndex: number) => {
+  const handleAnswer = (fight: Fight, selectedIndex: number) => {
+    const { battle, stage } = fight
     const next = answer(battle, selectedIndex)
     const latest = next.answers[next.answers.length - 1]
     if (sound) playSfx(latest.correct ? 'hit' : 'miss')
@@ -77,11 +102,18 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
       },
       battle.mode,
     )
+    nextRecord = addProgress(nextRecord, today(), latest)
     if (stage && battleStatus(next) === 'won') {
       nextRecord = clearStage(nextRecord, stage.id)
+      nextRecord = addStageWin(
+        nextRecord,
+        today(),
+        stage.id,
+        battleStars(next).stars,
+      )
     }
     updateRecord(nextRecord)
-    setScreen({ name: 'battle', battle: next, stage })
+    setScreen({ ...fight, name: 'battle', battle: next })
   }
 
   const reviewQuestions = reviewPool(questions, record.wrongIds)
@@ -95,8 +127,10 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
         'normal',
         random,
         stage.hp,
+        playerMaxHp(level.level),
       ),
       stage,
+      xpAtStart: record.xp,
     })
 
   const startReview = () => {
@@ -104,7 +138,14 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
     if (reviewQuestions.length === 0) return setScreen({ name: 'home' })
     setScreen({
       name: 'battle',
-      battle: startBattle(reviewQuestions, 'review', random),
+      battle: startBattle(
+        reviewQuestions,
+        'review',
+        random,
+        undefined,
+        playerMaxHp(level.level),
+      ),
+      xpAtStart: record.xp,
     })
   }
 
@@ -121,12 +162,26 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
           onReview={startReview}
           onRecord={() => setScreen({ name: 'record' })}
           onSpellbook={() => setScreen({ name: 'spellbook' })}
+          profile={
+            <Profile
+              level={level}
+              missions={missions(
+                record.daily.date === today()
+                  ? record.daily
+                  : { ...record.daily, correct: 0, wins: 0, maxCombo: 0 },
+              )}
+              rewarded={record.daily.date === today() && record.daily.rewarded}
+              streakDays={record.streak.days}
+              loginBonus={initial.bonus?.xp}
+            />
+          }
         />
       )
     case 'stages':
       return (
         <StageScreen
           clearedStage={record.clearedStage}
+          stars={record.stars}
           onSelect={startStage}
           onHome={goHome}
         />
@@ -138,19 +193,18 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
           battle={battle}
           enemy={stage ?? REVIEW_ENEMY}
           onAnswer={(i) => handleAnswer(screen, i)}
-          onNext={() =>
-            setScreen({ name: 'battle', battle: nextTurn(battle), stage })
-          }
+          onNext={() => setScreen({ ...screen, battle: nextTurn(battle) })}
           onFinish={() => {
             if (sound) playSfx(battleStatus(battle) === 'won' ? 'win' : 'lose')
-            setScreen({ name: 'result', battle, stage })
+            setScreen({ ...screen, name: 'result' })
           }}
         />
       )
     }
     case 'result': {
-      const { battle, stage } = screen
+      const { battle, stage, xpAtStart } = screen
       const won = battleStatus(battle) === 'won'
+      const before = levelInfo(xpAtStart).level
       const next = stage && won ? nextStage(stage.id) : undefined
       return (
         <ResultScreen
@@ -158,6 +212,9 @@ function App({ questions = allQuestions, random = Math.random }: Props) {
           nextStageName={next?.name}
           allCleared={won && stage?.boss === true}
           onNextStage={next ? () => startStage(next) : undefined}
+          stars={stage ? battleStars(battle) : undefined}
+          xpGained={record.xp - xpAtStart}
+          levelUp={level.level > before ? level.level : undefined}
           onRetry={() => (stage ? startStage(stage) : startReview())}
           onHome={goHome}
         />

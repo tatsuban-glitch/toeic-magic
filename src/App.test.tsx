@@ -415,4 +415,41 @@ describe('App', () => {
     fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
     expect(screen.getByText('1 / 48')).toBeInTheDocument()
   })
+
+  it('ログインボーナス・経験値・星が記録され、ホームとステージ選択に出る', () => {
+    render(
+      <App
+        questions={questions}
+        random={seededRandom(1)}
+        today={() => '2026-12-30'}
+      />,
+    )
+    expect(screen.getByRole('status')).toHaveTextContent(
+      'ログインボーナス：連続1日目 +20 EXP',
+    )
+    expect(screen.getByText('Lv.1')).toBeInTheDocument()
+    expect(screen.getByRole('meter', { name: '経験値' })).toHaveAttribute(
+      'aria-valuenow',
+      '20',
+    )
+
+    startStage1()
+    for (let i = 0; i < 4; i++) {
+      answerCorrectly()
+      proceed()
+    }
+    // 正解4問×10 ＋ 勝利30
+    expect(screen.getByLabelText('星3つ')).toBeInTheDocument()
+    expect(screen.getByText('+70 EXP')).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    const list = screen.getByRole('list', { name: '今日のミッション' })
+    expect(
+      within(list).getByText('ステージで1回勝つ').parentElement,
+    ).toHaveTextContent('1 / 1')
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    expect(screen.getByRole('button', { name: /ステージ1/ })).toHaveTextContent(
+      'クリア済み ★★★',
+    )
+  })
 })

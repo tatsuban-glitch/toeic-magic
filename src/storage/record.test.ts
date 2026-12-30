@@ -3,10 +3,13 @@ import {
   MAX_ANSWERS,
   STORAGE_KEY,
   addAnswer,
-  clearStage,
+  addProgress,
+  addStageWin,
   clearRecord,
+  clearStage,
   emptyRecord,
   loadRecord,
+  login,
   parseRecord,
   saveRecord,
   summarizeRecord,
@@ -60,7 +63,18 @@ describe('parseRecord', () => {
       wrongIds: ['g-0002'],
       clearedStage: 2,
     }
-    expect(parseRecord(JSON.stringify(record))).toEqual(record)
+    expect(parseRecord(JSON.stringify(record))).toEqual({
+      ...emptyRecord(),
+      ...record,
+    })
+  })
+
+  it('経験値・星・ミッションがない古いデータは、既定の値で読む', () => {
+    const old = { version: 1, answers: [], wrongIds: [], clearedStage: 3 }
+    const record = parseRecord(JSON.stringify(old))
+    expect(record.xp).toBe(0)
+    expect(record.stars).toEqual({})
+    expect(record.streak).toEqual({ last: '', days: 0 })
   })
 
   it('ステージの記録がない古いデータは、どこも倒していないとみなす', () => {
@@ -161,5 +175,42 @@ describe('summarizeRecord', () => {
       correct: 0,
       accuracy: 0,
     })
+  })
+})
+
+describe('やり込み要素（#78〜#80）', () => {
+  it('その日初めて開くとログインボーナス。前日に続けて開くと連続日数が増え、間が空くと1日目に戻る', () => {
+    const first = login(emptyRecord(), '2026-12-30')
+    expect(first.bonus).toEqual({ days: 1, xp: 20 })
+    expect(login(first.record, '2026-12-30').bonus).toBeUndefined()
+    const next = login(first.record, '2026-12-31')
+    expect(next.bonus?.days).toBe(2)
+    expect(next.record.xp).toBe(40)
+    expect(login(next.record, '2027-01-05').bonus?.days).toBe(1)
+  })
+
+  it('正解で経験値10。ミッションを全部達成すると一度だけ +50', () => {
+    let record = emptyRecord()
+    for (let i = 1; i <= 5; i++) {
+      record = addProgress(record, '2026-12-30', { correct: true, combo: i })
+    }
+    expect(record.xp).toBe(50)
+    record = addStageWin(record, '2026-12-30', 1, 3)
+    // 勝利30 ＋ 全達成50
+    expect(record.xp).toBe(130)
+    expect(record.daily.rewarded).toBe(true)
+    record = addStageWin(record, '2026-12-30', 1, 1)
+    expect(record.xp).toBe(160)
+    // 星は最高記録を残す
+    expect(record.stars['1']).toBe(3)
+  })
+
+  it('日付が変わるとミッションはやり直し', () => {
+    let record = addProgress(emptyRecord(), '2026-12-30', {
+      correct: true,
+      combo: 1,
+    })
+    record = addProgress(record, '2026-12-31', { correct: true, combo: 1 })
+    expect(record.daily).toMatchObject({ date: '2026-12-31', correct: 1 })
   })
 })

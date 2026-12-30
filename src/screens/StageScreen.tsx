@@ -1,16 +1,25 @@
+import { starText } from '../domain/progress.ts'
 import { STAGES, type Stage, isUnlocked, levelLabel } from '../domain/stages.ts'
 import styles from './screens.module.css'
 
 type Props = {
   clearedStage: number
+  /** ステージごとの最高の星の数（#79） */
+  stars?: Record<string, number>
   onSelect: (stage: Stage) => void
   onHome: () => void
 }
 
-export function StageScreen({ clearedStage, onSelect, onHome }: Props) {
+export function StageScreen({
+  clearedStage,
+  stars = {},
+  onSelect,
+  onHome,
+}: Props) {
   return (
     <main className={styles.screen}>
       <h1 className={styles.title}>ステージ選択</h1>
+      <p className={styles.note}>★ 勝利　★ ダメージ1回以下　★ ノーダメージ</p>
       <p className={styles.lead}>
         敵を倒すと、次のステージに進める。
         <br />
@@ -37,7 +46,7 @@ export function StageScreen({ clearedStage, onSelect, onHome }: Props) {
                 </span>
                 <span className={styles.stageMeta}>
                   {cleared
-                    ? 'クリア済み'
+                    ? `クリア済み ${starText(stars[String(stage.id)] ?? 1)}`
                     : unlocked
                       ? `HP ${stage.hp}`
                       : '前のステージを倒すと解放'}
