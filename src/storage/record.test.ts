@@ -3,6 +3,7 @@ import {
   MAX_ANSWERS,
   STORAGE_KEY,
   addAnswer,
+  clearStage,
   clearRecord,
   emptyRecord,
   loadRecord,
@@ -53,8 +54,18 @@ describe('parseRecord', () => {
   })
 
   it('正しいデータはそのまま読む', () => {
-    const record = { version: 1, answers: [ok('w-0001')], wrongIds: ['g-0002'] }
+    const record = {
+      version: 1,
+      answers: [ok('w-0001')],
+      wrongIds: ['g-0002'],
+      clearedStage: 2,
+    }
     expect(parseRecord(JSON.stringify(record))).toEqual(record)
+  })
+
+  it('ステージの記録がない古いデータは、どこも倒していないとみなす', () => {
+    const old = { version: 1, answers: [], wrongIds: [] }
+    expect(parseRecord(JSON.stringify(old)).clearedStage).toBe(0)
   })
 })
 
@@ -113,6 +124,15 @@ describe('addAnswer', () => {
     const record = emptyRecord()
     addAnswer(record, ng('w-0001'), 'normal')
     expect(record).toEqual(emptyRecord())
+  })
+})
+
+describe('clearStage', () => {
+  it('倒したステージを記録し、手前のステージを倒しても戻らない', () => {
+    let record = clearStage(emptyRecord(), 2)
+    expect(record.clearedStage).toBe(2)
+    record = clearStage(record, 1)
+    expect(record.clearedStage).toBe(2)
   })
 })
 

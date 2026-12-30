@@ -3,6 +3,11 @@ import styles from './screens.module.css'
 
 type Props = {
   summary: BattleSummary
+  /** 次のステージに進めるとき、その名前 */
+  nextStageName?: string
+  /** 最後のステージ（ボス）を倒したか */
+  allCleared?: boolean
+  onNextStage?: () => void
   onRetry: () => void
   onHome: () => void
 }
@@ -16,14 +21,25 @@ const HEADLINE: Record<BattleStatus, Headline> = {
   playing: { title: '中断', message: '' },
 }
 
-export function ResultScreen({ summary, onRetry, onHome }: Props) {
+export function ResultScreen({
+  summary,
+  nextStageName,
+  allCleared = false,
+  onNextStage,
+  onRetry,
+  onHome,
+}: Props) {
   const headline = HEADLINE[summary.status]
   const percent = Math.round(summary.accuracy * 100)
 
   return (
     <main className={styles.screen}>
       <h1 className={styles.title}>{headline.title}</h1>
-      <p className={styles.lead}>{headline.message}</p>
+      <p className={styles.lead}>
+        {allCleared
+          ? '全ステージクリア！ すべての敵を倒した'
+          : headline.message}
+      </p>
       <dl className={styles.stats}>
         <div>
           <dt>正答数</dt>
@@ -37,7 +53,20 @@ export function ResultScreen({ summary, onRetry, onHome }: Props) {
         </div>
       </dl>
       <div className={styles.actions}>
-        <button type="button" className={styles.primary} onClick={onRetry}>
+        {nextStageName && onNextStage && (
+          <button
+            type="button"
+            className={styles.primary}
+            onClick={onNextStage}
+          >
+            次のステージへ（{nextStageName}）
+          </button>
+        )}
+        <button
+          type="button"
+          className={nextStageName ? styles.secondary : styles.primary}
+          onClick={onRetry}
+        >
           もう一度
         </button>
         <button type="button" className={styles.secondary} onClick={onHome}>

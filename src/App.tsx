@@ -3,7 +3,6 @@ import { loadSoundEnabled, playSfx, saveSoundEnabled } from './audio/sfx.ts'
 import type { Question } from './data/schema.ts'
 import { playableQuestions } from './data/questions/index.ts'
 import {
-  type BattleMode,
   type BattleState,
   answer,
   battleStatus,
@@ -13,24 +12,31 @@ import {
 } from './domain/battle.ts'
 import type { Random } from './domain/quiz.ts'
 import { reviewPool } from './domain/review.ts'
+import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
 import { BattleScreen } from './screens/BattleScreen.tsx'
 import { HomeScreen } from './screens/HomeScreen.tsx'
 import { RecordScreen } from './screens/RecordScreen.tsx'
 import { ResultScreen } from './screens/ResultScreen.tsx'
+import { StageScreen } from './screens/StageScreen.tsx'
 import {
   type LearningRecord,
   addAnswer,
   clearRecord,
+  clearStage,
   emptyRecord,
   loadRecord,
   saveRecord,
   summarizeRecord,
 } from './storage/record.ts'
 
+/** どの敵と戦うか。stage がなければ復習モード */
+type Fight = { battle: BattleState; stage?: Stage }
+
 type Screen =
   | { name: 'home' }
-  | { name: 'battle'; battle: BattleState }
-  | { name: 'result'; battle: BattleState }
+  | { name: 'stages' }
+  | ({ name: 'battle' } & Fight)
+  | ({ name: 'result' } & Fight)
   | { name: 'record' }
 
 type Props = {
@@ -55,32 +61,44 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
     setRecord(next)
   }
 
-  const handleAnswer = (battle: BattleState, selectedIndex: number) => {
+  const handleAnswer = ({ battle, stage }: Fight, selectedIndex: number) => {
     const next = answer(battle, selectedIndex)
     const latest = next.answers[next.answers.length - 1]
     if (sound) playSfx(latest.correct ? 'hit' : 'miss')
-    updateRecord(
-      addAnswer(
-        record,
-        {
-          questionId: latest.questionId,
-          correct: latest.correct,
-          at: new Date().toISOString(),
-        },
-        battle.mode,
-      ),
+    let nextRecord = addAnswer(
+      record,
+      {
+        questionId: latest.questionId,
+        correct: latest.correct,
+        at: new Date().toISOString(),
+      },
+      battle.mode,
     )
-    setScreen({ name: 'battle', battle: next })
+    if (stage && battleStatus(next) === 'won') {
+      nextRecord = clearStage(nextRecord, stage.id)
+    }
+    updateRecord(nextRecord)
+    setScreen({ name: 'battle', battle: next, stage })
   }
 
   const reviewQuestions = reviewPool(questions, record.wrongIds)
 
-  const start = (mode: BattleMode) => {
-    const pool = mode === 'review' ? reviewQuestions : questions
+  const startStage = (stage: Stage) =>
+    setScreen({
+      name: 'battle',
+      battle: startBattle(questions, 'normal', random, stage.hp),
+      stage,
+    })
+
+  const startReview = () => {
     // 復習で全部正解して一覧が空になったら、ホームへ戻す
-    if (pool.length === 0) return setScreen({ name: 'home' })
-    setScreen({ name: 'battle', battle: startBattle(pool, mode, random) })
+    if (reviewQuestions.length === 0) return setScreen({ name: 'home' })
+    setScreen({
+      name: 'battle',
+      battle: startBattle(reviewQuestions, 'review', random),
+    })
   }
+
   const goHome = () => setScreen({ name: 'home' })
 
   switch (screen.name) {
@@ -90,33 +108,51 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
           reviewCount={reviewQuestions.length}
           sound={sound}
           onToggleSound={toggleSound}
-          onStart={() => start('normal')}
-          onReview={() => start('review')}
+          onStart={() => setScreen({ name: 'stages' })}
+          onReview={startReview}
           onRecord={() => setScreen({ name: 'record' })}
         />
       )
+    case 'stages':
+      return (
+        <StageScreen
+          clearedStage={record.clearedStage}
+          onSelect={startStage}
+          onHome={goHome}
+        />
+      )
     case 'battle': {
-      const { battle } = screen
+      const { battle, stage } = screen
       return (
         <BattleScreen
           battle={battle}
-          onAnswer={(i) => handleAnswer(battle, i)}
-          onNext={() => setScreen({ name: 'battle', battle: nextTurn(battle) })}
+          enemy={stage ?? REVIEW_ENEMY}
+          onAnswer={(i) => handleAnswer(screen, i)}
+          onNext={() =>
+            setScreen({ name: 'battle', battle: nextTurn(battle), stage })
+          }
           onFinish={() => {
             if (sound) playSfx(battleStatus(battle) === 'won' ? 'win' : 'lose')
-            setScreen({ name: 'result', battle })
+            setScreen({ name: 'result', battle, stage })
           }}
         />
       )
     }
-    case 'result':
+    case 'result': {
+      const { battle, stage } = screen
+      const won = battleStatus(battle) === 'won'
+      const next = stage && won ? nextStage(stage.id) : undefined
       return (
         <ResultScreen
-          summary={summarize(screen.battle)}
-          onRetry={() => start(screen.battle.mode)}
+          summary={summarize(battle)}
+          nextStageName={next?.name}
+          allCleared={won && stage?.boss === true}
+          onNextStage={next ? () => startStage(next) : undefined}
+          onRetry={() => (stage ? startStage(stage) : startReview())}
           onHome={goHome}
         />
       )
+    }
     case 'record':
       return (
         <RecordScreen
