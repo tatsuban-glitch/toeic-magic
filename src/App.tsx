@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { Question } from './data/schema.ts'
-import { allQuestions } from './data/questions/index.ts'
+import { playableQuestions } from './data/questions/index.ts'
 import {
   type BattleMode,
   type BattleState,
@@ -38,7 +38,7 @@ type Props = {
   random?: Random
 }
 
-function App({ questions = allQuestions, random = Math.random }: Props) {
+function App({ questions = playableQuestions, random = Math.random }: Props) {
   const [screen, setScreen] = useState<Screen>({ name: 'home' })
   const [record, setRecord] = useState<LearningRecord>(() => loadRecord())
 

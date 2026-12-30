@@ -8,7 +8,7 @@
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
-      "crossChecked": false,
+      "crossChecked": true,
       "humanReviewed": false
     },
     "explanation": {
@@ -28,7 +28,7 @@
     "answer": 0,
     "quality": {
       "generatedBy": "claude",
-      "crossChecked": false,
+      "crossChecked": true,
       "humanReviewed": false
     },
     "explanation": {
@@ -48,7 +48,7 @@
     "answer": 1,
     "quality": {
       "generatedBy": "claude",
-      "crossChecked": false,
+      "crossChecked": true,
       "humanReviewed": false
     },
     "explanation": {
