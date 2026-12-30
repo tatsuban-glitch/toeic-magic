@@ -124,10 +124,18 @@ export const IMAGE_MODEL = 'gemini-nano-banana-3'
 /** 1枚あたりの推定費用（米ドル、1K・標準）。上限の計算に使う */
 export const IMAGE_PRICE_USD = 0.0336
 
-/** 背景が透明な正方形の画像（1K）を1枚作り、PNGのバイト列を返す */
+export type ImageShape = {
+  /** 縦横比。例：'1:1'、'16:9' */
+  aspectRatio: string
+  /** 背景を透明にするか */
+  transparent: boolean
+}
+
+/** 画像（1K）を1枚作り、PNGのバイト列を返す */
 export async function generateImage(
   prompt: string,
   apiKey: string,
+  shape: ImageShape,
   options: AskOptions = {},
 ): Promise<Uint8Array> {
   const data = await generateContent(
@@ -138,9 +146,9 @@ export async function generateImage(
       generationConfig: {
         responseModalities: ['TEXT', 'IMAGE'],
         imageConfig: {
-          aspectRatio: '1:1',
+          aspectRatio: shape.aspectRatio,
           imageSize: '1K',
-          background: 'TRANSPARENT',
+          background: shape.transparent ? 'TRANSPARENT' : 'OPAQUE',
         },
       },
     },

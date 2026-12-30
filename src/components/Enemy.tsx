@@ -1,3 +1,8 @@
+import bgDragon from '../assets/backgrounds/dragon.webp'
+import bgGoblin from '../assets/backgrounds/goblin.webp'
+import bgGolem from '../assets/backgrounds/golem.webp'
+import bgMage from '../assets/backgrounds/mage.webp'
+import bgSlime from '../assets/backgrounds/slime.webp'
 import dragon from '../assets/enemies/dragon.webp'
 import goblin from '../assets/enemies/goblin.webp'
 import golem from '../assets/enemies/golem.webp'
@@ -22,6 +27,15 @@ type Props = {
  * 指示文は content/art/prompts.json。
  */
 const ART: Record<EnemyKind, string> = { slime, goblin, golem, mage, dragon }
+
+/** その敵のステージの戦闘背景（#64）。文字や絵が埋もれないよう、少し暗くして使う */
+const BACKGROUND: Record<EnemyKind, string> = {
+  slime: bgSlime,
+  goblin: bgGoblin,
+  golem: bgGolem,
+  mage: bgMage,
+  dragon: bgDragon,
+}
 
 /** 絵がないときの予備：図形のシルエット */
 function Shape({ kind }: { kind: EnemyKind }) {
@@ -88,7 +102,12 @@ export function Enemy({ kind, name, hit, damage, defeated }: Props) {
     .filter(Boolean)
     .join(' ')
   return (
-    <div className={styles.stage}>
+    <div
+      className={styles.stage}
+      style={{
+        backgroundImage: `linear-gradient(rgb(27 26 46 / 0.25), rgb(27 26 46 / 0.45)), url(${BACKGROUND[kind]})`,
+      }}
+    >
       {ART[kind] ? (
         <img
           className={`${classes} ${styles.art}`}

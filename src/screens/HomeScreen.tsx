@@ -1,3 +1,4 @@
+import titleArt from '../assets/title.webp'
 import styles from './screens.module.css'
 
 type Props = {
@@ -23,6 +24,14 @@ export function HomeScreen({
 }: Props) {
   return (
     <main className={styles.screen}>
+      {/* タイトルの絵（#64）。飾りなので読み上げない */}
+      <img
+        className={styles.titleArt}
+        src={titleArt}
+        alt=""
+        width={640}
+        height={480}
+      />
       <h1 className={styles.title}>英語と魔法の物語</h1>
       <p className={styles.lead}>
         TOEICの単語と文法で敵を倒そう。

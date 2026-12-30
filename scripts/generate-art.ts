@@ -1,10 +1,10 @@
 /**
- * 敵の絵を Gemini API（Nano Banana）で生成する（#62）。
+ * 敵・タイトル・背景の絵を Gemini API（Nano Banana）で生成する（#62・#64）。
  *
- * 使い方：npm run art:generate -- <敵の種類> [枚数]
- *   例：npm run art:generate -- slime 2
- * 種類：content/art/prompts.json の enemies のキー（slime / goblin / golem / mage / dragon）
- * 出力：content/art/raw/<種類>-<番号>.png（背景透明、1024px）
+ * 使い方：npm run art:generate -- <絵の名前> [枚数]
+ *   例：npm run art:generate -- slime 2 ／ title ／ bg-slime
+ * 名前と作り方：scripts/lib/art-targets.ts（指示文は content/art/prompts.json）
+ * 出力：content/art/raw/<名前>-<番号>.png
  * 費用：1枚ごとに content/art/ledger.json に記録し、上限（2ドル）を超える生成は始めない
  */
 import {
@@ -27,23 +27,25 @@ import {
   emptyLedger,
   remainingImages,
 } from './lib/art-budget.ts'
+import {
+  type ArtPrompts,
+  resolveTarget,
+  targetNames,
+} from './lib/art-targets.ts'
 import { requireArgs } from './lib/io.ts'
 
 const [kind, countArg = '1'] = requireArgs(
   1,
-  'npm run art:generate -- <敵の種類> [枚数]',
+  'npm run art:generate -- <絵の名前> [枚数]',
 )
 const count = Number(countArg)
 const prompts = JSON.parse(
   readFileSync('content/art/prompts.json', 'utf8'),
-) as {
-  style: string
-  enemies: Record<string, string>
-}
-const description = prompts.enemies[kind]
-if (!description) {
+) as ArtPrompts
+const target = resolveTarget(kind, prompts)
+if (!target) {
   console.error(
-    `敵の種類がない：${kind}（${Object.keys(prompts.enemies).join(' / ')}）`,
+    `絵の名前がない：${kind}（${targetNames(prompts).join(' / ')}）`,
   )
   process.exit(1)
 }
@@ -79,13 +81,12 @@ mkdirSync(outDir, { recursive: true })
 const existing = readdirSync(outDir).filter((f) =>
   f.startsWith(`${kind}-`),
 ).length
-const prompt = `${prompts.style}\n\n${description}`
 
 for (let i = 1; i <= count; i++) {
   const file = join(outDir, `${kind}-${existing + i}.png`)
   console.log(`${kind} を生成している（${i}/${count}）…`)
   try {
-    const png = await generateImage(prompt, apiKey, {
+    const png = await generateImage(target.prompt, apiKey, target.shape, {
       onRetry: (status, waitMs) =>
         console.warn(
           `一時的なエラー（${status}）。${waitMs / 1000}秒後に再試行する`,

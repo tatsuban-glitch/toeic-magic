@@ -2,7 +2,19 @@
   position: relative;
   display: flex;
   justify-content: center;
+  align-items: flex-end;
+  height: 11rem;
+  padding-bottom: 0.5rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #2a2847;
+  background-size: cover;
+  background-position: center 70%;
+}
+
+.stage > :first-child {
   height: 9.5rem;
+  filter: drop-shadow(0 4px 6px rgb(0 0 0 / 0.45));
 }
 
 .body {
