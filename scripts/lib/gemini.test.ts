@@ -111,4 +111,17 @@ describe('askGemini', () => {
     )
     expect(fetchFn).toHaveBeenCalledTimes(1)
   })
+
+  it('無料枠や1日の上限に達した429は、再試行しない', async () => {
+    const fetchFn = vi
+      .fn<typeof fetch>()
+      .mockImplementation(
+        async () =>
+          new Response('You exceeded your current quota', { status: 429 }),
+      )
+    await expect(askGemini('問題', config, { fetchFn, sleep })).rejects.toThrow(
+      '429',
+    )
+    expect(fetchFn).toHaveBeenCalledTimes(1)
+  })
 })

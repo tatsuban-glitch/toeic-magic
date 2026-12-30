@@ -19,7 +19,8 @@
     "questions:import": "node scripts/crosscheck-import.ts",
     "questions:crosscheck": "node scripts/crosscheck-gemini.ts",
     "questions:sample": "node scripts/sample-review.ts",
-    "questions:adopt": "node scripts/adopt.ts"
+    "questions:adopt": "node scripts/adopt.ts",
+    "art:generate": "node scripts/generate-art.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
