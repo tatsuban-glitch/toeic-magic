@@ -95,8 +95,9 @@ describe('nextTurn', () => {
 })
 
 describe('勝敗', () => {
-  it('7問正解すると勝ち、それ以上は答えられない', () => {
-    const s = play(start(), Array(7).fill(true))
+  it('連続で正解し続けると、コンボで5問目に勝ち、それ以上は答えられない', () => {
+    // ダメージ：1, 1, 2, 2, 2 → 合計8で敵（HP7）を倒す
+    const s = play(start(), Array(5).fill(true))
     expect(battleStatus(s)).toBe('won')
     expect(() => nextTurn(s)).toThrow()
   })
@@ -128,6 +129,33 @@ describe('勝敗', () => {
   it('問題が少なく、どちらのHPも残ったまま問題がなくなると引き分け', () => {
     const s = play(start(range(3).map(makeWord)), [true, true, false])
     expect(battleStatus(s)).toBe('draw')
+  })
+})
+
+describe('コンボ', () => {
+  it('3問続けて正解すると、3問目から2ダメージになる', () => {
+    const s = play(start(), [true, true, true])
+    expect(s.answers.map((a) => a.damage)).toEqual([1, 1, 2])
+    expect(s.combo).toBe(3)
+    expect(s.enemyHp).toBe(ENEMY_MAX_HP - 4)
+  })
+
+  it('不正解でコンボが途切れ、ダメージは1に戻る', () => {
+    const s = play(start(), [true, true, true, false, true])
+    expect(s.answers.map((a) => a.damage)).toEqual([1, 1, 2, 0, 1])
+    expect(s.answers.map((a) => a.combo)).toEqual([1, 2, 3, 0, 1])
+  })
+
+  it('復習モードでは、コンボで攻撃は強くならない', () => {
+    const review = startBattle(pool, 'review', seededRandom(1))
+    const s = play(review, [true, true, true, true])
+    expect(s.answers.map((a) => a.damage)).toEqual([1, 1, 1, 1])
+  })
+
+  it('敵のHPは0より下にならない', () => {
+    const s = play(start(range(3).map(makeWord)), [true, true, true])
+    expect(s.enemyHp).toBe(0)
+    expect(battleStatus(s)).toBe('won')
   })
 })
 

@@ -2,6 +2,7 @@ import { Enemy, type EnemyKind } from '../components/Enemy.tsx'
 import { HpBar } from '../components/HpBar.tsx'
 import {
   type BattleState,
+  COMBO_THRESHOLD,
   PLAYER_MAX_HP,
   battleStatus,
   currentTurn,
@@ -50,7 +51,7 @@ export function BattleScreen({
           kind={enemy.kind}
           name={enemy.name}
           hit={lastAnswer?.correct ?? false}
-          damage={1}
+          damage={lastAnswer?.damage ?? 1}
           defeated={battle.enemyHp <= 0}
         />
         <HpBar
@@ -65,6 +66,14 @@ export function BattleScreen({
         {battle.mode === 'review' && '復習モード ・ '}
         {battle.index + 1} / {battle.turns.length} 問目
       </p>
+      {battle.combo >= 2 && (
+        <p className={styles.combo} aria-live="polite">
+          {battle.combo}コンボ
+          {battle.mode === 'normal' && battle.combo >= COMBO_THRESHOLD
+            ? '！ 攻撃力アップ'
+            : ''}
+        </p>
+      )}
 
       <section className={styles.question} aria-label="問題">
         <p className={styles.kind}>
@@ -77,6 +86,8 @@ export function BattleScreen({
         <Explanation
           turn={turn}
           correct={lastAnswer.correct}
+          damage={lastAnswer.damage}
+          combo={lastAnswer.combo}
           isLast={finished}
           onNext={finished ? onFinish : onNext}
         />
