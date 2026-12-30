@@ -1,0 +1,502 @@
+[
+  {
+    "id": "w-0284",
+    "type": "word",
+    "level": 600,
+    "prompt": "occupation",
+    "choices": [
+      "職業",
+      "趣味",
+      "住所",
+      "国籍"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please write your name and occupation on the form.",
+        "ja": "用紙に氏名と職業を書いてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0285",
+    "type": "word",
+    "level": 600,
+    "prompt": "outline",
+    "choices": [
+      "結論",
+      "付録",
+      "概要",
+      "目次"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "He gave us an outline of the new project.",
+        "ja": "彼は新しい事業の概要を説明した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0286",
+    "type": "word",
+    "level": 600,
+    "prompt": "permanent",
+    "choices": [
+      "一時的な",
+      "永続的な",
+      "不規則な",
+      "任意の"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She was offered a permanent position.",
+        "ja": "彼女は正規の職を提示された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0287",
+    "type": "word",
+    "level": 600,
+    "prompt": "pharmacy",
+    "choices": [
+      "郵便局",
+      "図書館",
+      "銀行",
+      "薬局"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There is a pharmacy next to the hospital.",
+        "ja": "病院の隣に薬局がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0288",
+    "type": "word",
+    "level": 600,
+    "prompt": "proceed",
+    "choices": [
+      "戻る",
+      "止まる",
+      "進む",
+      "迷う"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please proceed to Gate 12.",
+        "ja": "12番ゲートへお進みください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0289",
+    "type": "word",
+    "level": 600,
+    "prompt": "prohibit",
+    "choices": [
+      "禁止する",
+      "許可する",
+      "推薦する",
+      "要求する"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Smoking is prohibited in the building.",
+        "ja": "建物内での喫煙は禁止されている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0290",
+    "type": "word",
+    "level": 600,
+    "prompt": "proposal",
+    "choices": [
+      "苦情",
+      "命令",
+      "請求",
+      "提案"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The board accepted our proposal.",
+        "ja": "取締役会は私たちの提案を受け入れた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0291",
+    "type": "word",
+    "level": 600,
+    "prompt": "qualified",
+    "choices": [
+      "未熟な",
+      "適任の",
+      "退職した",
+      "不在の"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We are looking for qualified engineers.",
+        "ja": "私たちは適任の技術者を探している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0292",
+    "type": "word",
+    "level": 600,
+    "prompt": "recipient",
+    "choices": [
+      "差出人",
+      "受取人",
+      "配達人",
+      "仲介人"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please write the recipient's address clearly.",
+        "ja": "受取人の住所をはっきり書いてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0293",
+    "type": "word",
+    "level": 600,
+    "prompt": "regulation",
+    "choices": [
+      "例外",
+      "提案",
+      "規則",
+      "習慣"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "All visitors must follow the safety regulations.",
+        "ja": "訪問者は全員、安全規則に従わなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0294",
+    "type": "word",
+    "level": 600,
+    "prompt": "reliable",
+    "choices": [
+      "信頼できる",
+      "不正確な",
+      "高価な",
+      "時代遅れの"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We need a reliable supplier.",
+        "ja": "信頼できる仕入れ先が必要だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0295",
+    "type": "word",
+    "level": 600,
+    "prompt": "representative",
+    "choices": [
+      "競争相手",
+      "見学者",
+      "家主",
+      "担当者"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A sales representative will call you tomorrow.",
+        "ja": "明日、営業担当者からお電話します。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0296",
+    "type": "word",
+    "level": 600,
+    "prompt": "retail",
+    "choices": [
+      "卸売り",
+      "製造",
+      "輸送",
+      "小売り"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She has worked in retail for ten years.",
+        "ja": "彼女は小売業で10年働いている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0297",
+    "type": "word",
+    "level": 600,
+    "prompt": "satisfy",
+    "choices": [
+      "失望させる",
+      "満足させる",
+      "驚かせる",
+      "怒らせる"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Our goal is to satisfy every customer.",
+        "ja": "私たちの目標はすべての顧客を満足させることだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0298",
+    "type": "word",
+    "level": 600,
+    "prompt": "souvenir",
+    "choices": [
+      "領収書",
+      "切符",
+      "土産",
+      "地図"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "I bought some souvenirs for my colleagues.",
+        "ja": "同僚のためにお土産を買った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0299",
+    "type": "word",
+    "level": 600,
+    "prompt": "suspend",
+    "choices": [
+      "一時停止する",
+      "再開する",
+      "拡大する",
+      "完成する"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Train service was suspended because of the snow.",
+        "ja": "雪のため列車の運行が一時停止した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0300",
+    "type": "word",
+    "level": 600,
+    "prompt": "terminate",
+    "choices": [
+      "始める",
+      "更新する",
+      "終わらせる",
+      "延長する"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company terminated the contract early.",
+        "ja": "その会社は契約を早期に打ち切った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0301",
+    "type": "word",
+    "level": 600,
+    "prompt": "vehicle",
+    "choices": [
+      "建物",
+      "道具",
+      "家具",
+      "乗り物"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please do not leave your vehicle here.",
+        "ja": "ここに車を置いたままにしないでください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0302",
+    "type": "word",
+    "level": 600,
+    "prompt": "withdraw",
+    "choices": [
+      "(お金を)引き出す",
+      "預ける",
+      "借りる",
+      "貸す"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I need to withdraw some cash from the ATM.",
+        "ja": "ATMで現金を引き出す必要がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0303",
+    "type": "word",
+    "level": 600,
+    "prompt": "workshop",
+    "choices": [
+      "倉庫",
+      "研修会",
+      "休憩室",
+      "展示品"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "All new staff must attend the workshop.",
+        "ja": "新入社員は全員、研修会に出席しなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

@@ -330,7 +330,7 @@ describe('App', () => {
     )
   })
 
-  it('ステージごとに、その難易度の問題だけが出る（1面は500点…4面とボスは800点）', () => {
+  it('ステージごとに、その難易度の問題だけが出る（1面は500点…ボスは700点と800点）', () => {
     localStorage.setItem(
       STORAGE_KEY,
       JSON.stringify({
@@ -342,7 +342,7 @@ describe('App', () => {
     )
     renderApp()
     STAGES.forEach((stage) => {
-      const i = LEVELS.indexOf(stage.level)
+      const allowed = stage.levels.map((level) => LEVELS.indexOf(level))
       fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
       fireEvent.click(
         screen.getByRole('button', { name: new RegExp(`ステージ${stage.id}`) }),
@@ -350,8 +350,7 @@ describe('App', () => {
       // 負けるまで間違え続け、出た問題の番号がそのレベルの範囲か確かめる
       while (!screen.queryByRole('button', { name: 'ホームへ' })) {
         const no = currentQuestionNo()
-        expect(no).toBeGreaterThan(i * 100)
-        expect(no).toBeLessThan(i * 100 + 100)
+        expect(allowed).toContain(Math.floor(no / 100))
         answerWrongly()
         proceed()
       }

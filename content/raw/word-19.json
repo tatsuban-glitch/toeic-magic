@@ -1,0 +1,502 @@
+[
+  {
+    "id": "w-0364",
+    "type": "word",
+    "level": 800,
+    "prompt": "forthcoming",
+    "choices": [
+      "来たる",
+      "過去の",
+      "中止された",
+      "架空の"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Details will be announced in the forthcoming newsletter.",
+        "ja": "詳細は次号の会報で発表される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0365",
+    "type": "word",
+    "level": 800,
+    "prompt": "garner",
+    "choices": [
+      "失う",
+      "拒む",
+      "得る",
+      "隠す"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The proposal garnered support from the board.",
+        "ja": "その提案は取締役会の支持を得た。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0366",
+    "type": "word",
+    "level": 800,
+    "prompt": "headway",
+    "choices": [
+      "後退",
+      "前進",
+      "停止",
+      "混乱"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We are making headway on the project.",
+        "ja": "その事業は進展している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0367",
+    "type": "word",
+    "level": 800,
+    "prompt": "incumbent",
+    "choices": [
+      "引退した",
+      "次期の",
+      "臨時の",
+      "現職の"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The incumbent mayor is running for re-election.",
+        "ja": "現職の市長が再選を目指して立候補している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0368",
+    "type": "word",
+    "level": 800,
+    "prompt": "intricate",
+    "choices": [
+      "単純な",
+      "粗い",
+      "複雑な",
+      "明白な"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The machine has an intricate design.",
+        "ja": "その機械は複雑な設計になっている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0369",
+    "type": "word",
+    "level": 800,
+    "prompt": "lapse",
+    "choices": [
+      "失効する",
+      "更新される",
+      "発効する",
+      "強化される"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Your membership will lapse if you do not renew it.",
+        "ja": "更新しないと会員資格は失効する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0370",
+    "type": "word",
+    "level": 800,
+    "prompt": "lenient",
+    "choices": [
+      "厳しい",
+      "冷酷な",
+      "不公平な",
+      "寛大な"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new manager is more lenient about deadlines.",
+        "ja": "新しい部長は締め切りにもっと寛大だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0371",
+    "type": "word",
+    "level": 800,
+    "prompt": "meager",
+    "choices": [
+      "豊富な",
+      "乏しい",
+      "十分な",
+      "莫大な"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The workers complained about their meager wages.",
+        "ja": "労働者たちはわずかな賃金に不満を言った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0372",
+    "type": "word",
+    "level": 800,
+    "prompt": "negotiable",
+    "choices": [
+      "変更できない",
+      "交渉の余地がある",
+      "違法な",
+      "無料の"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The salary is negotiable.",
+        "ja": "給与は交渉に応じる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0373",
+    "type": "word",
+    "level": 800,
+    "prompt": "offset",
+    "choices": [
+      "倍増させる",
+      "記録する",
+      "相殺する",
+      "延期する"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Higher prices were offset by lower shipping costs.",
+        "ja": "値上げは配送費の値下がりで相殺された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0374",
+    "type": "word",
+    "level": 800,
+    "prompt": "outlay",
+    "choices": [
+      "支出",
+      "収入",
+      "利益",
+      "預金"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The project requires a large initial outlay.",
+        "ja": "その事業には多額の初期費用が必要だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0375",
+    "type": "word",
+    "level": 800,
+    "prompt": "pending",
+    "choices": [
+      "完了した",
+      "却下された",
+      "公表された",
+      "未決定の"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The decision is still pending.",
+        "ja": "その決定はまだ保留中だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0376",
+    "type": "word",
+    "level": 800,
+    "prompt": "prudent",
+    "choices": [
+      "無謀な",
+      "怠慢な",
+      "軽率な",
+      "慎重な"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "It would be prudent to wait for more data.",
+        "ja": "さらにデータを待つのが賢明だろう。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0377",
+    "type": "word",
+    "level": 800,
+    "prompt": "rapport",
+    "choices": [
+      "敵対関係",
+      "信頼関係",
+      "契約違反",
+      "誤解"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "She quickly built a good rapport with clients.",
+        "ja": "彼女はすぐに顧客と良い信頼関係を築いた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0378",
+    "type": "word",
+    "level": 800,
+    "prompt": "revoke",
+    "choices": [
+      "発行する",
+      "更新する",
+      "取り消す",
+      "延長する"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "His license was revoked after the accident.",
+        "ja": "その事故の後、彼の免許は取り消された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0379",
+    "type": "word",
+    "level": 800,
+    "prompt": "slump",
+    "choices": [
+      "不振",
+      "好調",
+      "急増",
+      "回復"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The industry is in a slump.",
+        "ja": "その業界は不振に陥っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0380",
+    "type": "word",
+    "level": 800,
+    "prompt": "surpass",
+    "choices": [
+      "下回る",
+      "見逃す",
+      "上回る",
+      "追いかける"
+    ],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Profits surpassed last year's record.",
+        "ja": "利益は昨年の記録を上回った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0381",
+    "type": "word",
+    "level": 800,
+    "prompt": "tangible",
+    "choices": [
+      "あいまいな",
+      "架空の",
+      "精神的な",
+      "具体的な"
+    ],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The program produced tangible results.",
+        "ja": "その取り組みは具体的な成果を上げた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0382",
+    "type": "word",
+    "level": 800,
+    "prompt": "thrive",
+    "choices": [
+      "繁栄する",
+      "衰える",
+      "倒産する",
+      "停滞する"
+    ],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Small businesses thrive in this area.",
+        "ja": "この地域では小さな会社が繁盛している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0383",
+    "type": "word",
+    "level": 800,
+    "prompt": "verify",
+    "choices": [
+      "偽る",
+      "確認する",
+      "忘れる",
+      "隠す"
+    ],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please verify your email address.",
+        "ja": "メールアドレスを確認してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

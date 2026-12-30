@@ -1,0 +1,442 @@
+[
+  {
+    "id": "g-0153",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "I wish I _____ the presentation more carefully.",
+    "choices": [
+      "prepared",
+      "had prepared",
+      "have prepared",
+      "would prepare"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "過去のことを「～していればよかった」と悔やむときは、wish の後に過去完了。",
+      "translation": "発表をもっと念入りに準備しておけばよかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0154",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "By next March, Ms. Wu _____ at the company for ten years.",
+    "choices": [
+      "will work",
+      "has worked",
+      "will have worked",
+      "had worked"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "未来のある時点（来年3月）までの継続は未来完了 will have ＋過去分詞。",
+      "translation": "来年3月で、ウーさんは入社して10年になる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0155",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "You may use the conference room _____ you return the key by 6 P.M.",
+    "choices": [
+      "unless",
+      "provided that",
+      "so that",
+      "even if"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "provided that ～ で「～という条件で」。",
+      "translation": "午後6時までに鍵を返すなら、会議室を使ってよい。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0156",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Please take an umbrella _____ it rains.",
+    "choices": [
+      "unless",
+      "so that",
+      "in case",
+      "even"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "in case ～ で「～するといけないから（念のため）」。",
+      "translation": "雨が降るといけないので、傘を持っていってください。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0157",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Mr. Park got his assistant _____ the reservations.",
+    "choices": [
+      "make",
+      "to make",
+      "making",
+      "made"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "get 人 to ＋動詞の原形で「人に～してもらう」。have なら原形をとる。",
+      "translation": "パクさんは助手に予約を取ってもらった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0158",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Only _____ applicants were invited to the second interview.",
+    "choices": [
+      "few",
+      "a little",
+      "a few",
+      "little"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "数えられる名詞に「少しの」は a few。only a few で「ほんの数人」。little は数えられない名詞に使う。",
+      "translation": "2次面接に呼ばれたのは、ほんの数人の応募者だけだった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0159",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "You _____ better leave now, or you will miss the train.",
+    "choices": [
+      "would",
+      "had",
+      "should",
+      "could"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "had better ＋動詞の原形で「～したほうがよい」。",
+      "translation": "もう出ないと電車に乗り遅れるよ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0160",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Some customers prefer to pay in cash, _____ others prefer credit cards.",
+    "choices": [
+      "despite",
+      "whereas",
+      "unless",
+      "so"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "2つのことを対比する接続詞は whereas（～である一方）。despite は前置詞で文をつなげない。",
+      "translation": "現金払いを好む客もいれば、クレジットカードを好む客もいる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0161",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The files were arranged so _____ anyone could find them easily.",
+    "choices": [
+      "as",
+      "that",
+      "which",
+      "then"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "so that ～ で「～できるように（目的）」。",
+      "translation": "ファイルは誰でも簡単に見つけられるよう整理されていた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0162",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Hardly _____ the meeting started when the fire alarm went off.",
+    "choices": [
+      "has",
+      "did",
+      "had",
+      "was"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "Hardly had ～ when … で「～するとすぐに…」。Hardly が文頭に来ると倒置。",
+      "translation": "会議が始まるとすぐに火災報知器が鳴った。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0163",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "She said that she _____ the report the day before.",
+    "choices": [
+      "has sent",
+      "had sent",
+      "sends",
+      "will send"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "said（過去）より前のことは過去完了。the day before は伝える文での「その前日」。",
+      "translation": "彼女はその前日に報告書を送ったと言った。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0164",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "_____ number of complaints has decreased since the new system was introduced.",
+    "choices": [
+      "A",
+      "An",
+      "The",
+      "Some"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "the number of ～ で「～の数」（単数扱い、動詞は has）。a number of ～ は「多くの～」で複数扱い。",
+      "translation": "新しい仕組みが入ってから、苦情の数が減った。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0165",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "This printer is broken. Could you bring me _____ one?",
+    "choices": [
+      "other",
+      "another",
+      "others",
+      "the others"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "「もう1台別の」は another。another の後は単数名詞（one）。",
+      "translation": "このプリンターは壊れている。別のを持ってきてもらえますか。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0166",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "You can choose _____ option you prefer.",
+    "choices": [
+      "whoever",
+      "whichever",
+      "however",
+      "wherever"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "whichever ＋名詞で「どちらの（どの）～でも」。",
+      "translation": "好きなほうの選択肢を選べる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0167",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "It took the team three months _____ the new system.",
+    "choices": [
+      "developing",
+      "to develop",
+      "develop",
+      "developed"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "It takes 人 時間 to ～ で「人が～するのに時間がかかる」。",
+      "translation": "チームが新しい仕組みを開発するのに3か月かかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0168",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The seminar was canceled because _____ people registered for it.",
+    "choices": [
+      "a little",
+      "few",
+      "little",
+      "a few"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "few は「ほとんどない」という否定の意味。中止の理由なので few。",
+      "translation": "申し込みがほとんどなかったので、セミナーは中止された。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0169",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Please complete the form; _____, your application will not be processed.",
+    "choices": [
+      "however",
+      "therefore",
+      "otherwise",
+      "moreover"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "otherwise で「そうしないと」。",
+      "translation": "用紙に記入してください。そうしないと申し込みは処理されません。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0170",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The new branch, _____ in 2019, now employs over 200 people.",
+    "choices": [
+      "establishing",
+      "established",
+      "to establish",
+      "establish"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "支店は「設立された」側なので過去分詞 established。",
+      "translation": "2019年に設立された新しい支店は、今では200人以上を雇っている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0171",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The meeting will start as soon as the director _____.",
+    "choices": [
+      "arrives",
+      "will arrive",
+      "arrived",
+      "arriving"
+    ],
+    "answer": 0,
+    "explanation": {
+      "point": "時を表す as soon as の中は、未来のことでも現在形。",
+      "translation": "部長が着き次第、会議を始める。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0172",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Customers can return items within 30 days _____ they keep the receipt.",
+    "choices": [
+      "as soon as",
+      "as long as",
+      "as well as",
+      "as far as"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "as long as ～ で「～する限り（～という条件で）」。",
+      "translation": "領収書を保管していれば、客は30日以内に返品できる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

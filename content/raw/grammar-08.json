@@ -1,0 +1,442 @@
+[
+  {
+    "id": "g-0133",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Ms. Lopez has lived in Tokyo _____ ten years.",
+    "choices": [
+      "since",
+      "for",
+      "from",
+      "during"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "現在完了と期間（ten years）は for。since は始まった時点（since 2015）と組み合わせる。",
+      "translation": "ロペスさんは10年間東京に住んでいる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0134",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The office supplies are kept in the cabinet _____ the copy machine.",
+    "choices": [
+      "among",
+      "along",
+      "next to",
+      "between"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "「コピー機の隣」なので next to。among は3つ以上の間、between は2つの間に使う。",
+      "translation": "事務用品はコピー機の隣の棚にしまってある。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0135",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Everyone in the department _____ invited to the party.",
+    "choices": [
+      "were",
+      "was",
+      "are",
+      "have"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "Everyone は単数として扱う。過去の話なので was。",
+      "translation": "部署の全員がパーティーに招かれた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0136",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Mr. Hill asked me _____ the files to his office.",
+    "choices": [
+      "bring",
+      "bringing",
+      "brought",
+      "to bring"
+    ],
+    "answer": 3,
+    "explanation": {
+      "point": "ask 人 to ＋動詞の原形で「人に～するよう頼む」。",
+      "translation": "ヒルさんは私にファイルを部屋まで持ってくるよう頼んだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0137",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Tickets can be purchased _____ online or at the box office.",
+    "choices": [
+      "both",
+      "either",
+      "neither",
+      "whether"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "either A or B で「AかBのどちらかで」。both は and、neither は nor と組み合わせる。",
+      "translation": "チケットはオンラインか窓口で買える。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0138",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "We were surprised _____ the results of the survey.",
+    "choices": [
+      "at",
+      "of",
+      "for",
+      "on"
+    ],
+    "answer": 0,
+    "explanation": {
+      "point": "be surprised at ～ で「～に驚く」。",
+      "translation": "私たちは調査の結果に驚いた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0139",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The manager wants the report _____ by noon.",
+    "choices": [
+      "finish",
+      "finishing",
+      "finished",
+      "to finishing"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "want ＋物＋過去分詞で「物が～された状態にしてほしい」。報告書は「仕上げられる」側。",
+      "translation": "部長は報告書を正午までに仕上げてほしいと思っている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0140",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "This is the first time I _____ to this city.",
+    "choices": [
+      "was",
+      "am",
+      "have been",
+      "go"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "This is the first time ～ の後は現在完了（have been）で「今回が初めて」を表す。",
+      "translation": "この街に来たのは今回が初めてだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0141",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The bus was crowded, _____ I had to stand.",
+    "choices": [
+      "because",
+      "so",
+      "or",
+      "until"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "「混んでいた。だから立った」という結果なので so。",
+      "translation": "バスが混んでいたので、私は立たなければならなかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0142",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The new employee seems very _____ with the job.",
+    "choices": [
+      "satisfy",
+      "satisfying",
+      "satisfaction",
+      "satisfied"
+    ],
+    "answer": 3,
+    "explanation": {
+      "point": "人が「満足している」ときは過去分詞の satisfied。satisfying は「満足させる（ような）」。",
+      "translation": "新しい社員は仕事にとても満足しているようだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0143",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Please send me the document _____ you receive it.",
+    "choices": [
+      "as long as",
+      "as soon as",
+      "as well as",
+      "as far as"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "as soon as ～ で「～したらすぐに」。",
+      "translation": "書類を受け取ったらすぐに送ってください。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0144",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The museum is _____ to visitors on Mondays.",
+    "choices": [
+      "closed",
+      "close",
+      "closing",
+      "closure"
+    ],
+    "answer": 0,
+    "explanation": {
+      "point": "be closed で「閉まっている」。",
+      "translation": "その博物館は月曜日は休館だ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0145",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "I'm looking for the key _____ I lost yesterday.",
+    "choices": [
+      "who",
+      "what",
+      "that",
+      "where"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "物（the key）を説明し、lost の目的語になるのは that（または which）。what は先行詞をとらない。",
+      "translation": "昨日なくした鍵を探している。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0146",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Our sales this month are as _____ as last month's.",
+    "choices": [
+      "high",
+      "higher",
+      "highest",
+      "more high"
+    ],
+    "answer": 0,
+    "explanation": {
+      "point": "as ～ as … の間は形容詞の元の形。",
+      "translation": "今月の売上は先月と同じくらい高い。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0147",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The workers stopped _____ a break at noon.",
+    "choices": [
+      "take",
+      "taken",
+      "to take",
+      "takes"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "stop to ＋動詞の原形で「～するために立ち止まる（手を止める）」。",
+      "translation": "作業員たちは正午に休憩を取るため手を止めた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0148",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "There _____ a lot of people at the trade show yesterday.",
+    "choices": [
+      "was",
+      "is",
+      "were",
+      "are"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "There の後の主語は a lot of people（複数）。過去の話なので were。",
+      "translation": "昨日の展示会にはたくさんの人がいた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0149",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The instructions were _____ enough for everyone to understand.",
+    "choices": [
+      "clearly",
+      "clear",
+      "clarity",
+      "clearness"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "be 動詞の後で主語を説明するのは形容詞の clear。enough は形容詞の後に置く。",
+      "translation": "説明は全員がわかるほど明確だった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0150",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Mr. Ito will be out of the office _____ Monday to Wednesday.",
+    "choices": [
+      "since",
+      "between",
+      "from",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "from A to B で「AからBまで」。between は and と組み合わせる。",
+      "translation": "伊藤さんは月曜日から水曜日まで不在だ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0151",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Could you tell me _____ the nearest station is?",
+    "choices": [
+      "what",
+      "where",
+      "which",
+      "how"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "「駅がどこにあるか」なので where。疑問詞の後は主語＋動詞の語順。",
+      "translation": "最寄り駅がどこか教えていただけますか。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0152",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The meeting has been _____ until next Tuesday.",
+    "choices": [
+      "put on",
+      "put up",
+      "put off",
+      "put out"
+    ],
+    "answer": 2,
+    "explanation": {
+      "point": "put off で「延期する」。",
+      "translation": "会議は来週の火曜日まで延期された。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
