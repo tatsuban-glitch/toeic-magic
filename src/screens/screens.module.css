@@ -425,3 +425,23 @@
   font-weight: bold;
   text-align: center;
 }
+
+/* 復活の呪文（#82） */
+.transfer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.code {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid var(--panel-border);
+  border-radius: 0.75rem;
+  background: #1a1833;
+  color: var(--color-text);
+  font-family: ui-monospace, monospace;
+  font-size: 0.75rem;
+  word-break: break-all;
+  resize: vertical;
+}

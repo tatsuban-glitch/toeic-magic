@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { type ReactNode, useState } from 'react'
 import type { RecordSummary, TypeStats } from '../storage/record.ts'
 import styles from './screens.module.css'
 
@@ -6,13 +6,15 @@ type Props = {
   summary: RecordSummary
   onClear: () => void
   onHome: () => void
+  /** 復活の呪文の欄（#82） */
+  transfer?: ReactNode
 }
 
 function percent(stats: TypeStats): string {
   return stats.answered === 0 ? '—' : `${Math.round(stats.accuracy * 100)}%`
 }
 
-export function RecordScreen({ summary, onClear, onHome }: Props) {
+export function RecordScreen({ summary, onClear, onHome, transfer }: Props) {
   const [confirming, setConfirming] = useState(false)
   const rows = [
     { label: '単語', stats: summary.word },
@@ -47,6 +49,7 @@ export function RecordScreen({ summary, onClear, onHome }: Props) {
       <p className={styles.note}>
         記録はこのブラウザの中だけに保存され、外部には送信されません。
       </p>
+      {transfer}
       <div className={styles.actions}>
         <button type="button" className={styles.primary} onClick={onHome}>
           ホームへ

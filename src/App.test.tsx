@@ -452,4 +452,56 @@ describe('App', () => {
       'クリア済み ★★★',
     )
   })
+
+  it('復活の呪文で、消した記録を戻せる', async () => {
+    renderApp()
+    startStage1()
+    answerCorrectly()
+    proceed()
+    for (let i = 0; i < 4; i++) {
+      answerWrongly()
+      proceed()
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    fireEvent.click(screen.getByRole('button', { name: '学習記録' }))
+    fireEvent.click(screen.getByRole('button', { name: '呪文を作る' }))
+    const code = (
+      (await screen.findByRole('textbox', {
+        name: 'あなたの復活の呪文',
+      })) as HTMLTextAreaElement
+    ).value
+    expect(code).toMatch(/^TM1\./)
+
+    // 記録を消してから、呪文で戻す
+    fireEvent.click(screen.getByRole('button', { name: '記録を消す' }))
+    fireEvent.click(screen.getByRole('button', { name: '消す' }))
+    expect(screen.getByText('0問')).toBeInTheDocument()
+    fireEvent.change(
+      screen.getByRole('textbox', { name: '呪文を貼り付ける' }),
+      {
+        target: { value: code },
+      },
+    )
+    fireEvent.click(screen.getByRole('button', { name: '呪文で記録を戻す' }))
+    fireEvent.click(screen.getByRole('button', { name: '戻す' }))
+    expect(await screen.findByText('記録を戻した')).toBeInTheDocument()
+    expect(screen.getByText('4問')).toBeInTheDocument()
+    expect(
+      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
+    ).toHaveLength(4)
+  })
+
+  it('違う呪文では記録を戻さない', async () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: '学習記録' }))
+    fireEvent.change(
+      screen.getByRole('textbox', { name: '呪文を貼り付ける' }),
+      {
+        target: { value: 'TM1.abc' },
+      },
+    )
+    fireEvent.click(screen.getByRole('button', { name: '呪文で記録を戻す' }))
+    fireEvent.click(screen.getByRole('button', { name: '戻す' }))
+    expect(await screen.findByText(/呪文が正しくない/)).toBeInTheDocument()
+  })
 })

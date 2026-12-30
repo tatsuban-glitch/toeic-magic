@@ -22,6 +22,8 @@ import {
 } from './domain/progress.ts'
 import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
 import { Profile } from './components/Profile.tsx'
+import { TransferPanel } from './components/TransferPanel.tsx'
+import { decodeRecord, encodeRecord } from './storage/transfer.ts'
 import { BattleScreen } from './screens/BattleScreen.tsx'
 import { HomeScreen } from './screens/HomeScreen.tsx'
 import { RecordScreen } from './screens/RecordScreen.tsx'
@@ -238,6 +240,16 @@ function App({
             setRecord(emptyRecord())
           }}
           onHome={goHome}
+          transfer={
+            <TransferPanel
+              onMakeCode={() => encodeRecord(record)}
+              onRestore={async (code) => {
+                const restored = await decodeRecord(code)
+                if (restored) updateRecord(restored)
+                return restored !== null
+              }}
+            />
+          }
         />
       )
   }

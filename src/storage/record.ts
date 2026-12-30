@@ -67,6 +67,12 @@ export function emptyRecord(): LearningRecord {
   }
 }
 
+/** JSONの値を記録として読む。形式が違えば null（復活の呪文の読み込みに使う） */
+export function toRecord(value: unknown): LearningRecord | null {
+  const result = LearningRecordSchema.safeParse(value)
+  return result.success ? result.data : null
+}
+
 /** 保存された文字列を記録に戻す。ない・壊れている・形式が違うときは空の記録にする */
 export function parseRecord(raw: string | null): LearningRecord {
   if (raw === null) return emptyRecord()
