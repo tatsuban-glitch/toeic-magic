@@ -1,6 +1,13 @@
-import { fireEvent, render, screen } from '@testing-library/react'
-import { describe, expect, it } from 'vitest'
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from '@testing-library/react'
+import { beforeEach, describe, expect, it } from 'vitest'
 import App from './App'
+import { STORAGE_KEY } from './storage/record.ts'
 import { makeGrammar, makeWord, seededRandom } from './test/factories.ts'
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1)
@@ -9,6 +16,12 @@ const questions = [...range(8).map(makeWord), ...range(4).map(makeGrammar)]
 
 function renderApp() {
   render(<App questions={questions} random={seededRandom(1)} />)
+}
+
+/** 画面を閉じて開き直す（ブラウザの再読み込みの代わり） */
+function cleanupAndRender() {
+  cleanup()
+  renderApp()
 }
 
 function choiceButtons() {
@@ -36,6 +49,10 @@ function proceed() {
 }
 
 describe('App', () => {
+  beforeEach(() => {
+    localStorage.clear()
+  })
+
   it('ホームにタイトルとバトル開始ボタンを表示する', () => {
     renderApp()
     expect(
@@ -110,6 +127,67 @@ describe('App', () => {
     }
     expect(screen.getByRole('heading', { name: '敗北…' })).toBeInTheDocument()
     expect(screen.getByText('0%')).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    expect(
+      screen.getByRole('button', { name: 'バトル開始' }),
+    ).toBeInTheDocument()
+  })
+
+  it('回答を学習記録に保存し、記録画面で単語・文法別に表示する', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    answerCorrectly()
+    proceed()
+    answerWrongly()
+    proceed()
+
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
+    expect(saved.answers).toHaveLength(2)
+    expect(saved.wrongIds).toHaveLength(1)
+
+    // ブラウザを開き直しても残っている
+    cleanupAndRender()
+    fireEvent.click(screen.getByRole('button', { name: '学習記録' }))
+    expect(
+      screen.getByRole('heading', { name: '学習記録' }),
+    ).toBeInTheDocument()
+    const answered = ['単語', '文法']
+      .map((label) => screen.getByRole('region', { name: label }))
+      .map((region) =>
+        Number(within(region).getAllByRole('definition')[0].textContent),
+      )
+    expect(answered[0] + answered[1]).toBe(2)
+    expect(screen.getByText('1問')).toBeInTheDocument()
+  })
+
+  it('記録を消すと、確認のあとに空になる', () => {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        version: 1,
+        answers: [
+          { questionId: 'w-0001', correct: false, at: '2026-12-20T00:00:00Z' },
+        ],
+        wrongIds: ['w-0001'],
+      }),
+    )
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: '学習記録' }))
+    const word = screen.getByRole('region', { name: '単語' })
+    expect(within(word).getByText('0%')).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: '記録を消す' }))
+    fireEvent.click(screen.getByRole('button', { name: 'やめる' }))
+    expect(screen.getByText('1問')).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: '記録を消す' }))
+    const dialog = screen.getByRole('alertdialog', { name: '記録の削除の確認' })
+    fireEvent.click(within(dialog).getByRole('button', { name: '消す' }))
+    expect(screen.getByText('0問')).toBeInTheDocument()
+    expect(within(word).getAllByText('—')).toHaveLength(1)
+    expect(localStorage.getItem(STORAGE_KEY)).toBeNull()
+    expect(screen.getByRole('button', { name: '記録を消す' })).toBeDisabled()
 
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
     expect(
