@@ -10,6 +10,11 @@
   font-size: 1.75rem;
   text-align: center;
   margin: 1.5rem 0 0;
+  color: var(--color-accent);
+  text-shadow:
+    0 3px 0 #5a3a00,
+    0 0 12px rgb(245 200 76 / 0.35);
+  letter-spacing: 0.04em;
 }
 
 .titleArt {
@@ -40,8 +45,10 @@
 
 .question {
   padding: 1rem;
-  border-radius: 0.75rem;
-  background: var(--color-surface);
+  border: 2px solid var(--panel-border);
+  border-radius: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
 }
 
 .kind {
@@ -62,41 +69,64 @@
 }
 
 /* ボタンは指で押しやすい高さ（48px以上）にする（R-06） */
+/* 立体的なボタン（#66）。下に厚みの影があり、押すと沈む */
 .choice,
 .primary,
-.secondary {
+.secondary,
+.danger,
+.stage {
   min-height: 3rem;
   width: 100%;
   padding: 0.75rem 1rem;
-  border-radius: 0.75rem;
+  border: 2px solid var(--button-border);
+  border-radius: 1rem;
+  background: var(--button-bg);
+  box-shadow:
+    0 4px 0 var(--button-depth),
+    inset 0 1px 0 rgb(255 255 255 / 0.15);
+  color: var(--color-text);
   font-size: 1rem;
   font-family: inherit;
   cursor: pointer;
   overflow-wrap: anywhere;
+  transition:
+    transform 0.08s ease,
+    box-shadow 0.08s ease;
+}
+
+.choice:active:not(:disabled),
+.primary:active:not(:disabled),
+.secondary:active:not(:disabled),
+.danger:active:not(:disabled),
+.stage:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    0 1px 0 var(--button-depth),
+    inset 0 1px 0 rgb(255 255 255 / 0.15);
 }
 
 .choice {
-  border: 1px solid var(--color-border);
-  background: transparent;
-  color: var(--color-text);
   text-align: left;
-}
-
-.choice:active {
-  background: var(--color-surface);
+  font-weight: 500;
 }
 
 .primary {
-  border: none;
-  background: var(--color-accent);
+  border-color: #fff0b8;
+  background: var(--accent-bg);
+  box-shadow:
+    0 4px 0 var(--accent-depth),
+    inset 0 1px 0 rgb(255 255 255 / 0.5);
   color: var(--color-on-accent);
   font-weight: bold;
+  font-size: 1.0625rem;
+}
+
+.primary:active:not(:disabled) {
+  box-shadow: 0 1px 0 var(--accent-depth);
 }
 
 .secondary {
-  border: 1px solid var(--color-border);
-  background: transparent;
-  color: var(--color-text);
+  font-weight: bold;
 }
 
 .explanation {
@@ -128,8 +158,10 @@
   flex-direction: column;
   gap: 0.25rem;
   padding: 0.75rem;
-  border-radius: 0.5rem;
-  background: var(--color-surface);
+  border: 2px solid var(--panel-border);
+  border-radius: 0.75rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
   font-size: 0.9375rem;
   margin-bottom: 0.5rem;
 }
@@ -143,8 +175,10 @@
 
 .stats div {
   padding: 1rem;
-  border-radius: 0.75rem;
-  background: var(--color-surface);
+  border: 2px solid var(--panel-border);
+  border-radius: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
   text-align: center;
 }
 
@@ -157,6 +191,7 @@
   margin: 0;
   font-size: 1.5rem;
   font-weight: bold;
+  color: var(--color-accent);
 }
 
 .actions {
@@ -186,8 +221,9 @@
   flex-direction: column;
   gap: 0.75rem;
   padding: 1rem;
-  border: 1px solid var(--color-wrong);
-  border-radius: 0.75rem;
+  border: 2px solid var(--color-wrong);
+  border-radius: 1rem;
+  background: var(--panel-bg);
 }
 
 .confirm p {
@@ -195,21 +231,21 @@
 }
 
 .danger {
-  min-height: 3rem;
-  width: 100%;
-  padding: 0.75rem 1rem;
-  border: none;
-  border-radius: 0.75rem;
-  background: var(--color-wrong);
+  border-color: #ffd0cc;
+  background: linear-gradient(180deg, #ffa39b, #ec6f66);
+  box-shadow: 0 4px 0 #9c3a33;
   color: var(--color-on-accent);
-  font-size: 1rem;
-  font-family: inherit;
   font-weight: bold;
-  cursor: pointer;
 }
 
-.secondary:disabled {
-  opacity: 0.5;
+.danger:active:not(:disabled) {
+  box-shadow: 0 1px 0 #9c3a33;
+}
+
+.secondary:disabled,
+.stage:disabled {
+  opacity: 0.55;
+  box-shadow: none;
   cursor: not-allowed;
 }
 
@@ -269,10 +305,12 @@
 .combo {
   align-self: center;
   margin: -0.5rem 0 0;
-  padding: 0.125rem 0.75rem;
+  padding: 0.125rem 0.875rem;
+  border: 2px solid #fff0b8;
   border-radius: 999px;
-  background: rgb(245 200 76 / 0.15);
-  color: var(--color-accent);
+  background: var(--accent-bg);
+  box-shadow: 0 2px 0 var(--accent-depth);
+  color: var(--color-on-accent);
   font-size: 0.875rem;
   font-weight: bold;
 }
@@ -293,22 +331,12 @@
     'no meta'
     'name meta';
   align-items: center;
-  width: 100%;
   min-height: 3.5rem;
-  padding: 0.75rem 1rem;
-  border: 1px solid var(--color-border);
-  border-radius: 0.75rem;
-  background: var(--color-surface);
-  color: var(--color-text);
-  font-family: inherit;
   text-align: left;
-  cursor: pointer;
 }
 
 .stage:disabled {
-  background: transparent;
   color: var(--color-muted);
-  cursor: not-allowed;
 }
 
 .stageNo {
@@ -335,8 +363,11 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  border-radius: 0.75rem;
-  background: var(--color-surface);
+  border: 2px solid var(--panel-border);
+  border-radius: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+  overflow: hidden;
 }
 
 .spellList li {
@@ -344,7 +375,7 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 0.625rem 1rem;
-  border-top: 1px solid var(--color-bg);
+  border-top: 1px solid rgb(106 99 184 / 0.4);
   font-size: 0.9375rem;
   overflow-wrap: anywhere;
 }

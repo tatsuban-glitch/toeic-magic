@@ -10,6 +10,19 @@
   --color-player: #4cc38a;
   --color-correct: #6fdca6;
   --color-wrong: #ff8f87;
+  /* ポップな見た目（#66）：カード・ボタンの縁と影 */
+  --panel-bg: linear-gradient(
+    180deg,
+    rgb(58 53 112 / 0.92),
+    rgb(38 35 80 / 0.92)
+  );
+  --panel-border: #6a63b8;
+  --panel-shadow: 0 4px 0 rgb(10 8 30 / 0.45);
+  --button-bg: linear-gradient(180deg, #4a4590, #35316e);
+  --button-border: #7d76cc;
+  --button-depth: #1d1a3d;
+  --accent-bg: linear-gradient(180deg, #ffe07a, #f5b82e);
+  --accent-depth: #b07a12;
 
   font-family: system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
   line-height: 1.6;
@@ -27,6 +40,18 @@
 body {
   margin: 0;
   min-height: 100dvh;
+}
+
+/* 画面全体の背景（#66）。スマホでも動かないよう、固定した下敷きにする */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgb(27 26 46 / 0.35), rgb(27 26 46 / 0.55)),
+    url('./assets/app-bg.webp') center top / cover no-repeat,
+    var(--color-bg);
 }
 
 #root {
