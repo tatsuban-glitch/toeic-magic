@@ -194,4 +194,61 @@ describe('App', () => {
       screen.getByRole('button', { name: 'バトル開始' }),
     ).toBeInTheDocument()
   })
+
+  it('間違えた問題がないとき、復習ボタンは押せず理由を表示する', () => {
+    renderApp()
+    expect(screen.getByRole('button', { name: '復習（0問）' })).toBeDisabled()
+    expect(screen.getByText(/間違えた問題がまだないので/)).toBeInTheDocument()
+  })
+
+  it('復習では間違えた問題だけが出て、正解すると一覧から外れる', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    for (let i = 0; i < 4; i++) {
+      answerWrongly()
+      proceed()
+    }
+    const wrongPrompts = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
+      .wrongIds as string[]
+    expect(wrongPrompts).toHaveLength(4)
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+
+    fireEvent.click(screen.getByRole('button', { name: '復習（4問）' }))
+    expect(screen.getByText('復習モード ・ 1 / 4 問目')).toBeInTheDocument()
+    // 4問しかないので、敵のHPも4になる
+    expect(screen.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
+      'aria-valuenow',
+      '4',
+    )
+    for (let i = 0; i < 4; i++) {
+      answerCorrectly()
+      proceed()
+    }
+    expect(screen.getByRole('heading', { name: '勝利！' })).toBeInTheDocument()
+    expect(
+      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
+    ).toEqual([])
+
+    // 一覧が空なので、もう一度を押すとホームへ戻る
+    fireEvent.click(screen.getByRole('button', { name: 'もう一度' }))
+    expect(screen.getByRole('button', { name: '復習（0問）' })).toBeDisabled()
+  })
+
+  it('復習で一部だけ正解すると、まちがえた問題は一覧に残る', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    for (let i = 0; i < 4; i++) {
+      answerWrongly()
+      proceed()
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    fireEvent.click(screen.getByRole('button', { name: '復習（4問）' }))
+    answerCorrectly()
+    proceed()
+    answerWrongly()
+    proceed()
+    expect(
+      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
+    ).toHaveLength(3)
+  })
 })

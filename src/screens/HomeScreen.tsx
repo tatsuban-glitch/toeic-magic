@@ -1,11 +1,19 @@
 import styles from './screens.module.css'
 
 type Props = {
+  /** 復習できる（間違えた）問題の数 */
+  reviewCount: number
   onStart: () => void
+  onReview: () => void
   onRecord: () => void
 }
 
-export function HomeScreen({ onStart, onRecord }: Props) {
+export function HomeScreen({
+  reviewCount,
+  onStart,
+  onReview,
+  onRecord,
+}: Props) {
   return (
     <main className={styles.screen}>
       <h1 className={styles.title}>英語と魔法の物語</h1>
@@ -17,6 +25,20 @@ export function HomeScreen({ onStart, onRecord }: Props) {
       <button type="button" className={styles.primary} onClick={onStart}>
         バトル開始
       </button>
+      <button
+        type="button"
+        className={styles.secondary}
+        onClick={onReview}
+        disabled={reviewCount === 0}
+        aria-describedby={reviewCount === 0 ? 'review-note' : undefined}
+      >
+        復習（{reviewCount}問）
+      </button>
+      {reviewCount === 0 && (
+        <p id="review-note" className={styles.note}>
+          間違えた問題がまだないので、復習はできません。バトルで間違えた問題が、ここに出てきます。
+        </p>
+      )}
       <button type="button" className={styles.secondary} onClick={onRecord}>
         学習記録
       </button>
