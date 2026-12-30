@@ -354,4 +354,25 @@ describe('App', () => {
     fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
     expect(screen.getByRole('button', { name: /ステージ2/ })).toBeDisabled()
   })
+
+  it('正解した問題が魔法書に集まる', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
+    expect(screen.getByText('0 / 12')).toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+
+    startStage1()
+    answerCorrectly()
+    proceed()
+    answerWrongly()
+    proceed()
+    // 記録は1問正解・1問不正解。ホームへ戻るため、負けるまで間違える
+    for (let i = 0; i < 3; i++) {
+      answerWrongly()
+      proceed()
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
+    expect(screen.getByText('1 / 12')).toBeInTheDocument()
+  })
 })

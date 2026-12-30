@@ -12,11 +12,13 @@ import {
 } from './domain/battle.ts'
 import type { Random } from './domain/quiz.ts'
 import { reviewPool } from './domain/review.ts'
+import { learnedQuestions } from './domain/spellbook.ts'
 import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
 import { BattleScreen } from './screens/BattleScreen.tsx'
 import { HomeScreen } from './screens/HomeScreen.tsx'
 import { RecordScreen } from './screens/RecordScreen.tsx'
 import { ResultScreen } from './screens/ResultScreen.tsx'
+import { SpellbookScreen } from './screens/SpellbookScreen.tsx'
 import { StageScreen } from './screens/StageScreen.tsx'
 import {
   type LearningRecord,
@@ -38,6 +40,7 @@ type Screen =
   | ({ name: 'battle' } & Fight)
   | ({ name: 'result' } & Fight)
   | { name: 'record' }
+  | { name: 'spellbook' }
 
 type Props = {
   /** 出題する問題。テストでは差し替える */
@@ -111,6 +114,7 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
           onStart={() => setScreen({ name: 'stages' })}
           onReview={startReview}
           onRecord={() => setScreen({ name: 'record' })}
+          onSpellbook={() => setScreen({ name: 'spellbook' })}
         />
       )
     case 'stages':
@@ -153,6 +157,15 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
         />
       )
     }
+    case 'spellbook':
+      return (
+        <SpellbookScreen
+          learned={learnedQuestions(questions, record.answers)}
+          totalWord={questions.filter((q) => q.type === 'word').length}
+          totalGrammar={questions.filter((q) => q.type === 'grammar').length}
+          onHome={goHome}
+        />
+      )
     case 'record':
       return (
         <RecordScreen
