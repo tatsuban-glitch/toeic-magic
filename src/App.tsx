@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { loadSoundEnabled, playSfx, saveSoundEnabled } from './audio/sfx.ts'
 import type { Question } from './data/schema.ts'
-import { playableQuestions } from './data/questions/index.ts'
+import { allQuestions, questionsForLevel } from './data/questions/index.ts'
 import {
   type BattleState,
   answer,
@@ -43,13 +43,13 @@ type Screen =
   | { name: 'spellbook' }
 
 type Props = {
-  /** 出題する問題。テストでは差し替える */
+  /** 出題する問題（すべてのレベル）。テストでは差し替える */
   questions?: readonly Question[]
   /** 乱数。テストでは差し替える */
   random?: Random
 }
 
-function App({ questions = playableQuestions, random = Math.random }: Props) {
+function App({ questions = allQuestions, random = Math.random }: Props) {
   const [screen, setScreen] = useState<Screen>({ name: 'home' })
   const [record, setRecord] = useState<LearningRecord>(() => loadRecord())
   const [sound, setSound] = useState(() => loadSoundEnabled())
@@ -89,7 +89,13 @@ function App({ questions = playableQuestions, random = Math.random }: Props) {
   const startStage = (stage: Stage) =>
     setScreen({
       name: 'battle',
-      battle: startBattle(questions, 'normal', random, stage.hp),
+      // そのステージの難易度の問題だけを出す（#68）
+      battle: startBattle(
+        questionsForLevel(questions, stage.level),
+        'normal',
+        random,
+        stage.hp,
+      ),
       stage,
     })
 

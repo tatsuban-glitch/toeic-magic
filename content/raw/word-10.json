@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0184",
+    "type": "word",
+    "level": 800,
+    "prompt": "abate",
+    "choices": ["和らぐ", "激化する", "始まる", "広がる"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The storm finally abated in the evening.",
+        "ja": "嵐は夕方になってようやく弱まった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0185",
+    "type": "word",
+    "level": 800,
+    "prompt": "accrue",
+    "choices": ["消える", "支払われる", "(利子などが)生じる", "免除される"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Interest accrues on the unpaid balance.",
+        "ja": "未払い残高には利息が付く。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0186",
+    "type": "word",
+    "level": 800,
+    "prompt": "adjourn",
+    "choices": ["開会する", "休会する", "投票する", "延長する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The meeting was adjourned until Thursday.",
+        "ja": "会議は木曜日まで休会となった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0187",
+    "type": "word",
+    "level": 800,
+    "prompt": "ample",
+    "choices": ["わずかな", "高価な", "狭い", "十分な"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "There is ample parking for visitors.",
+        "ja": "来客用の駐車場は十分にある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0188",
+    "type": "word",
+    "level": 800,
+    "prompt": "arbitrary",
+    "choices": ["論理的な", "公平な", "恣意的な", "法的な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The prices seemed arbitrary and unfair.",
+        "ja": "その価格は恣意的で不公平に思えた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0189",
+    "type": "word",
+    "level": 800,
+    "prompt": "attrition",
+    "choices": ["(人員の)自然減", "急増", "昇給", "合併"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company reduced staff through attrition rather than layoffs.",
+        "ja": "会社は解雇ではなく自然減で人員を減らした。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0190",
+    "type": "word",
+    "level": 800,
+    "prompt": "benchmark",
+    "choices": ["障害", "例外", "偶然", "基準"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "These results will serve as a benchmark for future tests.",
+        "ja": "この結果は今後の試験の基準になる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0191",
+    "type": "word",
+    "level": 800,
+    "prompt": "bolster",
+    "choices": ["弱める", "強化する", "隠す", "疑う"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new product bolstered the company's reputation.",
+        "ja": "新製品が会社の評判を高めた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0192",
+    "type": "word",
+    "level": 800,
+    "prompt": "circumvent",
+    "choices": ["強化する", "回避する", "従う", "公表する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "They tried to circumvent the rules.",
+        "ja": "彼らは規則をすり抜けようとした。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0193",
+    "type": "word",
+    "level": 800,
+    "prompt": "collateral",
+    "choices": ["利息", "配当", "担保", "手数料"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The bank required collateral for the loan.",
+        "ja": "銀行は融資に担保を求めた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0194",
+    "type": "word",
+    "level": 800,
+    "prompt": "commensurate",
+    "choices": ["釣り合った", "無関係な", "不足した", "過剰な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Salary will be commensurate with experience.",
+        "ja": "給与は経験に見合ったものになる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0195",
+    "type": "word",
+    "level": 800,
+    "prompt": "conglomerate",
+    "choices": ["個人商店", "労働組合", "非営利団体", "複合企業"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The hotel chain is owned by a large conglomerate.",
+        "ja": "そのホテルチェーンは大きな複合企業が所有している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0196",
+    "type": "word",
+    "level": 800,
+    "prompt": "curtail",
+    "choices": ["拡大する", "維持する", "再開する", "削減する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company curtailed spending on travel.",
+        "ja": "会社は出張費を削った。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0197",
+    "type": "word",
+    "level": 800,
+    "prompt": "delinquent",
+    "choices": ["前払いの", "滞納している", "免除された", "割引された"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Delinquent accounts will be charged a late fee.",
+        "ja": "滞納している口座には延滞料が課される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0198",
+    "type": "word",
+    "level": 800,
+    "prompt": "disburse",
+    "choices": ["徴収する", "貯蓄する", "支出する", "借りる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The funds will be disbursed next month.",
+        "ja": "資金は来月支払われる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0199",
+    "type": "word",
+    "level": 800,
+    "prompt": "dissipate",
+    "choices": ["消散する", "集中する", "増加する", "固まる"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The fog dissipated by mid-morning.",
+        "ja": "霧は午前の半ばまでに晴れた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0200",
+    "type": "word",
+    "level": 800,
+    "prompt": "embark",
+    "choices": ["引退する", "断念する", "乗り出す", "降りる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company is embarking on a major expansion.",
+        "ja": "その会社は大規模な事業拡大に乗り出している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0201",
+    "type": "word",
+    "level": 800,
+    "prompt": "encompass",
+    "choices": ["除外する", "分割する", "延期する", "含む"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The course encompasses all aspects of marketing.",
+        "ja": "その講座はマーケティングのあらゆる面を扱う。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0202",
+    "type": "word",
+    "level": 800,
+    "prompt": "exemplary",
+    "choices": ["模範的な", "平凡な", "不適切な", "一時的な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She received an award for her exemplary service.",
+        "ja": "彼女は模範的な勤務で表彰された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0203",
+    "type": "word",
+    "level": 800,
+    "prompt": "forfeit",
+    "choices": ["獲得する", "(権利などを)失う", "譲り受ける", "更新する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "If you cancel now, you will forfeit your deposit.",
+        "ja": "今キャンセルすると、手付金は戻らない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

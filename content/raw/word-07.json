@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0124",
+    "type": "word",
+    "level": 600,
+    "prompt": "maintain",
+    "choices": ["維持する", "破壊する", "購入する", "放棄する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "It is important to maintain good relationships with clients.",
+        "ja": "顧客と良い関係を保つことが大切だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0125",
+    "type": "word",
+    "level": 600,
+    "prompt": "mandatory",
+    "choices": ["任意の", "無料の", "義務的な", "臨時の"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Attendance at the safety training is mandatory.",
+        "ja": "安全研修への出席は義務だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0126",
+    "type": "word",
+    "level": 600,
+    "prompt": "objective",
+    "choices": ["障害", "目的", "請求書", "結果"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Our main objective is to reduce costs.",
+        "ja": "私たちの主な目的は費用を減らすことだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0127",
+    "type": "word",
+    "level": 600,
+    "prompt": "overtime",
+    "choices": ["休暇", "給料日", "昼休み", "残業"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Many staff worked overtime to finish the order.",
+        "ja": "注文を仕上げるため、多くの社員が残業した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0128",
+    "type": "word",
+    "level": 600,
+    "prompt": "periodical",
+    "choices": ["請求書", "設計図", "定期刊行物", "契約書"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The library subscribes to over 200 periodicals.",
+        "ja": "その図書館は200以上の定期刊行物を購読している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0129",
+    "type": "word",
+    "level": 600,
+    "prompt": "personnel",
+    "choices": ["人員", "設備", "予算", "在庫"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Only authorized personnel may enter this room.",
+        "ja": "許可された職員だけがこの部屋に入れる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0130",
+    "type": "word",
+    "level": 600,
+    "prompt": "preliminary",
+    "choices": ["最終の", "公式の", "詳細な", "予備の"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The preliminary results look very promising.",
+        "ja": "予備段階の結果はとても有望に見える。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0131",
+    "type": "word",
+    "level": 600,
+    "prompt": "prior",
+    "choices": ["後の", "前の", "主要な", "私的な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "No prior experience is required for this position.",
+        "ja": "この職には事前の経験は必要ない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0132",
+    "type": "word",
+    "level": 600,
+    "prompt": "procedure",
+    "choices": ["製品", "手続き", "報酬", "広告"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please follow the procedure for requesting time off.",
+        "ja": "休暇申請の手続きに従ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0133",
+    "type": "word",
+    "level": 600,
+    "prompt": "prompt",
+    "choices": ["遅い", "高価な", "迅速な", "不正確な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Thank you for your prompt reply.",
+        "ja": "早速のご返信ありがとうございます。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0134",
+    "type": "word",
+    "level": 600,
+    "prompt": "quarterly",
+    "choices": ["四半期ごとの", "毎日の", "10年ごとの", "不定期の"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The quarterly report will be released next week.",
+        "ja": "四半期報告書は来週発表される。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0135",
+    "type": "word",
+    "level": 600,
+    "prompt": "reimburse",
+    "choices": ["罰金を科す", "前払いする", "借金する", "(費用を)払い戻す"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company will reimburse your travel expenses.",
+        "ja": "会社が出張費を払い戻す。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0136",
+    "type": "word",
+    "level": 600,
+    "prompt": "renew",
+    "choices": ["解約する", "署名する", "紛失する", "更新する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I need to renew my passport before the trip.",
+        "ja": "旅行の前にパスポートを更新する必要がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0137",
+    "type": "word",
+    "level": 600,
+    "prompt": "resign",
+    "choices": ["昇進する", "辞職する", "雇う", "出席する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Mr. Brown resigned from his position last month.",
+        "ja": "ブラウン氏は先月、職を辞した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0138",
+    "type": "word",
+    "level": 600,
+    "prompt": "subscription",
+    "choices": ["返品", "寄付", "定期購読", "保証"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "You can cancel your subscription at any time.",
+        "ja": "定期購読はいつでも解約できる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0139",
+    "type": "word",
+    "level": 600,
+    "prompt": "substitute",
+    "choices": ["代わりの人", "上司", "顧客", "見学者"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A substitute will teach the class while she is away.",
+        "ja": "彼女の不在中は代わりの講師が授業をする。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0140",
+    "type": "word",
+    "level": 600,
+    "prompt": "tenant",
+    "choices": ["家主", "建築家", "賃借人", "管理人"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The building has space for ten tenants.",
+        "ja": "そのビルには10の入居者用の区画がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0141",
+    "type": "word",
+    "level": 600,
+    "prompt": "transfer",
+    "choices": ["解雇する", "採用する", "表彰する", "異動させる"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She was transferred to the London office.",
+        "ja": "彼女はロンドン事務所に異動になった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0142",
+    "type": "word",
+    "level": 600,
+    "prompt": "warranty",
+    "choices": ["保証(書)", "領収書", "説明書", "見積書"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The laptop comes with a two-year warranty.",
+        "ja": "そのノートパソコンには2年間の保証が付いている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0143",
+    "type": "word",
+    "level": 600,
+    "prompt": "relevant",
+    "choices": ["無関係な", "関連のある", "時代遅れの", "不正確な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please attach all relevant documents.",
+        "ja": "関連する書類をすべて添付してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

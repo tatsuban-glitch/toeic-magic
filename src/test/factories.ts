@@ -7,11 +7,11 @@ const quality = {
 }
 
 /** テスト用の単語問題を作る。n は通し番号 */
-export function makeWord(n: number): WordQuestion {
+export function makeWord(n: number, level = 500): WordQuestion {
   return {
     id: `w-${String(n).padStart(4, '0')}`,
     type: 'word',
-    level: 500,
+    level,
     prompt: `word${n}`,
     choices: [`正解${n}`, `誤り${n}a`, `誤り${n}b`, `誤り${n}c`],
     answer: 0,
@@ -24,11 +24,11 @@ export function makeWord(n: number): WordQuestion {
 }
 
 /** テスト用の文法問題を作る。n は通し番号 */
-export function makeGrammar(n: number): GrammarQuestion {
+export function makeGrammar(n: number, level = 500): GrammarQuestion {
   return {
     id: `g-${String(n).padStart(4, '0')}`,
     type: 'grammar',
-    level: 500,
+    level,
     prompt: `Sentence ${n} _____ here.`,
     choices: [`wrong${n}a`, `right${n}`, `wrong${n}b`, `wrong${n}c`],
     answer: 1,

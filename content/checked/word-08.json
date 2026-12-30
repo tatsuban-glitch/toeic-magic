@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0144",
+    "type": "word",
+    "prompt": "abundant",
+    "level": 700,
+    "choices": ["豊富な", "不足した", "高価な", "危険な"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The region has abundant natural resources.",
+        "ja": "その地域は天然資源が豊富だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0145",
+    "type": "word",
+    "prompt": "acclaim",
+    "level": 700,
+    "choices": ["批判", "要求", "称賛", "沈黙"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The new film received wide acclaim from critics.",
+        "ja": "その新作映画は批評家から広く称賛された。"
+      }
+    }
+  },
+  {
+    "id": "w-0146",
+    "type": "word",
+    "prompt": "adhere",
+    "level": 700,
+    "choices": ["破る", "(規則を)守る", "作る", "変える"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "All staff must adhere to the dress code.",
+        "ja": "全職員は服装規定を守らなければならない。"
+      }
+    }
+  },
+  {
+    "id": "w-0147",
+    "type": "word",
+    "prompt": "amenity",
+    "level": 700,
+    "choices": ["罰金", "手数料", "苦情", "(快適な)設備"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The hotel offers amenities such as a pool and a gym.",
+        "ja": "そのホテルにはプールやジムなどの設備がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0148",
+    "type": "word",
+    "prompt": "apprehensive",
+    "level": 700,
+    "choices": ["満足した", "退屈した", "不安な", "怒った"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Some employees are apprehensive about the merger.",
+        "ja": "合併について不安を感じている社員もいる。"
+      }
+    }
+  },
+  {
+    "id": "w-0149",
+    "type": "word",
+    "prompt": "auditor",
+    "level": 700,
+    "choices": ["監査役", "通訳", "営業担当者", "受付係"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The auditors will review our financial records.",
+        "ja": "監査役が当社の財務記録を調べる。"
+      }
+    }
+  },
+  {
+    "id": "w-0150",
+    "type": "word",
+    "prompt": "commence",
+    "level": 700,
+    "choices": ["終了する", "延期する", "中断する", "開始する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Construction will commence in early June.",
+        "ja": "建設は6月初めに始まる。"
+      }
+    }
+  },
+  {
+    "id": "w-0151",
+    "type": "word",
+    "prompt": "concise",
+    "level": 700,
+    "choices": ["冗長な", "簡潔な", "あいまいな", "難解な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please keep your presentation clear and concise.",
+        "ja": "発表は明確で簡潔にしてください。"
+      }
+    }
+  },
+  {
+    "id": "w-0152",
+    "type": "word",
+    "prompt": "consolidate",
+    "level": 700,
+    "choices": ["分割する", "統合する", "撤退する", "複製する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The firm consolidated its two offices into one.",
+        "ja": "その会社は2つの事務所を1つに統合した。"
+      }
+    }
+  },
+  {
+    "id": "w-0153",
+    "type": "word",
+    "prompt": "counterpart",
+    "level": 700,
+    "choices": ["競合相手", "部下", "相当する人", "後継者"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The minister met with his French counterpart.",
+        "ja": "その大臣はフランスの同職の大臣と会談した。"
+      }
+    }
+  },
+  {
+    "id": "w-0154",
+    "type": "word",
+    "prompt": "deteriorate",
+    "level": 700,
+    "choices": ["悪化する", "改善する", "安定する", "回復する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The road conditions deteriorated after the storm.",
+        "ja": "嵐の後、道路の状態が悪化した。"
+      }
+    }
+  },
+  {
+    "id": "w-0155",
+    "type": "word",
+    "prompt": "discrepancy",
+    "level": 700,
+    "choices": ["一致", "割引", "改善", "食い違い"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There is a discrepancy between the invoice and the order.",
+        "ja": "請求書と注文書の間に食い違いがある。"
+      }
+    }
+  },
+  {
+    "id": "w-0156",
+    "type": "word",
+    "prompt": "endorse",
+    "level": 700,
+    "choices": ["反対する", "隠す", "修正する", "支持する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The famous athlete endorsed the new sports drink.",
+        "ja": "その有名な選手は新しいスポーツ飲料を推薦した。"
+      }
+    }
+  },
+  {
+    "id": "w-0157",
+    "type": "word",
+    "prompt": "expedite",
+    "level": 700,
+    "choices": ["遅らせる", "迅速に処理する", "取り消す", "延長する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We paid an extra fee to expedite the delivery.",
+        "ja": "配送を早めるため追加料金を払った。"
+      }
+    }
+  },
+  {
+    "id": "w-0158",
+    "type": "word",
+    "prompt": "feasible",
+    "level": 700,
+    "choices": ["不可能な", "違法な", "実行可能な", "時代遅れの"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The plan is technically feasible but expensive.",
+        "ja": "その計画は技術的には実行可能だが費用がかかる。"
+      }
+    }
+  },
+  {
+    "id": "w-0159",
+    "type": "word",
+    "prompt": "incentive",
+    "level": 700,
+    "choices": ["報奨", "罰則", "負債", "欠点"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company offers incentives to top performers.",
+        "ja": "会社は成績上位者に報奨を与えている。"
+      }
+    }
+  },
+  {
+    "id": "w-0160",
+    "type": "word",
+    "prompt": "incur",
+    "level": 700,
+    "choices": ["節約する", "請求する", "(費用を)負う", "返金する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "You may incur a fee for late payment.",
+        "ja": "支払いが遅れると手数料がかかることがある。"
+      }
+    }
+  },
+  {
+    "id": "w-0161",
+    "type": "word",
+    "prompt": "integral",
+    "level": 700,
+    "choices": ["余分な", "表面的な", "一時的な", "不可欠な"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Customer feedback is integral to product design.",
+        "ja": "顧客の意見は製品設計に欠かせない。"
+      }
+    }
+  },
+  {
+    "id": "w-0162",
+    "type": "word",
+    "prompt": "intermittent",
+    "level": 700,
+    "choices": ["断続的な", "継続的な", "突然の", "定期的な"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Intermittent rain is expected throughout the day.",
+        "ja": "一日を通して断続的な雨が予想される。"
+      }
+    }
+  },
+  {
+    "id": "w-0163",
+    "type": "word",
+    "prompt": "jeopardize",
+    "level": 700,
+    "choices": ["保護する", "危険にさらす", "促進する", "保証する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The delay could jeopardize the entire project.",
+        "ja": "その遅れは事業全体を危うくしかねない。"
+      }
+    }
+  }
+]

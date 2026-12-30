@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0164",
+    "type": "word",
+    "level": 700,
+    "prompt": "lucrative",
+    "choices": ["もうかる", "損をする", "退屈な", "危険な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Online sales have become a lucrative business.",
+        "ja": "ネット販売はもうかる商売になった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0165",
+    "type": "word",
+    "level": 700,
+    "prompt": "meticulous",
+    "choices": ["いいかげんな", "大胆な", "細心の", "怠惰な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She is meticulous about checking every detail.",
+        "ja": "彼女は細部まで確認することに極めて念入りだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0166",
+    "type": "word",
+    "level": 700,
+    "prompt": "obsolete",
+    "choices": ["最新の", "時代遅れの", "人気のある", "高性能の"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This software will soon become obsolete.",
+        "ja": "このソフトウェアはまもなく時代遅れになる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0167",
+    "type": "word",
+    "level": 700,
+    "prompt": "outsource",
+    "choices": ["内製化する", "輸入する", "合併する", "外部委託する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Many firms outsource their customer support.",
+        "ja": "多くの会社は顧客サポートを外部に委託している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0168",
+    "type": "word",
+    "level": 700,
+    "prompt": "patronage",
+    "choices": ["競争", "苦情", "ひいき(愛顧)", "罰金"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Thank you for your continued patronage.",
+        "ja": "いつもご愛顧いただきありがとうございます。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0169",
+    "type": "word",
+    "level": 700,
+    "prompt": "premises",
+    "choices": ["敷地(構内)", "前提条件", "賞品", "約束"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Smoking is not permitted on the premises.",
+        "ja": "構内での喫煙は禁止されている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0170",
+    "type": "word",
+    "level": 700,
+    "prompt": "proficient",
+    "choices": ["未熟な", "無関心な", "不正直な", "熟達した"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Applicants must be proficient in Spanish.",
+        "ja": "応募者はスペイン語に堪能でなければならない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0171",
+    "type": "word",
+    "level": 700,
+    "prompt": "prospective",
+    "choices": ["過去の", "見込みのある", "退職した", "現在の"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We will meet with prospective clients next week.",
+        "ja": "来週、見込み客と会う予定だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0172",
+    "type": "word",
+    "level": 700,
+    "prompt": "rectify",
+    "choices": ["悪化させる", "修正する", "無視する", "報告する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We will rectify the error as soon as possible.",
+        "ja": "できるだけ早く誤りを正します。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0173",
+    "type": "word",
+    "level": 700,
+    "prompt": "redeem",
+    "choices": ["印刷する", "配布する", "(券を)引き換える", "捨てる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Coupons can be redeemed at any of our stores.",
+        "ja": "クーポンは当社のどの店舗でも引き換えられる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0174",
+    "type": "word",
+    "level": 700,
+    "prompt": "remittance",
+    "choices": ["送金", "借金", "解約", "値上げ"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please send your remittance by the end of the month.",
+        "ja": "月末までに送金してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0175",
+    "type": "word",
+    "level": 700,
+    "prompt": "retain",
+    "choices": ["失う", "譲る", "減らす", "保持する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company works hard to retain skilled staff.",
+        "ja": "その会社は熟練した社員を引き留めるよう努めている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0176",
+    "type": "word",
+    "level": 700,
+    "prompt": "scrutinize",
+    "choices": ["見逃す", "承認する", "要約する", "精査する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The committee will scrutinize every proposal.",
+        "ja": "委員会はすべての提案を精査する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0177",
+    "type": "word",
+    "level": 700,
+    "prompt": "solicit",
+    "choices": ["拒む", "(意見などを)求める", "隠す", "訂正する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We are soliciting feedback from our customers.",
+        "ja": "私たちは顧客に意見を求めている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0178",
+    "type": "word",
+    "level": 700,
+    "prompt": "stipulate",
+    "choices": ["破棄する", "推測する", "規定する", "延期する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The contract stipulates that payment is due in 30 days.",
+        "ja": "契約では支払期限は30日以内と定められている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0179",
+    "type": "word",
+    "level": 700,
+    "prompt": "surplus",
+    "choices": ["余剰", "不足", "負債", "損失"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The store is selling its surplus stock at a discount.",
+        "ja": "その店は余剰在庫を割引で売っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0180",
+    "type": "word",
+    "level": 700,
+    "prompt": "tentative",
+    "choices": ["確定した", "公式の", "仮の", "最終の"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We have set a tentative date for the meeting.",
+        "ja": "会議の仮の日程を決めた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0181",
+    "type": "word",
+    "level": 700,
+    "prompt": "unanimous",
+    "choices": ["意見の割れた", "匿名の", "非公式の", "満場一致の"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The board's decision was unanimous.",
+        "ja": "取締役会の決定は満場一致だった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0182",
+    "type": "word",
+    "level": 700,
+    "prompt": "vacancy",
+    "choices": ["空き(欠員)", "休暇", "混雑", "昇進"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We have a vacancy for an accountant.",
+        "ja": "経理担当者の欠員が1人ある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0183",
+    "type": "word",
+    "level": 700,
+    "prompt": "waive",
+    "choices": ["請求する", "免除する", "倍増する", "支払う"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The bank agreed to waive the service fee.",
+        "ja": "銀行は手数料を免除することに同意した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0244",
+    "type": "word",
+    "level": 900,
+    "prompt": "imperative",
+    "choices": ["必須の", "任意の", "不可能な", "時代遅れの"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "It is imperative that we meet the deadline.",
+        "ja": "締め切りに間に合わせることが絶対に必要だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0245",
+    "type": "word",
+    "level": 900,
+    "prompt": "inadvertently",
+    "choices": ["わざと", "慎重に", "うっかり", "正式に"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "副詞",
+      "example": {
+        "en": "I inadvertently deleted the file.",
+        "ja": "うっかりそのファイルを消してしまった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0246",
+    "type": "word",
+    "level": 900,
+    "prompt": "indemnify",
+    "choices": ["訴える", "(損害を)補償する", "免職する", "課税する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The insurer will indemnify the owner against any loss.",
+        "ja": "保険会社はあらゆる損失について所有者に補償する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0247",
+    "type": "word",
+    "level": 900,
+    "prompt": "inundate",
+    "choices": ["減少させる", "遮断する", "整理する", "殺到させる"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We were inundated with orders after the sale.",
+        "ja": "セールの後、注文が殺到した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0248",
+    "type": "word",
+    "level": 900,
+    "prompt": "lucid",
+    "choices": ["混乱した", "冗長な", "明快な", "退屈な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She gave a lucid explanation of the plan.",
+        "ja": "彼女はその計画を明快に説明した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0249",
+    "type": "word",
+    "level": 900,
+    "prompt": "moratorium",
+    "choices": ["一時停止", "急増", "義務化", "再開"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The city declared a moratorium on new construction.",
+        "ja": "市は新規建設の一時停止を宣言した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0250",
+    "type": "word",
+    "level": 900,
+    "prompt": "notwithstanding",
+    "choices": ["〜のために", "〜の代わりに", "〜に加えて", "〜にもかかわらず"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "前置詞",
+      "example": {
+        "en": "Notwithstanding the delays, the project was a success.",
+        "ja": "遅れはあったものの、その事業は成功した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0251",
+    "type": "word",
+    "level": 900,
+    "prompt": "prerequisite",
+    "choices": ["結果", "前提条件", "特典", "罰則"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A degree in finance is a prerequisite for this job.",
+        "ja": "この仕事には金融の学位が前提条件だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0252",
+    "type": "word",
+    "level": 900,
+    "prompt": "proliferation",
+    "choices": ["減少", "急増", "停滞", "禁止"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The proliferation of smartphones changed retail.",
+        "ja": "スマートフォンの急増が小売業を変えた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0253",
+    "type": "word",
+    "level": 900,
+    "prompt": "provisional",
+    "choices": ["恒久的な", "公式の", "暫定的な", "最終的な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The figures are provisional and may change.",
+        "ja": "その数字は暫定的なもので、変わる可能性がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0254",
+    "type": "word",
+    "level": 900,
+    "prompt": "remuneration",
+    "choices": ["報酬", "罰金", "借金", "寄付"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The position offers generous remuneration.",
+        "ja": "その職は十分な報酬が得られる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0255",
+    "type": "word",
+    "level": 900,
+    "prompt": "rescind",
+    "choices": ["発表する", "延長する", "承認する", "撤回する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company rescinded its job offer.",
+        "ja": "会社は採用の内定を取り消した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0256",
+    "type": "word",
+    "level": 900,
+    "prompt": "salient",
+    "choices": ["目立たない", "些細な", "隠れた", "顕著な"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The report summarizes the salient points.",
+        "ja": "報告書は要点をまとめている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0257",
+    "type": "word",
+    "level": 900,
+    "prompt": "solvency",
+    "choices": ["破産", "支払能力", "負債", "赤字"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Investors are worried about the bank's solvency.",
+        "ja": "投資家はその銀行の支払能力を心配している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0258",
+    "type": "word",
+    "level": 900,
+    "prompt": "stringent",
+    "choices": ["緩い", "あいまいな", "厳格な", "任意の"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The factory follows stringent safety standards.",
+        "ja": "その工場は厳格な安全基準に従っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0259",
+    "type": "word",
+    "level": 900,
+    "prompt": "subsidiary",
+    "choices": ["子会社", "親会社", "取引先", "競合他社"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The firm opened a subsidiary in Singapore.",
+        "ja": "その会社はシンガポールに子会社を設立した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0260",
+    "type": "word",
+    "level": 900,
+    "prompt": "tenure",
+    "choices": ["賃金", "休暇", "在職期間", "退職金"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "During his tenure as CEO, profits doubled.",
+        "ja": "彼がCEOを務めた期間に利益は倍増した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0261",
+    "type": "word",
+    "level": 900,
+    "prompt": "unprecedented",
+    "choices": ["ありふれた", "予想どおりの", "古風な", "前例のない"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The company saw an unprecedented rise in demand.",
+        "ja": "その会社は前例のない需要の増加を経験した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0262",
+    "type": "word",
+    "level": 900,
+    "prompt": "vicinity",
+    "choices": ["付近", "中心", "遠方", "国外"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There are several hotels in the vicinity of the airport.",
+        "ja": "空港の付近にいくつかホテルがある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0263",
+    "type": "word",
+    "level": 900,
+    "prompt": "volatile",
+    "choices": ["安定した", "変動しやすい", "予測可能な", "固定された"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The stock market has been volatile this year.",
+        "ja": "今年は株式市場の変動が激しい。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

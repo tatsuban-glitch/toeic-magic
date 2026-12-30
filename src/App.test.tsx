@@ -7,12 +7,24 @@ import {
 } from '@testing-library/react'
 import { beforeEach, describe, expect, it } from 'vitest'
 import App from './App'
+import { STAGES } from './domain/stages.ts'
 import { STORAGE_KEY } from './storage/record.ts'
 import { makeGrammar, makeWord, seededRandom } from './test/factories.ts'
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1)
-// テスト用の問題は、正解の選択肢が「正解」または「right」で始まる
-const questions = [...range(8).map(makeWord), ...range(4).map(makeGrammar)]
+// テスト用の問題は、正解の選択肢が「正解」または「right」で始まる。
+// 500点レベルは単語1〜8・文法1〜4。ほかのレベルは番号を100ずつずらす（600点は101〜）
+const LEVELS = [500, 600, 700, 800, 900]
+const questions = LEVELS.flatMap((level, i) => [
+  ...range(8).map((n) => makeWord(i * 100 + n, level)),
+  ...range(4).map((n) => makeGrammar(i * 100 + n, level)),
+])
+
+/** いま出ている問題の番号（word123 → 123、Sentence 123 → 123） */
+function currentQuestionNo(): number {
+  const text = screen.getByRole('region', { name: '問題' }).textContent ?? ''
+  return Number(/(?:word|Sentence )(\d+)/.exec(text)?.[1])
+}
 
 function renderApp() {
   render(<App questions={questions} random={seededRandom(1)} />)
@@ -318,6 +330,34 @@ describe('App', () => {
     )
   })
 
+  it('ステージごとに、その難易度の問題だけが出る（1面は500点、2面は600点…）', () => {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        version: 1,
+        answers: [],
+        wrongIds: [],
+        clearedStage: 4,
+      }),
+    )
+    renderApp()
+    STAGES.forEach((stage, i) => {
+      fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+      fireEvent.click(
+        screen.getByRole('button', { name: new RegExp(`ステージ${stage.id}`) }),
+      )
+      // 負けるまで間違え続け、出た問題の番号がそのレベルの範囲か確かめる
+      while (!screen.queryByRole('button', { name: 'ホームへ' })) {
+        const no = currentQuestionNo()
+        expect(no).toBeGreaterThan(i * 100)
+        expect(no).toBeLessThan(i * 100 + 100)
+        answerWrongly()
+        proceed()
+      }
+      fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    })
+  })
+
   it('ボスを倒すと全ステージクリアになる', () => {
     localStorage.setItem(
       STORAGE_KEY,
@@ -358,7 +398,7 @@ describe('App', () => {
   it('正解した問題が魔法書に集まる', () => {
     renderApp()
     fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
-    expect(screen.getByText('0 / 12')).toBeInTheDocument()
+    expect(screen.getByText('0 / 60')).toBeInTheDocument()
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
 
     startStage1()
@@ -373,6 +413,6 @@ describe('App', () => {
     }
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
     fireEvent.click(screen.getByRole('button', { name: '魔法書' }))
-    expect(screen.getByText('1 / 12')).toBeInTheDocument()
+    expect(screen.getByText('1 / 60')).toBeInTheDocument()
   })
 })

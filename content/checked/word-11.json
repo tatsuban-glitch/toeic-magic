@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0204",
+    "type": "word",
+    "prompt": "hinder",
+    "level": 800,
+    "choices": ["妨げる", "助ける", "早める", "認める"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Bad weather hindered the rescue efforts.",
+        "ja": "悪天候が救助活動を妨げた。"
+      }
+    }
+  },
+  {
+    "id": "w-0205",
+    "type": "word",
+    "prompt": "impending",
+    "level": 800,
+    "choices": ["過ぎ去った", "架空の", "差し迫った", "定期的な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Staff were informed of the impending changes.",
+        "ja": "社員は差し迫った変更について知らされた。"
+      }
+    }
+  },
+  {
+    "id": "w-0206",
+    "type": "word",
+    "prompt": "inception",
+    "level": 800,
+    "choices": ["終了", "発足(開始)", "延期", "合併"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "He has worked here since the company's inception.",
+        "ja": "彼は会社の創業以来ここで働いている。"
+      }
+    }
+  },
+  {
+    "id": "w-0207",
+    "type": "word",
+    "prompt": "indispensable",
+    "level": 800,
+    "choices": ["不要な", "危険な", "高価な", "不可欠な"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Her experience made her indispensable to the team.",
+        "ja": "その経験により、彼女はチームに欠かせない存在になった。"
+      }
+    }
+  },
+  {
+    "id": "w-0208",
+    "type": "word",
+    "prompt": "leverage",
+    "level": 800,
+    "choices": ["無視する", "売却する", "活用する", "制限する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We can leverage our network to find new clients.",
+        "ja": "人脈を生かして新しい顧客を見つけられる。"
+      }
+    }
+  },
+  {
+    "id": "w-0209",
+    "type": "word",
+    "prompt": "liability",
+    "level": 800,
+    "choices": ["(法的)責任", "資産", "収益", "割引"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The company accepted liability for the accident.",
+        "ja": "会社はその事故の責任を認めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0210",
+    "type": "word",
+    "prompt": "mediate",
+    "level": 800,
+    "choices": ["扇動する", "記録する", "放棄する", "仲裁する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "A lawyer was hired to mediate the dispute.",
+        "ja": "その紛争を仲裁するため弁護士が雇われた。"
+      }
+    }
+  },
+  {
+    "id": "w-0211",
+    "type": "word",
+    "prompt": "mitigate",
+    "level": 800,
+    "choices": ["悪化させる", "軽減する", "予測する", "無視する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new system will mitigate the risk of errors.",
+        "ja": "新しい仕組みは誤りの危険を減らす。"
+      }
+    }
+  },
+  {
+    "id": "w-0212",
+    "type": "word",
+    "prompt": "nominal",
+    "level": 800,
+    "choices": ["莫大な", "名目上の", "違法な", "実質的な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Members can attend for a nominal fee.",
+        "ja": "会員はわずかな料金で参加できる。"
+      }
+    }
+  },
+  {
+    "id": "w-0213",
+    "type": "word",
+    "prompt": "onerous",
+    "level": 800,
+    "choices": ["楽な", "楽しい", "負担の重い", "安価な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new reporting rules are onerous for small firms.",
+        "ja": "新しい報告規則は小さな会社には負担が大きい。"
+      }
+    }
+  },
+  {
+    "id": "w-0214",
+    "type": "word",
+    "prompt": "oversee",
+    "level": 800,
+    "choices": ["監督する", "見落とす", "辞退する", "妨害する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Ms. Patel will oversee the construction project.",
+        "ja": "パテルさんが建設事業を監督する。"
+      }
+    }
+  },
+  {
+    "id": "w-0215",
+    "type": "word",
+    "prompt": "plausible",
+    "level": 800,
+    "choices": ["ばかげた", "確実な", "秘密の", "もっともらしい"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "His explanation sounded plausible.",
+        "ja": "彼の説明はもっともらしく聞こえた。"
+      }
+    }
+  },
+  {
+    "id": "w-0216",
+    "type": "word",
+    "prompt": "precede",
+    "level": 800,
+    "choices": ["後に続く", "取り消す", "妨げる", "先行する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "A short speech will precede the dinner.",
+        "ja": "夕食の前に短いスピーチがある。"
+      }
+    }
+  },
+  {
+    "id": "w-0217",
+    "type": "word",
+    "prompt": "proprietor",
+    "level": 800,
+    "choices": ["従業員", "所有者(経営者)", "顧客", "仕入れ先"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The proprietor of the café greeted us warmly.",
+        "ja": "カフェの経営者が温かく迎えてくれた。"
+      }
+    }
+  },
+  {
+    "id": "w-0218",
+    "type": "word",
+    "prompt": "relinquish",
+    "level": 800,
+    "choices": ["獲得する", "強化する", "放棄する", "要求する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "He agreed to relinquish control of the company.",
+        "ja": "彼は会社の経営権を手放すことに同意した。"
+      }
+    }
+  },
+  {
+    "id": "w-0219",
+    "type": "word",
+    "prompt": "replenish",
+    "level": 800,
+    "choices": ["補充する", "使い果たす", "処分する", "盗む"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We need to replenish our supply of paper.",
+        "ja": "紙の在庫を補充する必要がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0220",
+    "type": "word",
+    "prompt": "stagnant",
+    "level": 800,
+    "choices": ["急成長の", "安定した", "停滞した", "活発な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Wages have remained stagnant for years.",
+        "ja": "賃金は何年も横ばいのままだ。"
+      }
+    }
+  },
+  {
+    "id": "w-0221",
+    "type": "word",
+    "prompt": "streamline",
+    "level": 800,
+    "choices": ["複雑にする", "中断する", "延期する", "合理化する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new software will streamline the ordering process.",
+        "ja": "新しいソフトウェアで注文の手順が効率化される。"
+      }
+    }
+  },
+  {
+    "id": "w-0222",
+    "type": "word",
+    "prompt": "substantiate",
+    "level": 800,
+    "choices": ["立証する", "否定する", "誇張する", "撤回する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Can you substantiate these claims with data?",
+        "ja": "これらの主張をデータで裏付けられますか。"
+      }
+    }
+  },
+  {
+    "id": "w-0223",
+    "type": "word",
+    "prompt": "underwrite",
+    "level": 800,
+    "choices": ["断る", "(費用・保険を)引き受ける", "見積もる", "請求する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "A local bank agreed to underwrite the project.",
+        "ja": "地元の銀行がその事業の費用を引き受けることに同意した。"
+      }
+    }
+  }
+]

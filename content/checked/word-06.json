@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0104",
+    "type": "word",
+    "prompt": "accommodate",
+    "level": 600,
+    "choices": ["収容する", "延期する", "請求する", "改装する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The banquet hall can accommodate up to 300 guests.",
+        "ja": "その宴会場は最大300人の客を収容できる。"
+      }
+    }
+  },
+  {
+    "id": "w-0105",
+    "type": "word",
+    "prompt": "acquire",
+    "level": 600,
+    "choices": ["売却する", "解雇する", "獲得する", "交換する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company acquired a small software firm last year.",
+        "ja": "その会社は昨年、小さなソフトウェア会社を買収した。"
+      }
+    }
+  },
+  {
+    "id": "w-0106",
+    "type": "word",
+    "prompt": "adjacent",
+    "level": 600,
+    "choices": ["遠く離れた", "隣接した", "古びた", "高価な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The parking lot is adjacent to the main building.",
+        "ja": "駐車場は本館に隣接している。"
+      }
+    }
+  },
+  {
+    "id": "w-0107",
+    "type": "word",
+    "prompt": "allocate",
+    "level": 600,
+    "choices": ["削除する", "印刷する", "延長する", "割り当てる"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We allocated more funds to the marketing team.",
+        "ja": "私たちはマーケティングチームにより多くの資金を割り当てた。"
+      }
+    }
+  },
+  {
+    "id": "w-0108",
+    "type": "word",
+    "prompt": "anticipate",
+    "level": 600,
+    "choices": ["拒否する", "後悔する", "予期する", "修理する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We anticipate a large increase in sales next month.",
+        "ja": "来月は売上が大きく伸びると予想している。"
+      }
+    }
+  },
+  {
+    "id": "w-0109",
+    "type": "word",
+    "prompt": "commute",
+    "level": 600,
+    "choices": ["通勤する", "出張する", "引退する", "転職する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She commutes to the office by train.",
+        "ja": "彼女は電車で会社に通勤している。"
+      }
+    }
+  },
+  {
+    "id": "w-0110",
+    "type": "word",
+    "prompt": "compensate",
+    "level": 600,
+    "choices": ["宣伝する", "見積もる", "検査する", "補償する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The airline compensated passengers for the delay.",
+        "ja": "航空会社は遅延について乗客に補償した。"
+      }
+    }
+  },
+  {
+    "id": "w-0111",
+    "type": "word",
+    "prompt": "comply",
+    "level": 600,
+    "choices": ["違反する", "従う", "質問する", "計算する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "All factories must comply with the safety regulations.",
+        "ja": "すべての工場は安全規則に従わなければならない。"
+      }
+    }
+  },
+  {
+    "id": "w-0112",
+    "type": "word",
+    "prompt": "consecutive",
+    "level": 600,
+    "choices": ["一時的な", "連続した", "不規則な", "最終の"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Sales have increased for three consecutive years.",
+        "ja": "売上は3年連続で伸びている。"
+      }
+    }
+  },
+  {
+    "id": "w-0113",
+    "type": "word",
+    "prompt": "contribute",
+    "level": 600,
+    "choices": ["契約する", "交渉する", "貢献する", "要求する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Everyone contributed to the success of the project.",
+        "ja": "全員がその事業の成功に貢献した。"
+      }
+    }
+  },
+  {
+    "id": "w-0114",
+    "type": "word",
+    "prompt": "dedicate",
+    "level": 600,
+    "choices": ["ささげる", "取り消す", "借りる", "隠す"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "He dedicated his career to improving customer service.",
+        "ja": "彼は顧客サービスの向上に経歴をささげた。"
+      }
+    }
+  },
+  {
+    "id": "w-0115",
+    "type": "word",
+    "prompt": "defect",
+    "level": 600,
+    "choices": ["利益", "割引", "要望", "欠陥"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The engineers found a defect in the new model.",
+        "ja": "技術者たちは新型モデルに欠陥を見つけた。"
+      }
+    }
+  },
+  {
+    "id": "w-0116",
+    "type": "word",
+    "prompt": "demonstrate",
+    "level": 600,
+    "choices": ["注文する", "撤去する", "延期する", "実演する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The sales representative demonstrated how the machine works.",
+        "ja": "営業担当者がその機械の動かし方を実演した。"
+      }
+    }
+  },
+  {
+    "id": "w-0117",
+    "type": "word",
+    "prompt": "durable",
+    "level": 600,
+    "choices": ["壊れやすい", "耐久性のある", "高価な", "軽量の"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "These durable bags can carry heavy loads.",
+        "ja": "これらの丈夫な袋は重い荷物を運べる。"
+      }
+    }
+  },
+  {
+    "id": "w-0118",
+    "type": "word",
+    "prompt": "eligible",
+    "level": 600,
+    "choices": ["不在の", "経験の浅い", "資格のある", "退職した"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Full-time employees are eligible for the bonus.",
+        "ja": "正社員はそのボーナスを受ける資格がある。"
+      }
+    }
+  },
+  {
+    "id": "w-0119",
+    "type": "word",
+    "prompt": "enclose",
+    "level": 600,
+    "choices": ["同封する", "開封する", "破棄する", "転送する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please enclose a copy of your receipt.",
+        "ja": "領収書の写しを同封してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0120",
+    "type": "word",
+    "prompt": "ensure",
+    "level": 600,
+    "choices": ["疑う", "遅らせる", "確実にする", "減らす"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please ensure that all doors are locked.",
+        "ja": "すべてのドアに鍵がかかっていることを確かめてください。"
+      }
+    }
+  },
+  {
+    "id": "w-0121",
+    "type": "word",
+    "prompt": "fluctuate",
+    "level": 600,
+    "choices": ["固定する", "急落する", "記録する", "変動する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Fuel prices fluctuate from month to month.",
+        "ja": "燃料価格は月ごとに変動する。"
+      }
+    }
+  },
+  {
+    "id": "w-0122",
+    "type": "word",
+    "prompt": "implement",
+    "level": 600,
+    "choices": ["実行する", "中止する", "批判する", "調査する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company will implement the new system in May.",
+        "ja": "会社は5月に新しい仕組みを導入する。"
+      }
+    }
+  },
+  {
+    "id": "w-0123",
+    "type": "word",
+    "prompt": "intend",
+    "level": 600,
+    "choices": ["拒絶する", "意図する", "忘れる", "許可する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We intend to open a new store next year.",
+        "ja": "来年、新しい店を開くつもりだ。"
+      }
+    }
+  }
+]
