@@ -4,12 +4,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Had it not been for your support, the project _____ failed.",
-    "choices": [
-      "will have",
-      "had",
-      "would have",
-      "has"
-    ],
+    "choices": ["will have", "had", "would have", "has"],
     "answer": 2,
     "explanation": {
       "point": "Had it not been for ～（～がなかったら）は過去の事実と反対の仮定。結論は would have ＋過去分詞。",
@@ -26,12 +21,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "So _____ were the instructions that no one made a mistake.",
-    "choices": [
-      "clearly",
-      "clear",
-      "clarity",
-      "clearer"
-    ],
+    "choices": ["clearly", "clear", "clarity", "clearer"],
     "answer": 1,
     "explanation": {
       "point": "So ＋形容詞が文頭に来て倒置した形（The instructions were so clear that …）。",
@@ -48,12 +38,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The proposal is worth _____.",
-    "choices": [
-      "to consider",
-      "consider",
-      "considering",
-      "considered"
-    ],
+    "choices": ["to consider", "consider", "considering", "considered"],
     "answer": 2,
     "explanation": {
       "point": "be worth ＋ -ing で「～する価値がある」。",
@@ -70,12 +55,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Ms. Chang is the only one of the candidates who _____ fluent in Korean.",
-    "choices": [
-      "are",
-      "is",
-      "were",
-      "be"
-    ],
+    "choices": ["are", "is", "were", "be"],
     "answer": 1,
     "explanation": {
       "point": "the only one of ～ who の先行詞は the only one（単数）なので is。",
@@ -114,12 +94,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The manager recommended that Mr. Diaz _____ the training course.",
-    "choices": [
-      "attends",
-      "attend",
-      "attended",
-      "attending"
-    ],
+    "choices": ["attends", "attend", "attended", "attending"],
     "answer": 1,
     "explanation": {
       "point": "recommend that の後ろは動詞の原形（仮定法現在）。",
@@ -136,12 +111,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Given _____ limited the budget is, we must prioritize carefully.",
-    "choices": [
-      "what",
-      "that",
-      "how",
-      "so"
-    ],
+    "choices": ["what", "that", "how", "so"],
     "answer": 2,
     "explanation": {
       "point": "how ＋形容詞＋主語＋動詞で「どれほど～か」。given は「～を考えると」。",
@@ -158,12 +128,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Sales began to recover, _____ the company to rehire staff.",
-    "choices": [
-      "allowing",
-      "allowed",
-      "allow",
-      "to allowing"
-    ],
+    "choices": ["allowing", "allowed", "allow", "to allowing"],
     "answer": 0,
     "explanation": {
       "point": "前の文の結果を「その結果～できた」と続ける分詞構文は -ing 形。",
@@ -180,12 +145,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "It is the quality of the service, not the price, _____ attracts customers.",
-    "choices": [
-      "what",
-      "that",
-      "which",
-      "it"
-    ],
+    "choices": ["what", "that", "which", "it"],
     "answer": 1,
     "explanation": {
       "point": "It is ～ that … の強調構文。強調されているのは the quality of the service。",
@@ -202,12 +162,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The board members could not agree on _____ to appoint as the new director.",
-    "choices": [
-      "whose",
-      "whom",
-      "what",
-      "which of"
-    ],
+    "choices": ["whose", "whom", "what", "which of"],
     "answer": 1,
     "explanation": {
       "point": "「誰を任命するか」で、appoint の目的語になる人を表すのは whom。",
@@ -224,12 +179,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "_____ the deadline approaching, the team worked through the weekend.",
-    "choices": [
-      "As",
-      "With",
-      "Since",
-      "Because"
-    ],
+    "choices": ["As", "With", "Since", "Because"],
     "answer": 1,
     "explanation": {
       "point": "with ＋名詞＋ -ing で「～が…している状態で」。As や Since なら the deadline was approaching と文にする必要がある。",
@@ -246,12 +196,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The supplier is required to deliver the goods _____ two business days.",
-    "choices": [
-      "by",
-      "until",
-      "within",
-      "during"
-    ],
+    "choices": ["by", "until", "within", "during"],
     "answer": 2,
     "explanation": {
       "point": "期間の内側（2営業日以内）は within。by は期限の時点（by Friday）に使う。",
@@ -268,12 +213,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Should there _____ any changes to the schedule, we will notify you.",
-    "choices": [
-      "is",
-      "be",
-      "are",
-      "being"
-    ],
+    "choices": ["is", "be", "are", "being"],
     "answer": 1,
     "explanation": {
       "point": "Should there be ～ は If there should be ～ の倒置。should の後は動詞の原形。",
@@ -290,12 +230,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The new model is twice _____ the old one.",
-    "choices": [
-      "faster as",
-      "as fast as",
-      "as faster than",
-      "fast as"
-    ],
+    "choices": ["faster as", "as fast as", "as faster than", "fast as"],
     "answer": 1,
     "explanation": {
       "point": "倍数＋as ～ as … で「…の何倍～」。",
@@ -312,12 +247,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Ms. Owen, _____ I consider the best candidate, has accepted another offer.",
-    "choices": [
-      "whose",
-      "whom",
-      "which",
-      "what"
-    ],
+    "choices": ["whose", "whom", "which", "what"],
     "answer": 1,
     "explanation": {
       "point": "人（Ms. Owen）を説明し、consider の目的語になるのは whom。",
@@ -334,12 +264,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "All things _____, the merger was a success.",
-    "choices": [
-      "considering",
-      "considered",
-      "to consider",
-      "consider"
-    ],
+    "choices": ["considering", "considered", "to consider", "consider"],
     "answer": 1,
     "explanation": {
       "point": "All things considered で「すべてを考え合わせると」。物は「考慮される」側なので過去分詞。",
@@ -356,12 +281,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "The meeting ended without any decision _____.",
-    "choices": [
-      "making",
-      "made",
-      "being made",
-      "to make"
-    ],
+    "choices": ["making", "made", "being made", "to make"],
     "answer": 2,
     "explanation": {
       "point": "without の後は -ing 形。決定は「なされる」側なので受け身の being made。",
@@ -378,12 +298,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "Scarcely had the CEO finished her speech _____ reporters started asking questions.",
-    "choices": [
-      "than",
-      "when",
-      "that",
-      "then"
-    ],
+    "choices": ["than", "when", "that", "then"],
     "answer": 1,
     "explanation": {
       "point": "Scarcely had ～ when … で「～するとすぐに…」。",
@@ -400,12 +315,7 @@
     "type": "grammar",
     "level": 800,
     "prompt": "It is likely that the shipment _____ by Friday.",
-    "choices": [
-      "will arrive",
-      "arrive",
-      "arriving",
-      "to arrive"
-    ],
+    "choices": ["will arrive", "arrive", "arriving", "to arrive"],
     "answer": 0,
     "explanation": {
       "point": "It is likely that の後は普通の文。未来のことなので will arrive。",

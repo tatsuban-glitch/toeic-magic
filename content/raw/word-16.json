@@ -4,12 +4,7 @@
     "type": "word",
     "level": 700,
     "prompt": "accessible",
-    "choices": [
-      "利用しやすい",
-      "立ち入り禁止の",
-      "高価な",
-      "古びた"
-    ],
+    "choices": ["利用しやすい", "立ち入り禁止の", "高価な", "古びた"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -29,12 +24,7 @@
     "type": "word",
     "level": 700,
     "prompt": "affiliate",
-    "choices": [
-      "競合他社",
-      "取引銀行",
-      "系列会社",
-      "下請け業者"
-    ],
+    "choices": ["競合他社", "取引銀行", "系列会社", "下請け業者"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -54,12 +44,7 @@
     "type": "word",
     "level": 700,
     "prompt": "ambiguous",
-    "choices": [
-      "明確な",
-      "あいまいな",
-      "簡潔な",
-      "正確な"
-    ],
+    "choices": ["明確な", "あいまいな", "簡潔な", "正確な"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -79,12 +64,7 @@
     "type": "word",
     "level": 700,
     "prompt": "bulk",
-    "choices": [
-      "少量",
-      "見本",
-      "特注",
-      "大量"
-    ],
+    "choices": ["少量", "見本", "特注", "大量"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -104,12 +84,7 @@
     "type": "word",
     "level": 700,
     "prompt": "commodity",
-    "choices": [
-      "負債",
-      "設備",
-      "商品",
-      "報酬"
-    ],
+    "choices": ["負債", "設備", "商品", "報酬"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -129,12 +104,7 @@
     "type": "word",
     "level": 700,
     "prompt": "compile",
-    "choices": [
-      "まとめる",
-      "破棄する",
-      "隠す",
-      "分ける"
-    ],
+    "choices": ["まとめる", "破棄する", "隠す", "分ける"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -154,12 +124,7 @@
     "type": "word",
     "level": 700,
     "prompt": "confidential",
-    "choices": [
-      "公開の",
-      "無料の",
-      "一時的な",
-      "機密の"
-    ],
+    "choices": ["公開の", "無料の", "一時的な", "機密の"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -179,12 +144,7 @@
     "type": "word",
     "level": 700,
     "prompt": "consensus",
-    "choices": [
-      "対立",
-      "合意",
-      "命令",
-      "誤解"
-    ],
+    "choices": ["対立", "合意", "命令", "誤解"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -204,12 +164,7 @@
     "type": "word",
     "level": 700,
     "prompt": "credential",
-    "choices": [
-      "請求書",
-      "資格証明",
-      "苦情",
-      "推測"
-    ],
+    "choices": ["請求書", "資格証明", "苦情", "推測"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -229,12 +184,7 @@
     "type": "word",
     "level": 700,
     "prompt": "deduct",
-    "choices": [
-      "加える",
-      "倍にする",
-      "差し引く",
-      "返す"
-    ],
+    "choices": ["加える", "倍にする", "差し引く", "返す"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -254,12 +204,7 @@
     "type": "word",
     "level": 700,
     "prompt": "defer",
-    "choices": [
-      "延期する",
-      "早める",
-      "取り消す",
-      "決定する"
-    ],
+    "choices": ["延期する", "早める", "取り消す", "決定する"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -279,12 +224,7 @@
     "type": "word",
     "level": 700,
     "prompt": "diligent",
-    "choices": [
-      "怠惰な",
-      "無礼な",
-      "無関心な",
-      "勤勉な"
-    ],
+    "choices": ["怠惰な", "無礼な", "無関心な", "勤勉な"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -304,12 +244,7 @@
     "type": "word",
     "level": 700,
     "prompt": "enhance",
-    "choices": [
-      "損なう",
-      "隠す",
-      "減らす",
-      "高める"
-    ],
+    "choices": ["損なう", "隠す", "減らす", "高める"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -329,12 +264,7 @@
     "type": "word",
     "level": 700,
     "prompt": "entitle",
-    "choices": [
-      "罰を与える",
-      "資格を与える",
-      "名前を消す",
-      "義務を免じる"
-    ],
+    "choices": ["罰を与える", "資格を与える", "名前を消す", "義務を免じる"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -354,12 +284,7 @@
     "type": "word",
     "level": 700,
     "prompt": "exempt",
-    "choices": [
-      "義務のある",
-      "高額な",
-      "免除された",
-      "違法な"
-    ],
+    "choices": ["義務のある", "高額な", "免除された", "違法な"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -379,12 +304,7 @@
     "type": "word",
     "level": 700,
     "prompt": "forecast",
-    "choices": [
-      "予測",
-      "記録",
-      "反省",
-      "結論"
-    ],
+    "choices": ["予測", "記録", "反省", "結論"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -404,12 +324,7 @@
     "type": "word",
     "level": 700,
     "prompt": "hospitality",
-    "choices": [
-      "無関心",
-      "競争",
-      "もてなし",
-      "規律"
-    ],
+    "choices": ["無関心", "競争", "もてなし", "規律"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -429,12 +344,7 @@
     "type": "word",
     "level": 700,
     "prompt": "inaugural",
-    "choices": [
-      "最後の",
-      "臨時の",
-      "非公式の",
-      "最初の"
-    ],
+    "choices": ["最後の", "臨時の", "非公式の", "最初の"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -454,12 +364,7 @@
     "type": "word",
     "level": 700,
     "prompt": "inclement",
-    "choices": [
-      "荒れ模様の",
-      "穏やかな",
-      "乾燥した",
-      "暖かい"
-    ],
+    "choices": ["荒れ模様の", "穏やかな", "乾燥した", "暖かい"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -479,12 +384,7 @@
     "type": "word",
     "level": 700,
     "prompt": "influx",
-    "choices": [
-      "流出",
-      "流入",
-      "停滞",
-      "減少"
-    ],
+    "choices": ["流出", "流入", "停滞", "減少"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",

@@ -4,12 +4,7 @@
     "type": "word",
     "level": 600,
     "prompt": "adequate",
-    "choices": [
-      "十分な",
-      "不足した",
-      "高価な",
-      "危険な"
-    ],
+    "choices": ["十分な", "不足した", "高価な", "危険な"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -29,12 +24,7 @@
     "type": "word",
     "level": 600,
     "prompt": "alternative",
-    "choices": [
-      "主な目的",
-      "最終結果",
-      "代わりの手段",
-      "追加料金"
-    ],
+    "choices": ["主な目的", "最終結果", "代わりの手段", "追加料金"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -54,12 +44,7 @@
     "type": "word",
     "level": 600,
     "prompt": "appliance",
-    "choices": [
-      "事務用品",
-      "家電製品",
-      "建築資材",
-      "食料品"
-    ],
+    "choices": ["事務用品", "家電製品", "建築資材", "食料品"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -79,12 +64,7 @@
     "type": "word",
     "level": 600,
     "prompt": "assess",
-    "choices": [
-      "拒否する",
-      "隠す",
-      "延期する",
-      "評価する"
-    ],
+    "choices": ["拒否する", "隠す", "延期する", "評価する"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -104,12 +84,7 @@
     "type": "word",
     "level": 600,
     "prompt": "authorize",
-    "choices": [
-      "禁止する",
-      "要約する",
-      "許可する",
-      "延長する"
-    ],
+    "choices": ["禁止する", "要約する", "許可する", "延長する"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -129,12 +104,7 @@
     "type": "word",
     "level": 600,
     "prompt": "beverage",
-    "choices": [
-      "飲み物",
-      "お菓子",
-      "調味料",
-      "食器"
-    ],
+    "choices": ["飲み物", "お菓子", "調味料", "食器"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -154,12 +124,7 @@
     "type": "word",
     "level": 600,
     "prompt": "candidate",
-    "choices": [
-      "経営者",
-      "通訳者",
-      "出席者",
-      "候補者"
-    ],
+    "choices": ["経営者", "通訳者", "出席者", "候補者"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -179,12 +144,7 @@
     "type": "word",
     "level": 600,
     "prompt": "clarify",
-    "choices": [
-      "複雑にする",
-      "明確にする",
-      "取り消す",
-      "繰り返す"
-    ],
+    "choices": ["複雑にする", "明確にする", "取り消す", "繰り返す"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -204,12 +164,7 @@
     "type": "word",
     "level": 600,
     "prompt": "component",
-    "choices": [
-      "説明書",
-      "部品",
-      "完成品",
-      "梱包材"
-    ],
+    "choices": ["説明書", "部品", "完成品", "梱包材"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -229,12 +184,7 @@
     "type": "word",
     "level": 600,
     "prompt": "consult",
-    "choices": [
-      "命令する",
-      "反論する",
-      "相談する",
-      "無視する"
-    ],
+    "choices": ["命令する", "反論する", "相談する", "無視する"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -254,12 +204,7 @@
     "type": "word",
     "level": 600,
     "prompt": "courteous",
-    "choices": [
-      "礼儀正しい",
-      "無礼な",
-      "怠惰な",
-      "不注意な"
-    ],
+    "choices": ["礼儀正しい", "無礼な", "怠惰な", "不注意な"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -279,12 +224,7 @@
     "type": "word",
     "level": 600,
     "prompt": "deposit",
-    "choices": [
-      "借金",
-      "税金",
-      "罰金",
-      "預金"
-    ],
+    "choices": ["借金", "税金", "罰金", "預金"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -304,12 +244,7 @@
     "type": "word",
     "level": 600,
     "prompt": "enroll",
-    "choices": [
-      "退会する",
-      "欠席する",
-      "卒業する",
-      "入会する"
-    ],
+    "choices": ["退会する", "欠席する", "卒業する", "入会する"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -329,12 +264,7 @@
     "type": "word",
     "level": 600,
     "prompt": "exceed",
-    "choices": [
-      "下回る",
-      "超える",
-      "保つ",
-      "減らす"
-    ],
+    "choices": ["下回る", "超える", "保つ", "減らす"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -354,12 +284,7 @@
     "type": "word",
     "level": 600,
     "prompt": "expire",
-    "choices": [
-      "更新される",
-      "始まる",
-      "期限が切れる",
-      "延長される"
-    ],
+    "choices": ["更新される", "始まる", "期限が切れる", "延長される"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -379,12 +304,7 @@
     "type": "word",
     "level": 600,
     "prompt": "fragile",
-    "choices": [
-      "壊れやすい",
-      "丈夫な",
-      "重い",
-      "柔らかい"
-    ],
+    "choices": ["壊れやすい", "丈夫な", "重い", "柔らかい"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -404,12 +324,7 @@
     "type": "word",
     "level": 600,
     "prompt": "identify",
-    "choices": [
-      "隠す",
-      "忘れる",
-      "特定する",
-      "交換する"
-    ],
+    "choices": ["隠す", "忘れる", "特定する", "交換する"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -429,12 +344,7 @@
     "type": "word",
     "level": 600,
     "prompt": "indicate",
-    "choices": [
-      "隠す",
-      "否定する",
-      "忘れる",
-      "示す"
-    ],
+    "choices": ["隠す", "否定する", "忘れる", "示す"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -454,12 +364,7 @@
     "type": "word",
     "level": 600,
     "prompt": "invest",
-    "choices": [
-      "投資する",
-      "浪費する",
-      "借りる",
-      "寄付する"
-    ],
+    "choices": ["投資する", "浪費する", "借りる", "寄付する"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -479,12 +384,7 @@
     "type": "word",
     "level": 600,
     "prompt": "modify",
-    "choices": [
-      "保存する",
-      "修正する",
-      "印刷する",
-      "削除する"
-    ],
+    "choices": ["保存する", "修正する", "印刷する", "削除する"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",

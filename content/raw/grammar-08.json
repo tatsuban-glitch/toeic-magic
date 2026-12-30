@@ -4,12 +4,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Ms. Lopez has lived in Tokyo _____ ten years.",
-    "choices": [
-      "since",
-      "for",
-      "from",
-      "during"
-    ],
+    "choices": ["since", "for", "from", "during"],
     "answer": 1,
     "explanation": {
       "point": "現在完了と期間（ten years）は for。since は始まった時点（since 2015）と組み合わせる。",
@@ -26,12 +21,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The office supplies are kept in the cabinet _____ the copy machine.",
-    "choices": [
-      "among",
-      "along",
-      "next to",
-      "between"
-    ],
+    "choices": ["among", "along", "next to", "between"],
     "answer": 2,
     "explanation": {
       "point": "「コピー機の隣」なので next to。among は3つ以上の間、between は2つの間に使う。",
@@ -48,12 +38,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Everyone in the department _____ invited to the party.",
-    "choices": [
-      "were",
-      "was",
-      "are",
-      "have"
-    ],
+    "choices": ["were", "was", "are", "have"],
     "answer": 1,
     "explanation": {
       "point": "Everyone は単数として扱う。過去の話なので was。",
@@ -70,12 +55,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Mr. Hill asked me _____ the files to his office.",
-    "choices": [
-      "bring",
-      "bringing",
-      "brought",
-      "to bring"
-    ],
+    "choices": ["bring", "bringing", "brought", "to bring"],
     "answer": 3,
     "explanation": {
       "point": "ask 人 to ＋動詞の原形で「人に～するよう頼む」。",
@@ -92,12 +72,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Tickets can be purchased _____ online or at the box office.",
-    "choices": [
-      "both",
-      "either",
-      "neither",
-      "whether"
-    ],
+    "choices": ["both", "either", "neither", "whether"],
     "answer": 1,
     "explanation": {
       "point": "either A or B で「AかBのどちらかで」。both は and、neither は nor と組み合わせる。",
@@ -114,12 +89,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "We were surprised _____ the results of the survey.",
-    "choices": [
-      "at",
-      "of",
-      "for",
-      "on"
-    ],
+    "choices": ["at", "of", "for", "on"],
     "answer": 0,
     "explanation": {
       "point": "be surprised at ～ で「～に驚く」。",
@@ -136,12 +106,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The manager wants the report _____ by noon.",
-    "choices": [
-      "finish",
-      "finishing",
-      "finished",
-      "to finishing"
-    ],
+    "choices": ["finish", "finishing", "finished", "to finishing"],
     "answer": 2,
     "explanation": {
       "point": "want ＋物＋過去分詞で「物が～された状態にしてほしい」。報告書は「仕上げられる」側。",
@@ -158,12 +123,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "This is the first time I _____ to this city.",
-    "choices": [
-      "was",
-      "am",
-      "have been",
-      "go"
-    ],
+    "choices": ["was", "am", "have been", "go"],
     "answer": 2,
     "explanation": {
       "point": "This is the first time ～ の後は現在完了（have been）で「今回が初めて」を表す。",
@@ -180,12 +140,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The bus was crowded, _____ I had to stand.",
-    "choices": [
-      "because",
-      "so",
-      "or",
-      "until"
-    ],
+    "choices": ["because", "so", "or", "until"],
     "answer": 1,
     "explanation": {
       "point": "「混んでいた。だから立った」という結果なので so。",
@@ -202,12 +157,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The new employee seems very _____ with the job.",
-    "choices": [
-      "satisfy",
-      "satisfying",
-      "satisfaction",
-      "satisfied"
-    ],
+    "choices": ["satisfy", "satisfying", "satisfaction", "satisfied"],
     "answer": 3,
     "explanation": {
       "point": "人が「満足している」ときは過去分詞の satisfied。satisfying は「満足させる（ような）」。",
@@ -224,12 +174,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Please send me the document _____ you receive it.",
-    "choices": [
-      "as long as",
-      "as soon as",
-      "as well as",
-      "as far as"
-    ],
+    "choices": ["as long as", "as soon as", "as well as", "as far as"],
     "answer": 1,
     "explanation": {
       "point": "as soon as ～ で「～したらすぐに」。",
@@ -246,12 +191,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The museum is _____ to visitors on Mondays.",
-    "choices": [
-      "closed",
-      "close",
-      "closing",
-      "closure"
-    ],
+    "choices": ["closed", "close", "closing", "closure"],
     "answer": 0,
     "explanation": {
       "point": "be closed で「閉まっている」。",
@@ -268,12 +208,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "I'm looking for the key _____ I lost yesterday.",
-    "choices": [
-      "who",
-      "what",
-      "that",
-      "where"
-    ],
+    "choices": ["who", "what", "that", "where"],
     "answer": 2,
     "explanation": {
       "point": "物（the key）を説明し、lost の目的語になるのは that（または which）。what は先行詞をとらない。",
@@ -290,12 +225,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Our sales this month are as _____ as last month's.",
-    "choices": [
-      "high",
-      "higher",
-      "highest",
-      "more high"
-    ],
+    "choices": ["high", "higher", "highest", "more high"],
     "answer": 0,
     "explanation": {
       "point": "as ～ as … の間は形容詞の元の形。",
@@ -312,12 +242,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The workers stopped _____ a break at noon.",
-    "choices": [
-      "take",
-      "taken",
-      "to take",
-      "takes"
-    ],
+    "choices": ["take", "taken", "to take", "takes"],
     "answer": 2,
     "explanation": {
       "point": "stop to ＋動詞の原形で「～するために立ち止まる（手を止める）」。",
@@ -334,12 +259,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "There _____ a lot of people at the trade show yesterday.",
-    "choices": [
-      "was",
-      "is",
-      "were",
-      "are"
-    ],
+    "choices": ["was", "is", "were", "are"],
     "answer": 2,
     "explanation": {
       "point": "There の後の主語は a lot of people（複数）。過去の話なので were。",
@@ -356,12 +276,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The instructions were _____ enough for everyone to understand.",
-    "choices": [
-      "clearly",
-      "clear",
-      "clarity",
-      "clearness"
-    ],
+    "choices": ["clearly", "clear", "clarity", "clearness"],
     "answer": 1,
     "explanation": {
       "point": "be 動詞の後で主語を説明するのは形容詞の clear。enough は形容詞の後に置く。",
@@ -378,12 +293,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Mr. Ito will be out of the office _____ Monday to Wednesday.",
-    "choices": [
-      "since",
-      "between",
-      "from",
-      "for"
-    ],
+    "choices": ["since", "between", "from", "for"],
     "answer": 2,
     "explanation": {
       "point": "from A to B で「AからBまで」。between は and と組み合わせる。",
@@ -400,12 +310,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "Could you tell me _____ the nearest station is?",
-    "choices": [
-      "what",
-      "where",
-      "which",
-      "how"
-    ],
+    "choices": ["what", "where", "which", "how"],
     "answer": 1,
     "explanation": {
       "point": "「駅がどこにあるか」なので where。疑問詞の後は主語＋動詞の語順。",
@@ -422,12 +327,7 @@
     "type": "grammar",
     "level": 600,
     "prompt": "The meeting has been _____ until next Tuesday.",
-    "choices": [
-      "put on",
-      "put up",
-      "put off",
-      "put out"
-    ],
+    "choices": ["put on", "put up", "put off", "put out"],
     "answer": 2,
     "explanation": {
       "point": "put off で「延期する」。",

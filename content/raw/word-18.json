@@ -4,12 +4,7 @@
     "type": "word",
     "level": 800,
     "prompt": "accolade",
-    "choices": [
-      "栄誉",
-      "非難",
-      "罰金",
-      "警告"
-    ],
+    "choices": ["栄誉", "非難", "罰金", "警告"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -29,12 +24,7 @@
     "type": "word",
     "level": 800,
     "prompt": "adverse",
-    "choices": [
-      "有利な",
-      "中立の",
-      "不利な",
-      "無関係な"
-    ],
+    "choices": ["有利な", "中立の", "不利な", "無関係な"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -54,12 +44,7 @@
     "type": "word",
     "level": 800,
     "prompt": "allegation",
-    "choices": [
-      "証明",
-      "申し立て",
-      "謝罪",
-      "撤回"
-    ],
+    "choices": ["証明", "申し立て", "謝罪", "撤回"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -79,12 +64,7 @@
     "type": "word",
     "level": 800,
     "prompt": "apportion",
-    "choices": [
-      "独占する",
-      "没収する",
-      "隠す",
-      "配分する"
-    ],
+    "choices": ["独占する", "没収する", "隠す", "配分する"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -104,12 +84,7 @@
     "type": "word",
     "level": 800,
     "prompt": "arbitration",
-    "choices": [
-      "訴訟の取り下げ",
-      "合併",
-      "仲裁",
-      "宣伝"
-    ],
+    "choices": ["訴訟の取り下げ", "合併", "仲裁", "宣伝"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -129,12 +104,7 @@
     "type": "word",
     "level": 800,
     "prompt": "augment",
-    "choices": [
-      "増やす",
-      "減らす",
-      "保つ",
-      "分ける"
-    ],
+    "choices": ["増やす", "減らす", "保つ", "分ける"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -154,12 +124,7 @@
     "type": "word",
     "level": 800,
     "prompt": "cohesive",
-    "choices": [
-      "ばらばらな",
-      "攻撃的な",
-      "消極的な",
-      "まとまりのある"
-    ],
+    "choices": ["ばらばらな", "攻撃的な", "消極的な", "まとまりのある"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -179,12 +144,7 @@
     "type": "word",
     "level": 800,
     "prompt": "comprehensive",
-    "choices": [
-      "部分的な",
-      "包括的な",
-      "表面的な",
-      "一時的な"
-    ],
+    "choices": ["部分的な", "包括的な", "表面的な", "一時的な"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -204,12 +164,7 @@
     "type": "word",
     "level": 800,
     "prompt": "concur",
-    "choices": [
-      "反対する",
-      "同意する",
-      "延期する",
-      "辞退する"
-    ],
+    "choices": ["反対する", "同意する", "延期する", "辞退する"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -229,12 +184,7 @@
     "type": "word",
     "level": 800,
     "prompt": "consignment",
-    "choices": [
-      "完成品",
-      "見本品",
-      "委託品",
-      "不良品"
-    ],
+    "choices": ["完成品", "見本品", "委託品", "不良品"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -254,12 +204,7 @@
     "type": "word",
     "level": 800,
     "prompt": "cordial",
-    "choices": [
-      "心からの",
-      "冷淡な",
-      "形式だけの",
-      "敵対的な"
-    ],
+    "choices": ["心からの", "冷淡な", "形式だけの", "敵対的な"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -304,12 +249,7 @@
     "type": "word",
     "level": 800,
     "prompt": "deficit",
-    "choices": [
-      "黒字",
-      "配当",
-      "貯蓄",
-      "赤字"
-    ],
+    "choices": ["黒字", "配当", "貯蓄", "赤字"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -329,12 +269,7 @@
     "type": "word",
     "level": 800,
     "prompt": "depreciate",
-    "choices": [
-      "価値が上がる",
-      "価値が下がる",
-      "安定する",
-      "倍増する"
-    ],
+    "choices": ["価値が上がる", "価値が下がる", "安定する", "倍増する"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -354,12 +289,7 @@
     "type": "word",
     "level": 800,
     "prompt": "detrimental",
-    "choices": [
-      "有益な",
-      "無害な",
-      "有害な",
-      "必要な"
-    ],
+    "choices": ["有益な", "無害な", "有害な", "必要な"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -379,12 +309,7 @@
     "type": "word",
     "level": 800,
     "prompt": "discontinue",
-    "choices": [
-      "生産を中止する",
-      "増産する",
-      "発売する",
-      "値下げする"
-    ],
+    "choices": ["生産を中止する", "増産する", "発売する", "値下げする"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -404,12 +329,7 @@
     "type": "word",
     "level": 800,
     "prompt": "disseminate",
-    "choices": [
-      "隠す",
-      "集める",
-      "広める",
-      "制限する"
-    ],
+    "choices": ["隠す", "集める", "広める", "制限する"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -429,12 +349,7 @@
     "type": "word",
     "level": 800,
     "prompt": "equitable",
-    "choices": [
-      "不公平な",
-      "恣意的な",
-      "過剰な",
-      "公平な"
-    ],
+    "choices": ["不公平な", "恣意的な", "過剰な", "公平な"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -454,12 +369,7 @@
     "type": "word",
     "level": 800,
     "prompt": "escalate",
-    "choices": [
-      "段階的に拡大する",
-      "急に消える",
-      "安定する",
-      "縮小する"
-    ],
+    "choices": ["段階的に拡大する", "急に消える", "安定する", "縮小する"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -479,12 +389,7 @@
     "type": "word",
     "level": 800,
     "prompt": "facilitate",
-    "choices": [
-      "妨げる",
-      "促進する",
-      "遅らせる",
-      "禁止する"
-    ],
+    "choices": ["妨げる", "促進する", "遅らせる", "禁止する"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",

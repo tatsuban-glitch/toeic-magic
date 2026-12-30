@@ -4,12 +4,7 @@
     "type": "word",
     "level": 600,
     "prompt": "occupation",
-    "choices": [
-      "職業",
-      "趣味",
-      "住所",
-      "国籍"
-    ],
+    "choices": ["職業", "趣味", "住所", "国籍"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -29,12 +24,7 @@
     "type": "word",
     "level": 600,
     "prompt": "outline",
-    "choices": [
-      "結論",
-      "付録",
-      "概要",
-      "目次"
-    ],
+    "choices": ["結論", "付録", "概要", "目次"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -54,12 +44,7 @@
     "type": "word",
     "level": 600,
     "prompt": "permanent",
-    "choices": [
-      "一時的な",
-      "永続的な",
-      "不規則な",
-      "任意の"
-    ],
+    "choices": ["一時的な", "永続的な", "不規則な", "任意の"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -79,12 +64,7 @@
     "type": "word",
     "level": 600,
     "prompt": "pharmacy",
-    "choices": [
-      "郵便局",
-      "図書館",
-      "銀行",
-      "薬局"
-    ],
+    "choices": ["郵便局", "図書館", "銀行", "薬局"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -104,12 +84,7 @@
     "type": "word",
     "level": 600,
     "prompt": "proceed",
-    "choices": [
-      "戻る",
-      "止まる",
-      "進む",
-      "迷う"
-    ],
+    "choices": ["戻る", "止まる", "進む", "迷う"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -129,12 +104,7 @@
     "type": "word",
     "level": 600,
     "prompt": "prohibit",
-    "choices": [
-      "禁止する",
-      "許可する",
-      "推薦する",
-      "要求する"
-    ],
+    "choices": ["禁止する", "許可する", "推薦する", "要求する"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -154,12 +124,7 @@
     "type": "word",
     "level": 600,
     "prompt": "proposal",
-    "choices": [
-      "苦情",
-      "命令",
-      "請求",
-      "提案"
-    ],
+    "choices": ["苦情", "命令", "請求", "提案"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -179,12 +144,7 @@
     "type": "word",
     "level": 600,
     "prompt": "qualified",
-    "choices": [
-      "未熟な",
-      "適任の",
-      "退職した",
-      "不在の"
-    ],
+    "choices": ["未熟な", "適任の", "退職した", "不在の"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -204,12 +164,7 @@
     "type": "word",
     "level": 600,
     "prompt": "recipient",
-    "choices": [
-      "差出人",
-      "受取人",
-      "配達人",
-      "仲介人"
-    ],
+    "choices": ["差出人", "受取人", "配達人", "仲介人"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -229,12 +184,7 @@
     "type": "word",
     "level": 600,
     "prompt": "regulation",
-    "choices": [
-      "例外",
-      "提案",
-      "規則",
-      "習慣"
-    ],
+    "choices": ["例外", "提案", "規則", "習慣"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -254,12 +204,7 @@
     "type": "word",
     "level": 600,
     "prompt": "reliable",
-    "choices": [
-      "信頼できる",
-      "不正確な",
-      "高価な",
-      "時代遅れの"
-    ],
+    "choices": ["信頼できる", "不正確な", "高価な", "時代遅れの"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "形容詞",
@@ -279,12 +224,7 @@
     "type": "word",
     "level": 600,
     "prompt": "representative",
-    "choices": [
-      "競争相手",
-      "見学者",
-      "家主",
-      "担当者"
-    ],
+    "choices": ["競争相手", "見学者", "家主", "担当者"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -304,12 +244,7 @@
     "type": "word",
     "level": 600,
     "prompt": "retail",
-    "choices": [
-      "卸売り",
-      "製造",
-      "輸送",
-      "小売り"
-    ],
+    "choices": ["卸売り", "製造", "輸送", "小売り"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -329,12 +264,7 @@
     "type": "word",
     "level": 600,
     "prompt": "satisfy",
-    "choices": [
-      "失望させる",
-      "満足させる",
-      "驚かせる",
-      "怒らせる"
-    ],
+    "choices": ["失望させる", "満足させる", "驚かせる", "怒らせる"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -354,12 +284,7 @@
     "type": "word",
     "level": 600,
     "prompt": "souvenir",
-    "choices": [
-      "領収書",
-      "切符",
-      "土産",
-      "地図"
-    ],
+    "choices": ["領収書", "切符", "土産", "地図"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -379,12 +304,7 @@
     "type": "word",
     "level": 600,
     "prompt": "suspend",
-    "choices": [
-      "一時停止する",
-      "再開する",
-      "拡大する",
-      "完成する"
-    ],
+    "choices": ["一時停止する", "再開する", "拡大する", "完成する"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -404,12 +324,7 @@
     "type": "word",
     "level": 600,
     "prompt": "terminate",
-    "choices": [
-      "始める",
-      "更新する",
-      "終わらせる",
-      "延長する"
-    ],
+    "choices": ["始める", "更新する", "終わらせる", "延長する"],
     "answer": 2,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -429,12 +344,7 @@
     "type": "word",
     "level": 600,
     "prompt": "vehicle",
-    "choices": [
-      "建物",
-      "道具",
-      "家具",
-      "乗り物"
-    ],
+    "choices": ["建物", "道具", "家具", "乗り物"],
     "answer": 3,
     "explanation": {
       "partOfSpeech": "名詞",
@@ -454,12 +364,7 @@
     "type": "word",
     "level": 600,
     "prompt": "withdraw",
-    "choices": [
-      "(お金を)引き出す",
-      "預ける",
-      "借りる",
-      "貸す"
-    ],
+    "choices": ["(お金を)引き出す", "預ける", "借りる", "貸す"],
     "answer": 0,
     "explanation": {
       "partOfSpeech": "動詞",
@@ -479,12 +384,7 @@
     "type": "word",
     "level": 600,
     "prompt": "workshop",
-    "choices": [
-      "倉庫",
-      "研修会",
-      "休憩室",
-      "展示品"
-    ],
+    "choices": ["倉庫", "研修会", "休憩室", "展示品"],
     "answer": 1,
     "explanation": {
       "partOfSpeech": "名詞",
