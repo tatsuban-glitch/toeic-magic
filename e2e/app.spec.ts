@@ -24,9 +24,11 @@ test('ホームからバトルを最後まで進めて、結果と学習記録�
   await expect(page.getByRole('button', { name: '復習（0問）' })).toBeDisabled()
 
   await page.getByRole('button', { name: 'バトル開始' }).click()
+  await expect(page.getByRole('button', { name: /ステージ2/ })).toBeDisabled()
+  await page.getByRole('button', { name: /ステージ1/ }).click()
   await expect(page.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
     'aria-valuenow',
-    '7',
+    '5',
   )
   await expectNoHorizontalScroll(page)
 

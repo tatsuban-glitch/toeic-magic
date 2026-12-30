@@ -19,13 +19,15 @@ const LearningRecordSchema = z.object({
   version: z.literal(1),
   answers: z.array(RecordedAnswerSchema),
   wrongIds: z.array(z.string()),
+  /** 倒した一番奥のステージ（#56で追加。古い記録にはないので0とみなす） */
+  clearedStage: z.number().int().min(0).default(0),
 })
 
 export type RecordedAnswer = z.infer<typeof RecordedAnswerSchema>
-export type LearningRecord = z.infer<typeof LearningRecordSchema>
+export type LearningRecord = z.output<typeof LearningRecordSchema>
 
 export function emptyRecord(): LearningRecord {
-  return { version: 1, answers: [], wrongIds: [] }
+  return { version: 1, answers: [], wrongIds: [], clearedStage: 0 }
 }
 
 /** 保存された文字列を記録に戻す。ない・壊れている・形式が違うときは空の記録にする */
@@ -87,6 +89,14 @@ export function addAnswer(
     wrongIds = wrongIds.filter((id) => id !== answer.questionId)
   }
   return { ...record, answers, wrongIds }
+}
+
+/** ステージを倒したことを記録する。前に倒したステージより手前なら変えない */
+export function clearStage(
+  record: LearningRecord,
+  stageId: number,
+): LearningRecord {
+  return { ...record, clearedStage: Math.max(record.clearedStage, stageId) }
 }
 
 export type TypeStats = {

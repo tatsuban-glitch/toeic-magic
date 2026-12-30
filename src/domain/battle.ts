@@ -54,12 +54,13 @@ export type BattleStatus = 'playing' | 'won' | 'lost' | 'draw'
 
 /**
  * バトルを始める。候補から最大10問を選び、選択肢を並べ替える。
- * 敵のHPは、問題が7問より少ないときは問題数に合わせる（全問正解なら倒せるようにする）。
+ * 敵のHP（既定7、ステージごとに変わる）は、問題がそれより少ないときは問題数に合わせる（全問正解なら倒せるようにする）。
  */
 export function startBattle(
   pool: readonly Question[],
   mode: BattleMode = 'normal',
   random: Random = Math.random,
+  enemyHp: number = ENEMY_MAX_HP,
 ): BattleState {
   if (pool.length === 0) {
     throw new Error('出題できる問題がない')
@@ -67,7 +68,7 @@ export function startBattle(
   const turns = pickQuestions(pool, MAX_QUESTIONS, random).map((q) =>
     presentQuestion(q, random),
   )
-  const enemyMaxHp = Math.min(ENEMY_MAX_HP, turns.length)
+  const enemyMaxHp = Math.min(enemyHp, turns.length)
   return {
     mode,
     turns,

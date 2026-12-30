@@ -44,6 +44,12 @@ function answerWrongly() {
   fireEvent.click(button!)
 }
 
+/** ホームから「バトル開始」→ ステージ1 を選ぶ */
+function startStage1() {
+  fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+  fireEvent.click(screen.getByRole('button', { name: /ステージ1/ }))
+}
+
 function proceed() {
   fireEvent.click(screen.getByRole('button', { name: /次へ|結果を見る/ }))
 }
@@ -65,10 +71,10 @@ describe('App', () => {
 
   it('バトルを始めると、HPと1問目の4択を表示する', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     expect(screen.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
       'aria-valuenow',
-      '7',
+      '5',
     )
     expect(screen.getByRole('meter', { name: '自分のHP' })).toHaveAttribute(
       'aria-valuenow',
@@ -80,13 +86,13 @@ describe('App', () => {
 
   it('正解すると解説が出て、敵のHPが減る', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     answerCorrectly()
     expect(screen.getByRole('status')).toHaveTextContent('正解')
     expect(screen.getByText(/正しい答え/)).toBeInTheDocument()
     expect(screen.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
       'aria-valuenow',
-      '6',
+      '4',
     )
     proceed()
     expect(screen.getByText('2 / 10 問目')).toBeInTheDocument()
@@ -94,7 +100,7 @@ describe('App', () => {
 
   it('不正解だと自分のHPが減る', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     answerWrongly()
     expect(screen.getByRole('status')).toHaveTextContent('不正解')
     expect(screen.getByRole('meter', { name: '自分のHP' })).toHaveAttribute(
@@ -103,9 +109,9 @@ describe('App', () => {
     )
   })
 
-  it('続けて正解するとコンボで攻撃が強くなり、5問で勝利する。もう一度・ホームへを選べる', () => {
+  it('続けて正解するとコンボで攻撃が強くなり、ステージ1は4問で勝利する。もう一度を選べる', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     answerCorrectly()
     proceed()
     answerCorrectly()
@@ -117,12 +123,11 @@ describe('App', () => {
     )
     expect(screen.getByText('3コンボ！ 攻撃力アップ')).toBeInTheDocument()
     proceed()
-    for (let i = 0; i < 2; i++) {
-      answerCorrectly()
-      proceed()
-    }
+    // ステージ1の敵はHP5。ダメージ 1, 1, 2, 2 で4問目に倒す
+    answerCorrectly()
+    proceed()
     expect(screen.getByRole('heading', { name: '勝利！' })).toBeInTheDocument()
-    expect(screen.getByText('5 / 5')).toBeInTheDocument()
+    expect(screen.getByText('4 / 4')).toBeInTheDocument()
     expect(screen.getByText('100%')).toBeInTheDocument()
 
     fireEvent.click(screen.getByRole('button', { name: 'もう一度' }))
@@ -131,7 +136,7 @@ describe('App', () => {
 
   it('4問まちがえると敗北の結果画面になり、ホームへ戻れる', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     for (let i = 0; i < 4; i++) {
       answerWrongly()
       proceed()
@@ -147,7 +152,7 @@ describe('App', () => {
 
   it('回答を学習記録に保存し、記録画面で単語・文法別に表示する', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     answerCorrectly()
     proceed()
     answerWrongly()
@@ -214,7 +219,7 @@ describe('App', () => {
 
   it('復習では間違えた問題だけが出て、正解すると一覧から外れる', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     for (let i = 0; i < 4; i++) {
       answerWrongly()
       proceed()
@@ -248,7 +253,7 @@ describe('App', () => {
 
   it('復習で一部だけ正解すると、まちがえた問題は一覧に残る', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     for (let i = 0; i < 4; i++) {
       answerWrongly()
       proceed()
@@ -266,7 +271,7 @@ describe('App', () => {
 
   it('バトルでは敵の姿と名前を表示する', () => {
     renderApp()
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     expect(
       screen.getByRole('img', { name: '霧のスライム' }),
     ).toBeInTheDocument()
@@ -283,8 +288,70 @@ describe('App', () => {
     expect(localStorage.getItem('toeic-magic:sound')).toBe('on')
 
     // 音がオンでも、音を鳴らせない環境（テスト環境）で止まらない
-    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    startStage1()
     answerCorrectly()
     expect(screen.getByRole('status')).toHaveTextContent('正解')
+  })
+
+  it('ステージ1を倒すと次のステージが解放され、結果画面から進める', () => {
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    expect(screen.getByRole('button', { name: /ステージ2/ })).toBeDisabled()
+    fireEvent.click(screen.getByRole('button', { name: /ステージ1/ }))
+    for (let i = 0; i < 4; i++) {
+      answerCorrectly()
+      proceed()
+    }
+    expect(
+      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').clearedStage,
+    ).toBe(1)
+
+    fireEvent.click(
+      screen.getByRole('button', { name: '次のステージへ（森のゴブリン）' }),
+    )
+    expect(
+      screen.getByRole('img', { name: '森のゴブリン' }),
+    ).toBeInTheDocument()
+    expect(screen.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
+      'aria-valuenow',
+      '6',
+    )
+  })
+
+  it('ボスを倒すと全ステージクリアになる', () => {
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({
+        version: 1,
+        answers: [],
+        wrongIds: [],
+        clearedStage: 4,
+      }),
+    )
+    renderApp()
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    fireEvent.click(screen.getByRole('button', { name: /ステージ5/ }))
+    // HP9：ダメージ 1, 1, 2, 2, 2, 2 で6問目に倒す
+    for (let i = 0; i < 6; i++) {
+      answerCorrectly()
+      proceed()
+    }
+    expect(
+      screen.getByText('全ステージクリア！ すべての敵を倒した'),
+    ).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /次のステージへ/ })).toBeNull()
+  })
+
+  it('負けたときは次のステージに進めない', () => {
+    renderApp()
+    startStage1()
+    for (let i = 0; i < 4; i++) {
+      answerWrongly()
+      proceed()
+    }
+    expect(screen.queryByRole('button', { name: /次のステージへ/ })).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
+    fireEvent.click(screen.getByRole('button', { name: 'バトル開始' }))
+    expect(screen.getByRole('button', { name: /ステージ2/ })).toBeDisabled()
   })
 })

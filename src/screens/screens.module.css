@@ -268,3 +268,55 @@
   font-size: 0.875rem;
   font-weight: bold;
 }
+
+.stageList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'no meta'
+    'name meta';
+  align-items: center;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.stage:disabled {
+  background: transparent;
+  color: var(--color-muted);
+  cursor: not-allowed;
+}
+
+.stageNo {
+  grid-area: no;
+  font-size: 0.75rem;
+  color: var(--color-muted);
+}
+
+.stageName {
+  grid-area: name;
+  font-size: 1.0625rem;
+  font-weight: bold;
+}
+
+.stageMeta {
+  grid-area: meta;
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+}
