@@ -167,3 +167,4 @@ PRごとにGitHub Actionsで、Lint、型チェック、単体テスト、ビル
 | --- | --- | --- |
 | 2026-12-20 | LintをESLintからoxlintに変更。Node.jsを24から26に変更 | 実装開始時点でViteの雛形がTypeScript 7を使い、ESLintのTypeScript対応（typescript-eslint）がTypeScript 6.0までしか対応していなかったため（#19でPMが決定）。Node.jsはその時点のLTSに合わせた |
 | 2026-12-20 | クロスチェックをGemini APIの呼び出しで自動化（`questions:crosscheck`）。手作業の貼り付けは予備の手順として残す | 20問ごとの貼り付けと保存を約8回くり返す手間をなくすため（#37でPMが決定）。抜き取り確認は人が行うまま変えない |
+| 2026-12-30 | 敵の絵をGemini API（Nano Banana、gemini-nano-banana-3）で生成し、WebPに縮めて同梱する（`art:generate`・`art:optimize`）。指示文は content/art/prompts.json | PMの要望「絵をもっとポップに」（#62）。費用の上限はPMが2ドルと決め、スクリプトで記録・制限する。遊ぶときはAPIを呼ばない |

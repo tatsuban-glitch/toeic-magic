@@ -1,3 +1,8 @@
+import dragon from '../assets/enemies/dragon.webp'
+import goblin from '../assets/enemies/goblin.webp'
+import golem from '../assets/enemies/golem.webp'
+import mage from '../assets/enemies/mage.webp'
+import slime from '../assets/enemies/slime.webp'
 import styles from './Enemy.module.css'
 
 export type EnemyKind = 'slime' | 'goblin' | 'golem' | 'mage' | 'dragon'
@@ -12,7 +17,13 @@ type Props = {
   defeated: boolean
 }
 
-/** 敵の姿。キャラクターの絵は使わず、図形のシルエットで表す */
+/**
+ * 敵の絵（#62）。Gemini API（Nano Banana）で生成し、scripts/optimize-art.ts で縮めたもの。
+ * 指示文は content/art/prompts.json。
+ */
+const ART: Record<EnemyKind, string> = { slime, goblin, golem, mage, dragon }
+
+/** 絵がないときの予備：図形のシルエット */
 function Shape({ kind }: { kind: EnemyKind }) {
   switch (kind) {
     case 'slime':
@@ -78,14 +89,25 @@ export function Enemy({ kind, name, hit, damage, defeated }: Props) {
     .join(' ')
   return (
     <div className={styles.stage}>
-      <svg
-        className={classes}
-        viewBox="0 0 120 100"
-        role="img"
-        aria-label={name}
-      >
-        <Shape kind={kind} />
-      </svg>
+      {ART[kind] ? (
+        <img
+          className={`${classes} ${styles.art}`}
+          src={ART[kind]}
+          alt={name}
+          width={384}
+          height={384}
+          draggable={false}
+        />
+      ) : (
+        <svg
+          className={classes}
+          viewBox="0 0 120 100"
+          role="img"
+          aria-label={name}
+        >
+          <Shape kind={kind} />
+        </svg>
+      )}
       {hit && (
         <>
           <span className={styles.bolt} aria-hidden="true" />
