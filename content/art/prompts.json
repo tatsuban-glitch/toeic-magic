@@ -6,5 +6,14 @@
     "golem": "A stone golem: chunky body made of rounded grey and sand-colored rocks with moss patches, glowing amber eyes, sturdy and slightly grumpy. Stage 3.",
     "mage": "A shadow mage: a small figure in a deep purple hooded robe with star patterns, face hidden in shadow except glowing yellow eyes, holding a crooked staff with a floating crystal. Stage 4, mysterious.",
     "dragon": "An ancient dragon boss: chubby but majestic red and gold dragon with small wings, curved horns, a gem on its forehead, confident pose. Stage 5, the final boss, looks the strongest but still cute."
+  },
+  "title": "Title emblem illustration for a casual mobile English-vocabulary fantasy quiz game: an open glowing magic spellbook floating in the center, with sparkling alphabet letters (A, B, C) and small stars swirling up out of its pages, a little wizard hat and a wooden wand beside it. Warm gold, purple and mint accents. Absolutely no words, no title text, no logo lettering other than the three floating single letters.",
+  "backgroundStyle": "Wide 16:9 background scenery for a cute pop fantasy mobile quiz game, in the same style as chibi monster stickers: flat vibrant colors, soft cel shading, simple rounded shapes, gentle gradients. Landscape only: no characters, no monsters, no people, no text, no UI. Keep the center and lower half calm and open so a monster can stand there, and keep detail low so overlaid text stays readable. Slightly dusky evening lighting that works under a dark translucent overlay.",
+  "backgrounds": {
+    "slime": "A misty meadow at dawn: rolling soft green hills, pale fog drifting low, a few round bushes and tiny flowers, a pastel sky.",
+    "goblin": "A deep friendly forest: tall rounded trees, mushrooms, leafy undergrowth, beams of light through the canopy, a small dirt clearing in the middle.",
+    "golem": "A rocky canyon ruin: sandstone cliffs, crumbling stone pillars with moss, scattered round boulders, a warm amber sky.",
+    "mage": "A night tower library: a circular stone room with tall bookshelves, floating candles, a big round window showing stars and a crescent moon, purple and indigo tones.",
+    "dragon": "A volcanic mountain summit at dusk: dark red and gold sky, distant glowing lava rivers, jagged but rounded peaks, floating embers, a flat stone plateau in the middle."
   }
 }
