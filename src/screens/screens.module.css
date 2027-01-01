@@ -597,3 +597,16 @@
   color: var(--color-muted);
   font-size: 0.75rem;
 }
+
+/* 前に間違えた問題の印（#87） */
+.reviewMark {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  background: rgb(126 200 255 / 0.18);
+  color: #a8dbff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  white-space: nowrap;
+}

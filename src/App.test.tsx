@@ -172,7 +172,7 @@ describe('App', () => {
 
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
     expect(saved.answers).toHaveLength(2)
-    expect(saved.wrongIds).toHaveLength(1)
+    expect(Object.keys(saved.reviews)).toHaveLength(1)
 
     // ブラウザを開き直しても残っている
     cleanupAndRender()
@@ -229,20 +229,21 @@ describe('App', () => {
     expect(screen.getByText(/間違えた問題がまだないので/)).toBeInTheDocument()
   })
 
-  it('復習では間違えた問題だけが出て、正解すると一覧から外れる', () => {
+  it('復習では今日が復習日の問題が出て、正解すると次の復習日がのびる', () => {
     renderApp()
     startStage1()
     for (let i = 0; i < 4; i++) {
       answerWrongly()
       proceed()
     }
-    const wrongPrompts = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
-      .wrongIds as string[]
-    expect(wrongPrompts).toHaveLength(4)
+    const reviews = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
+      .reviews as Record<string, { box: number }>
+    expect(Object.values(reviews).map((r) => r.box)).toEqual([0, 0, 0, 0])
     fireEvent.click(screen.getByRole('button', { name: 'ホームへ' }))
 
     fireEvent.click(screen.getByRole('button', { name: '復習（4問）' }))
     expect(screen.getByText('復習モード ・ 1 / 4 問目')).toBeInTheDocument()
+    expect(screen.getByText(/✓ 前に間違えた問題/)).toBeInTheDocument()
     // 4問しかないので、敵のHPも4になる
     expect(screen.getByRole('meter', { name: '敵のHP' })).toHaveAttribute(
       'aria-valuenow',
@@ -254,16 +255,18 @@ describe('App', () => {
       proceed()
     }
     expect(screen.getByRole('heading', { name: '勝利！' })).toBeInTheDocument()
-    expect(
-      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
-    ).toEqual([])
+    const after = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
+      .reviews as Record<string, { box: number }>
+    // 段階1：1日後にもう一度
+    expect(Object.values(after).map((r) => r.box)).toEqual([1, 1, 1, 1])
 
-    // 一覧が空なので、もう一度を押すとホームへ戻る
+    // 今日の復習はもうないので、もう一度を押すとホームへ戻り、次の復習日が出る
     fireEvent.click(screen.getByRole('button', { name: 'もう一度' }))
     expect(screen.getByRole('button', { name: '復習（0問）' })).toBeDisabled()
+    expect(screen.getByText(/次の復習は .*（4問）/)).toBeInTheDocument()
   })
 
-  it('復習で一部だけ正解すると、まちがえた問題は一覧に残る', () => {
+  it('復習で一部だけ正解すると、まちがえた問題は今日の復習に残る', () => {
     renderApp()
     startStage1()
     for (let i = 0; i < 4; i++) {
@@ -276,9 +279,9 @@ describe('App', () => {
     proceed()
     answerWrongly()
     proceed()
-    expect(
-      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
-    ).toHaveLength(3)
+    const reviews = JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}')
+      .reviews as Record<string, { box: number }>
+    expect(Object.values(reviews).filter((r) => r.box === 0)).toHaveLength(3)
   })
 
   it('バトルでは敵の姿と名前を表示する', () => {
@@ -487,7 +490,9 @@ describe('App', () => {
     expect(await screen.findByText('記録を戻した')).toBeInTheDocument()
     expect(screen.getByText('4問')).toBeInTheDocument()
     expect(
-      JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').wrongIds,
+      Object.keys(
+        JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '{}').reviews,
+      ),
     ).toHaveLength(4)
   })
 

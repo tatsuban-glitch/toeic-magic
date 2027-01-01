@@ -9,6 +9,7 @@ import {
 } from '../domain/battle.ts'
 import { ItemArt } from '../components/ItemArt.tsx'
 import type { Item } from '../domain/gear.ts'
+import { MASTERED, type Reviews, boxLabel } from '../domain/srs.ts'
 import { Explanation } from './Explanation.tsx'
 import styles from './screens.module.css'
 
@@ -21,6 +22,8 @@ type Props = {
   enemy?: EnemyInfo
   /** 連れているペット（#84） */
   pet?: Item
+  /** 前に間違えた問題の印に使う（#87） */
+  reviews?: Reviews
   onAnswer: (selectedIndex: number) => void
   onNext: () => void
   onFinish: () => void
@@ -30,6 +33,7 @@ export function BattleScreen({
   battle,
   enemy = DEFAULT_ENEMY,
   pet,
+  reviews = {},
   onAnswer,
   onNext,
   onFinish,
@@ -39,6 +43,7 @@ export function BattleScreen({
   const finished = battleStatus(battle) !== 'playing'
   const lastAnswer = answered ? battle.answers[battle.index] : undefined
   const { question } = turn
+  const review = reviews[question.id]
   const damaged =
     lastAnswer !== undefined && !lastAnswer.correct && !lastAnswer.blocked
 
@@ -90,6 +95,15 @@ export function BattleScreen({
       <section className={styles.question} aria-label="問題">
         <p className={styles.kind}>
           {question.type === 'word' ? '単語の意味' : '文法（空所に入る語）'}
+          {review && review.box < MASTERED && (
+            <span className={styles.reviewMark}>
+              ✓ 前に間違えた問題（
+              {review.box === 0
+                ? '復習1回目'
+                : boxLabel(review.box).replace('に復習', 'の復習')}
+              ）
+            </span>
+          )}
         </p>
         <p className={styles.prompt}>{question.prompt}</p>
       </section>

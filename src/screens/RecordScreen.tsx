@@ -6,6 +6,8 @@ type Props = {
   summary: RecordSummary
   onClear: () => void
   onHome: () => void
+  /** 忘却曲線の欄（#87） */
+  curve?: ReactNode
   /** 復活の呪文の欄（#82） */
   transfer?: ReactNode
 }
@@ -14,7 +16,13 @@ function percent(stats: TypeStats): string {
   return stats.answered === 0 ? '—' : `${Math.round(stats.accuracy * 100)}%`
 }
 
-export function RecordScreen({ summary, onClear, onHome, transfer }: Props) {
+export function RecordScreen({
+  summary,
+  onClear,
+  onHome,
+  curve,
+  transfer,
+}: Props) {
   const [confirming, setConfirming] = useState(false)
   const rows = [
     { label: '単語', stats: summary.word },
@@ -42,10 +50,11 @@ export function RecordScreen({ summary, onClear, onHome, transfer }: Props) {
       ))}
       <dl className={styles.stats}>
         <div className={styles.wide}>
-          <dt>間違えた問題</dt>
+          <dt>復習中の問題</dt>
           <dd>{summary.wrongCount}問</dd>
         </div>
       </dl>
+      {curve}
       <p className={styles.note}>
         記録はこのブラウザの中だけに保存され、外部には送信されません。
       </p>

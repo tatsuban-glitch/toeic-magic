@@ -23,6 +23,8 @@ import {
 } from './domain/progress.ts'
 import { REVIEW_ENEMY, type Stage, nextStage } from './domain/stages.ts'
 import { Profile } from './components/Profile.tsx'
+import { ForgettingCurve } from './components/ForgettingCurve.tsx'
+import { type Reviews, dueIds, nextDue, shortDate } from './domain/srs.ts'
 import { itemById, totalEffect } from './domain/gear.ts'
 import { GachaScreen } from './screens/GachaScreen.tsx'
 import { GearScreen } from './screens/GearScreen.tsx'
@@ -56,6 +58,8 @@ type Fight = {
   stage?: Stage
   xpAtStart: number
   stonesAtStart: number
+  /** バトルを始めたときの復習の記録（前に間違えた問題の印に使う） */
+  reviewsAtStart: Reviews
 }
 
 type Screen =
@@ -123,7 +127,7 @@ function App({
         correct: latest.correct,
         at: new Date().toISOString(),
       },
-      battle.mode,
+      today(),
     )
     nextRecord = addProgress(nextRecord, today(), latest)
     if (stage && battleStatus(next) === 'won') {
@@ -139,7 +143,9 @@ function App({
     setScreen({ ...fight, name: 'battle', battle: next })
   }
 
-  const reviewQuestions = reviewPool(questions, record.wrongIds)
+  // 忘却曲線で、今日が復習日の問題（#87）
+  const reviewQuestions = reviewPool(questions, dueIds(record.reviews, today()))
+  const next = nextDue(record.reviews, today())
 
   const startStage = (stage: Stage) =>
     setScreen({
@@ -156,6 +162,7 @@ function App({
       stage,
       xpAtStart: record.xp,
       stonesAtStart: record.stones,
+      reviewsAtStart: record.reviews,
     })
 
   const startReview = () => {
@@ -173,6 +180,7 @@ function App({
       ),
       xpAtStart: record.xp,
       stonesAtStart: record.stones,
+      reviewsAtStart: record.reviews,
     })
   }
 
@@ -183,6 +191,9 @@ function App({
       return (
         <HomeScreen
           reviewCount={reviewQuestions.length}
+          nextReview={
+            next ? `${shortDate(next.date)}（${next.count}問）` : undefined
+          }
           sound={sound}
           onToggleSound={toggleSound}
           onStart={() => setScreen({ name: 'stages' })}
@@ -221,6 +232,7 @@ function App({
       return (
         <BattleScreen
           pet={pet}
+          reviews={screen.reviewsAtStart}
           battle={battle}
           enemy={stage ?? REVIEW_ENEMY}
           onAnswer={(i) => handleAnswer(screen, i)}
@@ -279,6 +291,7 @@ function App({
       return (
         <SpellbookScreen
           learned={learnedQuestions(questions, record.answers)}
+          reviews={record.reviews}
           totalWord={questions.filter((q) => q.type === 'word').length}
           totalGrammar={questions.filter((q) => q.type === 'grammar').length}
           onHome={goHome}
@@ -288,6 +301,7 @@ function App({
       return (
         <RecordScreen
           summary={summarizeRecord(record)}
+          curve={<ForgettingCurve reviews={record.reviews} today={today()} />}
           onClear={() => {
             clearRecord()
             setRecord(emptyRecord())

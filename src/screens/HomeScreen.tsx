@@ -5,6 +5,8 @@ import styles from './screens.module.css'
 type Props = {
   /** 復習できる（間違えた）問題の数 */
   reviewCount: number
+  /** 次の復習日と数（今日の復習がないとき表示する、#87） */
+  nextReview?: string
   /** 効果音がオンか */
   sound: boolean
   onToggleSound: () => void
@@ -20,6 +22,7 @@ type Props = {
 
 export function HomeScreen({
   reviewCount,
+  nextReview,
   sound,
   onToggleSound,
   onStart,
@@ -61,7 +64,9 @@ export function HomeScreen({
       </button>
       {reviewCount === 0 && (
         <p id="review-note" className={styles.note}>
-          間違えた問題がまだないので、復習はできません。バトルで間違えた問題が、ここに出てきます。
+          {nextReview
+            ? `今日復習する問題はない。次の復習は ${nextReview}。忘却曲線にそって、覚え直すのにちょうどよい日に出てくる。`
+            : '間違えた問題がまだないので、復習はできません。バトルで間違えた問題が、ここに出てきます。'}
         </p>
       )}
       {onGacha && (

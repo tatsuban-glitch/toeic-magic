@@ -62,12 +62,23 @@ describe('parseRecord', () => {
     const record = {
       version: 1,
       answers: [ok('w-0001')],
-      wrongIds: ['g-0002'],
+      wrongIds: [],
       clearedStage: 2,
+      reviews: { 'g-0002': { box: 2, due: '2027-01-04', misses: 1 } },
     }
     expect(parseRecord(JSON.stringify(record))).toEqual({
       ...emptyRecord(),
       ...record,
+    })
+  })
+
+  it('古い記録の「間違えた問題の一覧」は、すぐ復習できる問題として引き継ぐ', () => {
+    const old = { version: 1, answers: [], wrongIds: ['w-0001', 'g-0002'] }
+    const record = parseRecord(JSON.stringify(old))
+    expect(record.wrongIds).toEqual([])
+    expect(record.reviews).toEqual({
+      'w-0001': { box: 0, due: '', misses: 1 },
+      'g-0002': { box: 0, due: '', misses: 1 },
     })
   })
 
@@ -88,7 +99,7 @@ describe('parseRecord', () => {
 describe('保存と読み込み', () => {
   it('保存した記録を読み戻せて、消すと空になる', () => {
     const storage = memoryStorage()
-    const record = addAnswer(emptyRecord(), ng('w-0001'), 'normal')
+    const record = addAnswer(emptyRecord(), ng('w-0001'), '2027-01-01')
     expect(saveRecord(record, storage)).toBe(true)
     expect(storage.getItem(STORAGE_KEY)).not.toBeNull()
     expect(loadRecord(storage)).toEqual(record)
@@ -105,24 +116,14 @@ describe('保存と読み込み', () => {
 })
 
 describe('addAnswer', () => {
-  it('回答を足し、間違えた問題を一覧に入れる（重複させない）', () => {
-    let record = addAnswer(emptyRecord(), ng('w-0001'), 'normal')
-    record = addAnswer(record, ng('w-0001'), 'normal')
-    record = addAnswer(record, ok('g-0001'), 'normal')
+  it('回答を足し、間違えた問題に印を付ける（今日が復習日・段階0）', () => {
+    let record = addAnswer(emptyRecord(), ng('w-0001'), '2027-01-01')
+    record = addAnswer(record, ng('w-0001'), '2027-01-01')
+    record = addAnswer(record, ok('g-0001'), '2027-01-01')
     expect(record.answers).toHaveLength(3)
-    expect(record.wrongIds).toEqual(['w-0001'])
-  })
-
-  it('復習モードで正解した問題は一覧から外す', () => {
-    const record = addAnswer(emptyRecord(), ng('w-0001'), 'normal')
-    expect(addAnswer(record, ok('w-0001'), 'review').wrongIds).toEqual([])
-  })
-
-  it('通常のバトルで正解しても、一覧からは外さない', () => {
-    const record = addAnswer(emptyRecord(), ng('w-0001'), 'normal')
-    expect(addAnswer(record, ok('w-0001'), 'normal').wrongIds).toEqual([
-      'w-0001',
-    ])
+    expect(record.reviews).toEqual({
+      'w-0001': { box: 0, due: '2027-01-01', misses: 2 },
+    })
   })
 
   it('回答は上限の件数まで残し、古いものから消す', () => {
@@ -131,14 +132,14 @@ describe('addAnswer', () => {
       ...record,
       answers: Array.from({ length: MAX_ANSWERS }, () => ok('w-0001')),
     }
-    record = addAnswer(record, ng('g-0009'), 'normal')
+    record = addAnswer(record, ng('g-0009'), '2027-01-01')
     expect(record.answers).toHaveLength(MAX_ANSWERS)
     expect(record.answers.at(-1)?.questionId).toBe('g-0009')
   })
 
   it('元の記録は変えない', () => {
     const record = emptyRecord()
-    addAnswer(record, ng('w-0001'), 'normal')
+    addAnswer(record, ng('w-0001'), '2027-01-01')
     expect(record).toEqual(emptyRecord())
   })
 })
@@ -162,7 +163,7 @@ describe('summarizeRecord', () => {
       ok('w-0004'),
       ng('g-0001'),
     ]) {
-      record = addAnswer(record, a, 'normal')
+      record = addAnswer(record, a, '2027-01-01')
     }
     expect(summarizeRecord(record)).toEqual({
       word: { answered: 4, correct: 3, accuracy: 0.75 },

@@ -60,7 +60,7 @@ test('ホームからバトルを最後まで進めて、結果と学習記録�
   // 再読み込みしても学習記録が残る
   await page.reload()
   await page.getByRole('button', { name: '学習記録' }).click()
-  await expect(page.getByText(`${wrong}問`)).toBeVisible()
+  await expect(page.getByText(`${wrong}問`, { exact: true })).toBeVisible()
   await expectNoHorizontalScroll(page)
 })
 

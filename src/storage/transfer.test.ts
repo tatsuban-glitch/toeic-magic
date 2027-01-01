@@ -11,7 +11,10 @@ function sampleRecord() {
       correct: i % 3 !== 0,
       at: `2026-12-30T10:${String(i % 60).padStart(2, '0')}:00.000Z`,
     })),
-    wrongIds: ['w-0001', 'g-0002'],
+    reviews: {
+      'w-0001': { box: 0, due: '2026-12-30', misses: 1 },
+      'g-0002': { box: 3, due: '2027-01-06', misses: 2 },
+    },
     clearedStage: 3,
   }
   record = addProgress(record, '2026-12-30', { correct: true, combo: 3 })
