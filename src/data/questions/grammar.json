@@ -4642,5 +4642,345 @@
       "point": "start は -ing を目的語にとり「～し始める」。",
       "translation": "昼食を食べているときに、突然、火災報知器が鳴り始めた。"
     }
+  },
+  {
+    "id": "g-0293",
+    "type": "grammar",
+    "prompt": "The tour guide recommended _____ the castle early in the morning.",
+    "level": 700,
+    "choices": ["visiting", "to visit", "visit", "visited"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "recommend は動名詞を目的語にとる。「～することを勧める」。",
+      "translation": "観光案内人は朝早くにその城を訪れることを勧めた。"
+    }
+  },
+  {
+    "id": "g-0294",
+    "type": "grammar",
+    "prompt": "Ms. Petrov is accustomed to _____ presentations in front of large audiences.",
+    "level": 700,
+    "choices": ["give", "giving", "given", "gave"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "be accustomed to の to は前置詞なので動名詞が続く。",
+      "translation": "ペトロフさんは大勢の聴衆の前で発表することに慣れている。"
+    }
+  },
+  {
+    "id": "g-0295",
+    "type": "grammar",
+    "prompt": "_____ by the noise from the street, the guest asked for another room.",
+    "level": 700,
+    "choices": ["Annoying", "Annoy", "Annoyed", "To annoy"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "分詞構文。客は「いらいらさせられた」側なので過去分詞。",
+      "translation": "通りからの騒音にいらいらして、その客は別の部屋を頼んだ。"
+    }
+  },
+  {
+    "id": "g-0296",
+    "type": "grammar",
+    "prompt": "There is no doubt _____ the new policy will benefit our customers.",
+    "level": 700,
+    "choices": ["which", "what", "of", "that"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "There is no doubt that ～ で「～ということは疑いない」。同格の that。",
+      "translation": "新しい方針が顧客のためになることは疑いない。"
+    }
+  },
+  {
+    "id": "g-0297",
+    "type": "grammar",
+    "prompt": "The cost of living here is three _____ as high as it was in 1990.",
+    "level": 700,
+    "choices": ["time", "timing", "times", "folds"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "倍数＋ as ～ as で「…の3倍～」。",
+      "translation": "ここの生活費は1990年の3倍高い。"
+    }
+  },
+  {
+    "id": "g-0298",
+    "type": "grammar",
+    "prompt": "Mr. Becker is not so much a manager _____ a teacher to his staff.",
+    "level": 700,
+    "choices": ["but", "as", "than", "or"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "not so much A as B で「AというよりむしろB」。",
+      "translation": "ベッカーさんは部下にとって、管理者というよりむしろ先生だ。"
+    }
+  },
+  {
+    "id": "g-0299",
+    "type": "grammar",
+    "prompt": "The old theater is going to be torn _____ next spring.",
+    "level": 700,
+    "choices": ["down", "off", "away", "apart from"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "tear down で「（建物を）取り壊す」。ここは受動態。",
+      "translation": "その古い劇場は来年の春に取り壊される予定だ。"
+    }
+  },
+  {
+    "id": "g-0300",
+    "type": "grammar",
+    "prompt": "No matter _____ busy she is, Ms. Lind always answers her e-mail.",
+    "level": 700,
+    "choices": ["what", "when", "which", "how"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "No matter how ＋形容詞で「どんなに～でも」。",
+      "translation": "リンドさんはどんなに忙しくても、必ずメールに返事をする。"
+    }
+  },
+  {
+    "id": "g-0301",
+    "type": "grammar",
+    "prompt": "The dishes at this restaurant taste _____ than they look.",
+    "level": 700,
+    "choices": ["better", "well", "best", "more good"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "taste は補語に形容詞をとる。than があるので good の比較級 better。",
+      "translation": "このレストランの料理は見た目よりおいしい。"
+    }
+  },
+  {
+    "id": "g-0302",
+    "type": "grammar",
+    "prompt": "I don't mind working late, _____ do I mind working on weekends.",
+    "level": 700,
+    "choices": ["so", "or", "either", "nor"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "否定文のあとに nor ＋助動詞＋主語で「～もまた…ない」。",
+      "translation": "遅くまで働くのはかまわないし、週末に働くのもかまわない。"
+    }
+  },
+  {
+    "id": "g-0303",
+    "type": "grammar",
+    "prompt": "The more experienced of the two engineers _____ chosen to lead the project.",
+    "level": 700,
+    "choices": ["were", "have been", "was", "are"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "主語の中心は The more experienced（1人）なので単数扱い。",
+      "translation": "2人の技術者のうち、より経験豊富なほうがその事業の責任者に選ばれた。"
+    }
+  },
+  {
+    "id": "g-0304",
+    "type": "grammar",
+    "prompt": "The suitcase was nowhere _____ found when we returned to the lobby.",
+    "level": 700,
+    "choices": ["being", "to be", "be", "been"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "be nowhere to be found で「どこにも見つからない」。",
+      "translation": "ロビーに戻ったとき、スーツケースはどこにも見当たらなかった。"
+    }
+  },
+  {
+    "id": "g-0305",
+    "type": "grammar",
+    "prompt": "Mr. Haas apologized to the client _____ having sent the wrong samples.",
+    "level": 700,
+    "choices": ["of", "for", "to", "about to"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "apologize to ＋人＋ for ＋ -ing で「～したことを人に謝る」。",
+      "translation": "ハースさんは間違った見本を送ったことを顧客に謝罪した。"
+    }
+  },
+  {
+    "id": "g-0306",
+    "type": "grammar",
+    "prompt": "The new branch manager is someone in _____ we have complete confidence.",
+    "level": 700,
+    "choices": ["whom", "who", "which", "that"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "前置詞 in の後ろで人を受ける関係代名詞は whom。have confidence in ～「～を信頼している」。",
+      "translation": "新しい支店長は、私たちが全面的に信頼している人だ。"
+    }
+  },
+  {
+    "id": "g-0307",
+    "type": "grammar",
+    "prompt": "It is no use _____ about the weather on the day of the event.",
+    "level": 700,
+    "choices": ["to be complained", "complain", "complained", "complaining"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "It is no use ＋ -ing で「～しても無駄だ」。",
+      "translation": "行事当日の天気について不平を言っても無駄だ。"
+    }
+  },
+  {
+    "id": "g-0308",
+    "type": "grammar",
+    "prompt": "The workers went on strike, demanding that their wages _____ raised.",
+    "level": 700,
+    "choices": ["are", "were", "be", "will be"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "demand that の節では動詞の原形を使う（仮定法現在）。",
+      "translation": "労働者たちは賃上げを要求してストライキに入った。"
+    }
+  },
+  {
+    "id": "g-0309",
+    "type": "grammar",
+    "prompt": "Ms. Abe arrived at the station only _____ that her train had already left.",
+    "level": 700,
+    "choices": ["finding", "found", "to find", "find"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "only to ＋動詞の原形で「結局～しただけだった」という結果を表す。",
+      "translation": "安部さんは駅に着いたが、列車はすでに出たあとだった。"
+    }
+  },
+  {
+    "id": "g-0310",
+    "type": "grammar",
+    "prompt": "The store offers free parking, _____ is a big advantage in this area.",
+    "level": 700,
+    "choices": ["that", "what", "it", "which"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "カンマのあとで前の内容全体を受ける関係代名詞は which。",
+      "translation": "その店には無料の駐車場があり、それはこの地域では大きな利点だ。"
+    }
+  },
+  {
+    "id": "g-0311",
+    "type": "grammar",
+    "prompt": "It was _____ a difficult question that none of the students could answer it.",
+    "level": 700,
+    "choices": ["such", "so", "very", "too"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "such ＋ a ＋形容詞＋名詞＋ that で「とても…なので」。so なら so difficult a question の語順になる。",
+      "translation": "とても難しい問題だったので、答えられた生徒は一人もいなかった。"
+    }
+  },
+  {
+    "id": "g-0312",
+    "type": "grammar",
+    "prompt": "Mr. Costa had difficulty _____ a parking space near the stadium.",
+    "level": 700,
+    "choices": ["to find", "finding", "found", "find"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "have difficulty ＋ -ing で「～するのに苦労する」。",
+      "translation": "コスタさんは競技場の近くで駐車場所を見つけるのに苦労した。"
+    }
   }
 ]
