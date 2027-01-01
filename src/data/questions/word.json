@@ -7663,5 +7663,410 @@
         "ja": "その自動車会社は金曜日に最新型を公開した。"
       }
     }
+  },
+  {
+    "id": "w-0424",
+    "type": "word",
+    "prompt": "adept",
+    "level": 800,
+    "choices": ["不慣れな", "採用された", "無関心な", "熟練した"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "She is adept at handling difficult clients.",
+        "ja": "彼女は難しい顧客への対応に熟練している。"
+      }
+    }
+  },
+  {
+    "id": "w-0425",
+    "type": "word",
+    "prompt": "alleviate",
+    "level": 800,
+    "choices": ["悪化させる", "軽減する", "主張する", "割り当てる"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new road will alleviate traffic in the city center.",
+        "ja": "新しい道路は市中心部の交通を緩和するだろう。"
+      }
+    }
+  },
+  {
+    "id": "w-0426",
+    "type": "word",
+    "prompt": "astute",
+    "level": 800,
+    "choices": ["鈍感な", "誠実な", "抜け目のない", "頑固な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The astute investor sold her shares before the market fell.",
+        "ja": "その抜け目のない投資家は、市場が下落する前に株を売った。"
+      }
+    }
+  },
+  {
+    "id": "w-0427",
+    "type": "word",
+    "prompt": "brisk",
+    "level": 800,
+    "choices": ["活発な", "停滞した", "壊れやすい", "危険な"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Sales of umbrellas were brisk during the rainy season.",
+        "ja": "雨期の間、傘の売れ行きは活発だった。"
+      }
+    }
+  },
+  {
+    "id": "w-0428",
+    "type": "word",
+    "prompt": "caliber",
+    "level": 800,
+    "choices": ["誤差", "力量", "暦", "費用"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "It is hard to find an engineer of her caliber.",
+        "ja": "彼女ほどの力量の技術者を見つけるのは難しい。"
+      }
+    }
+  },
+  {
+    "id": "w-0429",
+    "type": "word",
+    "prompt": "compelling",
+    "level": 800,
+    "choices": ["退屈な", "任意の", "不明瞭な", "説得力のある"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The team made a compelling case for more funding.",
+        "ja": "チームは資金の増額について説得力のある主張をした。"
+      }
+    }
+  },
+  {
+    "id": "w-0430",
+    "type": "word",
+    "prompt": "concession",
+    "level": 800,
+    "choices": ["結論", "要求", "譲歩", "秘密"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Both sides made concessions to reach an agreement.",
+        "ja": "双方は合意に達するために譲歩した。"
+      }
+    }
+  },
+  {
+    "id": "w-0431",
+    "type": "word",
+    "prompt": "constituent",
+    "level": 800,
+    "choices": ["構成要素", "憲法", "相談役", "結果"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Salt is a major constituent of this product.",
+        "ja": "塩はこの製品の主な構成要素だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0432",
+    "type": "word",
+    "prompt": "deem",
+    "level": 800,
+    "choices": ["見なす", "薄暗くする", "救い出す", "禁じる"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The bridge was deemed unsafe by the inspectors.",
+        "ja": "その橋は検査官によって安全でないと見なされた。"
+      }
+    }
+  },
+  {
+    "id": "w-0433",
+    "type": "word",
+    "prompt": "dwindle",
+    "level": 800,
+    "choices": ["急増する", "揺れる", "居住する", "次第に減る"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Our supply of paper is dwindling.",
+        "ja": "紙の在庫が次第に減っている。"
+      }
+    }
+  },
+  {
+    "id": "w-0434",
+    "type": "word",
+    "prompt": "enact",
+    "level": 800,
+    "choices": ["廃案にする", "制定する", "交換する", "誇張する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The government enacted a new labor law.",
+        "ja": "政府は新しい労働法を制定した。"
+      }
+    }
+  },
+  {
+    "id": "w-0435",
+    "type": "word",
+    "prompt": "entail",
+    "level": 800,
+    "choices": ["除外する", "楽しませる", "伴う", "委任する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The job entails frequent travel abroad.",
+        "ja": "その仕事は頻繁な海外出張を伴う。"
+      }
+    }
+  },
+  {
+    "id": "w-0436",
+    "type": "word",
+    "prompt": "erroneous",
+    "level": 800,
+    "choices": ["誤った", "正確な", "巨大な", "有名な"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The invoice contained erroneous charges.",
+        "ja": "その請求書には誤った請求が含まれていた。"
+      }
+    }
+  },
+  {
+    "id": "w-0437",
+    "type": "word",
+    "prompt": "exacerbate",
+    "level": 800,
+    "choices": ["改善する", "正確に測る", "免除する", "悪化させる"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The strike exacerbated the shortage of parts.",
+        "ja": "ストライキは部品不足を悪化させた。"
+      }
+    }
+  },
+  {
+    "id": "w-0438",
+    "type": "word",
+    "prompt": "impartial",
+    "level": 800,
+    "choices": ["偏った", "公平な", "部分的な", "忍耐強い"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We need an impartial judge for the contest.",
+        "ja": "その大会には公平な審査員が必要だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0439",
+    "type": "word",
+    "prompt": "lavish",
+    "level": 800,
+    "choices": ["質素な", "洗える", "豪華な", "狭い"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The company held a lavish party for its clients.",
+        "ja": "その会社は顧客のために豪華なパーティーを開いた。"
+      }
+    }
+  },
+  {
+    "id": "w-0440",
+    "type": "word",
+    "prompt": "novice",
+    "level": 800,
+    "choices": ["初心者", "達人", "小説家", "近所の人"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "This camera is easy to use even for a novice.",
+        "ja": "このカメラは初心者にも使いやすい。"
+      }
+    }
+  },
+  {
+    "id": "w-0441",
+    "type": "word",
+    "prompt": "pinpoint",
+    "level": 800,
+    "choices": [
+      "見落とす",
+      "正確に突き止める",
+      "針で留める",
+      "大まかに見積もる"
+    ],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Engineers pinpointed the cause of the leak.",
+        "ja": "技術者は漏れの原因を正確に突き止めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0442",
+    "type": "word",
+    "prompt": "reluctant",
+    "level": 800,
+    "choices": ["熱心な", "信頼できる", "関連のある", "気が進まない"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "He was reluctant to sign the contract.",
+        "ja": "彼はその契約書に署名するのに気が進まなかった。"
+      }
+    }
+  },
+  {
+    "id": "w-0443",
+    "type": "word",
+    "prompt": "yield",
+    "level": 800,
+    "choices": ["禁止する", "叫ぶ", "産出する", "保管する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The investment yielded a high return.",
+        "ja": "その投資は高い収益を生んだ。"
+      }
+    }
   }
 ]
