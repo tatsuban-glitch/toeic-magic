@@ -1,0 +1,347 @@
+[
+  {
+    "id": "g-0213",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The manager spoke slowly so as _____ confuse the new interns.",
+    "choices": ["to not be", "not to", "not", "don't"],
+    "answer": 1,
+    "explanation": {
+      "point": "so as not to ＋動詞の原形で「～しないように」。",
+      "translation": "部長は新しい実習生を混乱させないように、ゆっくり話した。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0214",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Ms. Hale was made _____ the entire report because of one mistake.",
+    "choices": ["to rewrite", "rewrite", "rewriting", "rewrote"],
+    "answer": 0,
+    "explanation": {
+      "point": "使役の make は受動態になると be made to ＋動詞の原形になる。",
+      "translation": "ヘールさんは1つの間違いのために報告書全体を書き直させられた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0215",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Of the three delivery services, Swift Express is the _____ expensive.",
+    "choices": ["less", "fewest", "least", "fewer"],
+    "answer": 2,
+    "explanation": {
+      "point": "3つの中での比較で the があるので最上級。the least ＋形容詞で「最も…でない」。",
+      "translation": "3つの配送サービスの中で、スウィフト・エクスプレスが最も安い。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0216",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "I regret _____ you that your application was not successful.",
+    "choices": ["inform", "informed", "to informing", "to inform"],
+    "answer": 3,
+    "explanation": {
+      "point": "regret to inform you that ～ で「残念ながら～をお知らせします」。",
+      "translation": "残念ながら、あなたの応募は不採用となったことをお知らせします。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0217",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "_____ of the information in this brochure is out of date.",
+    "choices": ["Many", "Few", "Much", "Several"],
+    "answer": 2,
+    "explanation": {
+      "point": "information は数えられない名詞なので Much of で受ける。動詞も単数の is。",
+      "translation": "この冊子の情報の多くは古くなっている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0218",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Mr. Singh is used to handling complaints, _____ he rarely gets upset.",
+    "choices": ["so", "but", "or", "nor"],
+    "answer": 0,
+    "explanation": {
+      "point": "前半が理由、後半が結果なので so。",
+      "translation": "シンさんは苦情の対応に慣れているので、めったに取り乱さない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0219",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The new chairs are superior _____ the old ones in both comfort and design.",
+    "choices": ["than", "to", "from", "over"],
+    "answer": 1,
+    "explanation": {
+      "point": "superior は than ではなく to をとる。",
+      "translation": "新しい椅子は、快適さでもデザインでも古いものより優れている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0220",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Employees are prevented _____ accessing the files without a password.",
+    "choices": ["to", "for", "against", "from"],
+    "answer": 3,
+    "explanation": {
+      "point": "prevent ＋人＋ from ＋ -ing で「人が～するのを防ぐ」。ここはその受動態。",
+      "translation": "従業員はパスワードなしではファイルを開けないようになっている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0221",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The reason _____ the flight was canceled has not been explained.",
+    "choices": ["which", "what", "why", "whose"],
+    "answer": 2,
+    "explanation": {
+      "point": "the reason why ＋主語＋動詞で「～した理由」。",
+      "translation": "その便が欠航になった理由は説明されていない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0222",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "If I _____ you, I would accept the offer immediately.",
+    "choices": ["am", "will be", "have been", "were"],
+    "answer": 3,
+    "explanation": {
+      "point": "現在の事実に反する仮定なので仮定法過去。be 動詞は were を使う。",
+      "translation": "私があなたなら、すぐにその申し出を受けるだろう。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0223",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The letter was _____ to the wrong department by mistake.",
+    "choices": ["sending", "sent", "send", "sender"],
+    "answer": 1,
+    "explanation": {
+      "point": "be 動詞＋過去分詞の受動態。「送られた」。",
+      "translation": "その手紙は誤って別の部署に送られた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0224",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "All of the candidates were qualified, but _____ had experience in overseas sales.",
+    "choices": ["none", "neither", "nobody", "nothing"],
+    "answer": 0,
+    "explanation": {
+      "point": "3人以上について「誰も～ない」は none (of them)。neither は2人のときに使う。",
+      "translation": "候補者は全員資格を満たしていたが、海外営業の経験がある人は一人もいなかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0225",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The consultant advised us _____ too much money on advertising.",
+    "choices": ["not to spend", "not spend", "don't spend", "not spending"],
+    "answer": 0,
+    "explanation": {
+      "point": "advise ＋人＋ not to ＋動詞の原形で「人に～しないよう助言する」。",
+      "translation": "コンサルタントは、広告にお金を使いすぎないよう私たちに助言した。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0226",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Our sales in Asia have doubled, _____ those in Europe have remained flat.",
+    "choices": ["during", "while", "despite", "unless"],
+    "answer": 1,
+    "explanation": {
+      "point": "対比を表す接続詞 while「一方で」。during と despite は前置詞なので節を続けられない。",
+      "translation": "アジアでの売上は2倍になったが、一方でヨーロッパの売上は横ばいだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0227",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The guide spoke loudly enough for everyone _____ her.",
+    "choices": ["hearing", "hear", "heard", "to hear"],
+    "answer": 3,
+    "explanation": {
+      "point": "enough for ＋人＋ to ＋動詞の原形で「人が～できるほど十分に」。",
+      "translation": "案内人は、全員に聞こえるくらい大きな声で話した。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0228",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "It is essential that every visitor _____ a name tag at all times.",
+    "choices": ["wears", "wore", "wear", "wearing"],
+    "answer": 2,
+    "explanation": {
+      "point": "It is essential that の節では動詞の原形を使う（仮定法現在）。",
+      "translation": "すべての来訪者が常に名札を着けることが不可欠だ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0229",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "Ms. Dunn has never visited the Seoul office, and _____ has her supervisor.",
+    "choices": ["so", "either", "neither", "also"],
+    "answer": 2,
+    "explanation": {
+      "point": "否定文を受けて「～もまた…ない」は neither ＋助動詞＋主語。",
+      "translation": "ダンさんはソウルの事務所を訪れたことがなく、上司も訪れたことがない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0230",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The results of the experiment were quite _____, so the team ran it again.",
+    "choices": ["surprised", "surprise", "surprisingly", "surprising"],
+    "answer": 3,
+    "explanation": {
+      "point": "「（物事が）驚くべき」は surprising。surprised は人が驚いているときに使う。",
+      "translation": "実験の結果はかなり意外なものだったので、チームはもう一度実験を行った。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0231",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "The elevator is out of order, so we have no choice but _____ the stairs.",
+    "choices": ["to use", "use of", "using", "used"],
+    "answer": 0,
+    "explanation": {
+      "point": "have no choice but to ＋動詞の原形で「～するしかない」。",
+      "translation": "エレベーターが故障しているので、階段を使うしかない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0232",
+    "type": "grammar",
+    "level": 700,
+    "prompt": "When the auditors visited last Tuesday, the accountant _____ the figures for hours.",
+    "choices": [
+      "has been checking",
+      "had been checking",
+      "is checking",
+      "will be checking"
+    ],
+    "answer": 1,
+    "explanation": {
+      "point": "過去のある時点まで続いていた動作なので過去完了進行形。",
+      "translation": "監査人が先週の火曜日に訪れたとき、会計士は何時間も数字を確認し続けていた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

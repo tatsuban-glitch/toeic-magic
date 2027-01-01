@@ -1,0 +1,342 @@
+[
+  {
+    "id": "g-0273",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "I'll never forget _____ the president for the first time ten years ago.",
+    "choices": ["meeting", "to meet", "meet", "met"],
+    "answer": 0,
+    "explanation": {
+      "point": "forget ＋ -ing で「～したことを忘れる」。forget to do は「～し忘れる」。",
+      "translation": "10年前に初めて社長に会ったことを決して忘れないだろう。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0274",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Remember _____ the door when you leave tonight.",
+    "choices": ["locking", "to lock", "locked", "lock"],
+    "answer": 1,
+    "explanation": {
+      "point": "remember to ＋動詞の原形で「忘れずに～する」。",
+      "translation": "今夜帰るときは、忘れずにドアに鍵をかけてください。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0275",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "It was kind _____ you to help me with the translation.",
+    "choices": ["for", "to", "of", "with"],
+    "answer": 2,
+    "explanation": {
+      "point": "It is ＋人の性質を表す形容詞＋ of ＋人＋ to do の形。",
+      "translation": "翻訳を手伝ってくださってご親切にありがとうございました。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0276",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The population of this city is larger than _____ of Kobe.",
+    "choices": ["it", "this", "those", "that"],
+    "answer": 3,
+    "explanation": {
+      "point": "前に出た単数名詞 the population の繰り返しを避ける that。",
+      "translation": "この市の人口は神戸の人口より多い。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0277",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Half of the work _____ been finished so far.",
+    "choices": ["has", "have", "is", "are"],
+    "answer": 0,
+    "explanation": {
+      "point": "half of ＋数えられない名詞は単数扱い。so far があるので現在完了。",
+      "translation": "これまでに仕事の半分が終わっている。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0278",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "One of the windows _____ broken during the storm last night.",
+    "choices": ["were", "was", "are", "have been"],
+    "answer": 1,
+    "explanation": {
+      "point": "one of ＋複数名詞は one が主語の中心なので単数扱い。",
+      "translation": "昨夜の嵐で窓の1つが割れた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0279",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The box was so heavy that I _____ not lift it alone.",
+    "choices": ["can", "must", "should", "could"],
+    "answer": 3,
+    "explanation": {
+      "point": "so ～ that … の文。主節が過去形なので could not。",
+      "translation": "箱がとても重くて、一人では持ち上げられなかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0280",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Ms. Chen prefers tea _____ coffee in the morning.",
+    "choices": ["than", "over than", "to", "from"],
+    "answer": 2,
+    "explanation": {
+      "point": "prefer A to B で「BよりAを好む」。",
+      "translation": "チェンさんは朝はコーヒーより紅茶を好む。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0281",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "My computer is old, so I'm going to buy a new _____.",
+    "choices": ["one", "it", "that", "them"],
+    "answer": 0,
+    "explanation": {
+      "point": "同じ種類の別の物を指すときは one。",
+      "translation": "パソコンが古いので、新しいのを買うつもりだ。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0282",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Nobody in the office knew _____ the noise was coming from.",
+    "choices": ["what place", "which", "where", "who"],
+    "answer": 2,
+    "explanation": {
+      "point": "know の目的語になる間接疑問文。「どこから」なので where。",
+      "translation": "その音がどこから来ているのか、会社の誰も知らなかった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0283",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "I had my watch _____ at the shop near the station.",
+    "choices": ["repair", "repaired", "repairing", "to repair"],
+    "answer": 1,
+    "explanation": {
+      "point": "have ＋物＋過去分詞で「物を～してもらう」。",
+      "translation": "駅の近くの店で腕時計を修理してもらった。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0284",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The factory is located about ten kilometers _____ from the port.",
+    "choices": ["far", "long", "distant place", "away"],
+    "answer": 3,
+    "explanation": {
+      "point": "距離＋ away from で「～から…離れて」。具体的な距離のあとに far は使わない。",
+      "translation": "その工場は港から約10キロ離れたところにある。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0285",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Mr. Otis went to Germany on business and has not come back _____.",
+    "choices": ["yet", "already", "still", "ever"],
+    "answer": 0,
+    "explanation": {
+      "point": "否定文の文末で「まだ」は yet。",
+      "translation": "オーティスさんは出張でドイツに行き、まだ戻っていない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0286",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The rules apply to everyone, _____ the manager.",
+    "choices": ["include", "included", "including", "to include"],
+    "answer": 2,
+    "explanation": {
+      "point": "including は「～を含めて」という前置詞。",
+      "translation": "その規則は部長を含めて全員に適用される。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0287",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "It _____ to be seen whether the new shop will attract customers.",
+    "choices": ["remain", "remaining", "is remained", "remains"],
+    "answer": 3,
+    "explanation": {
+      "point": "It remains to be seen で「まだわからない」。主語が It なので remains。",
+      "translation": "新しい店が客を引きつけるかどうかはまだわからない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0288",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "She speaks French as _____ as her native language.",
+    "choices": ["good", "well", "better", "best"],
+    "answer": 1,
+    "explanation": {
+      "point": "動詞 speaks を説明するので副詞 well。as ～ as の間は原級。",
+      "translation": "彼女は母語と同じくらい上手にフランス語を話す。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0289",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "If I had more time, I _____ study another language.",
+    "choices": ["will", "can", "am", "would"],
+    "answer": 3,
+    "explanation": {
+      "point": "If ＋過去形の仮定法過去。結論は would ＋動詞の原形。",
+      "translation": "もっと時間があれば、別の言語を勉強するのだが。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0290",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The bridge connects the island _____ the mainland.",
+    "choices": ["for", "with", "at", "by"],
+    "answer": 1,
+    "explanation": {
+      "point": "connect A with B で「AとBをつなぐ」。",
+      "translation": "その橋は島と本土をつないでいる。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0291",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "Visitors must show their ID cards _____ entering the building.",
+    "choices": ["until", "by", "before", "during"],
+    "answer": 2,
+    "explanation": {
+      "point": "before ＋ -ing で「～する前に」。",
+      "translation": "来訪者は建物に入る前に身分証を見せなければならない。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "g-0292",
+    "type": "grammar",
+    "level": 600,
+    "prompt": "The fire alarm suddenly started _____ while we were eating lunch.",
+    "choices": ["ringing", "rang", "rung", "ring"],
+    "answer": 0,
+    "explanation": {
+      "point": "start は -ing を目的語にとり「～し始める」。",
+      "translation": "昼食を食べているときに、突然、火災報知器が鳴り始めた。"
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]

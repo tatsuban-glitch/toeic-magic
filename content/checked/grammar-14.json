@@ -1,0 +1,342 @@
+[
+  {
+    "id": "g-0253",
+    "type": "grammar",
+    "prompt": "Mr. Adams usually _____ to work by bicycle.",
+    "level": 500,
+    "choices": ["goes", "go", "going", "gone"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "主語が三人称単数で、usually（普段）があるので現在形の goes。",
+      "translation": "アダムズさんは普段、自転車で仕事に行く。"
+    }
+  },
+  {
+    "id": "g-0254",
+    "type": "grammar",
+    "prompt": "Be quiet, please. The baby _____ in the next room.",
+    "level": 500,
+    "choices": ["slept", "sleep", "is sleeping", "has slept"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "今まさにしていることなので現在進行形。",
+      "translation": "静かにしてください。隣の部屋で赤ちゃんが眠っています。"
+    }
+  },
+  {
+    "id": "g-0255",
+    "type": "grammar",
+    "prompt": "We enjoyed _____ dinner with our new neighbors.",
+    "level": 500,
+    "choices": ["to have", "having", "have", "had"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "enjoy は動名詞（-ing）を目的語にとる。",
+      "translation": "私たちは新しい隣人との夕食を楽しんだ。"
+    }
+  },
+  {
+    "id": "g-0256",
+    "type": "grammar",
+    "prompt": "I want _____ a new desk for my home office.",
+    "level": 500,
+    "choices": ["buying", "buy", "bought", "to buy"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "want は to 不定詞を目的語にとる。",
+      "translation": "自宅の仕事部屋に新しい机を買いたい。"
+    }
+  },
+  {
+    "id": "g-0257",
+    "type": "grammar",
+    "prompt": "This is the _____ building in our city.",
+    "level": 500,
+    "choices": ["taller", "tallest", "tall", "more tall"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "the と in our city（範囲）があるので最上級。",
+      "translation": "これは私たちの市で一番高い建物だ。"
+    }
+  },
+  {
+    "id": "g-0258",
+    "type": "grammar",
+    "prompt": "_____ umbrella is this? Someone left it near the door.",
+    "level": 500,
+    "choices": ["Whose", "Who", "Whom", "Which one"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "持ち主をたずねるときは Whose ＋名詞。",
+      "translation": "これは誰の傘ですか。誰かがドアの近くに置き忘れました。"
+    }
+  },
+  {
+    "id": "g-0259",
+    "type": "grammar",
+    "prompt": "There is not _____ milk in the refrigerator.",
+    "level": 500,
+    "choices": ["many", "few", "a", "much"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "milk は数えられない名詞なので much を使う。",
+      "translation": "冷蔵庫には牛乳があまりない。"
+    }
+  },
+  {
+    "id": "g-0260",
+    "type": "grammar",
+    "prompt": "Please turn left _____ the second corner.",
+    "level": 500,
+    "choices": ["of", "to", "at", "into"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "「角で」のように地点を表すときは at。",
+      "translation": "2つ目の角で左に曲がってください。"
+    }
+  },
+  {
+    "id": "g-0261",
+    "type": "grammar",
+    "prompt": "The children were very _____ about the trip to the zoo.",
+    "level": 500,
+    "choices": ["excited", "exciting", "excite", "excitement"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人が「わくわくしている」は excited。exciting は物事に使う。",
+      "translation": "子どもたちは動物園への旅行にとてもわくわくしていた。"
+    }
+  },
+  {
+    "id": "g-0262",
+    "type": "grammar",
+    "prompt": "My sister is good _____ cooking Italian food.",
+    "level": 500,
+    "choices": ["in", "at", "on", "for"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "be good at ＋ -ing で「～が得意だ」。",
+      "translation": "私の姉はイタリア料理を作るのが得意だ。"
+    }
+  },
+  {
+    "id": "g-0263",
+    "type": "grammar",
+    "prompt": "I was tired, _____ I went to bed early.",
+    "level": 500,
+    "choices": ["but", "or", "so", "because"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "前が理由、後ろが結果なので so「だから」。",
+      "translation": "疲れていたので、早く寝た。"
+    }
+  },
+  {
+    "id": "g-0264",
+    "type": "grammar",
+    "prompt": "How _____ does it take to get to the airport?",
+    "level": 500,
+    "choices": ["much", "far", "often", "long"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "所要時間をたずねるときは How long。",
+      "translation": "空港まで行くのにどのくらい時間がかかりますか。"
+    }
+  },
+  {
+    "id": "g-0265",
+    "type": "grammar",
+    "prompt": "Mr. Lopez and I have known _____ other for many years.",
+    "level": 500,
+    "choices": ["every", "all", "both", "each"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "each other で「お互い」。",
+      "translation": "ロペスさんと私は長年の知り合いだ。"
+    }
+  },
+  {
+    "id": "g-0266",
+    "type": "grammar",
+    "prompt": "Would you like _____ coffee after lunch?",
+    "level": 500,
+    "choices": ["some", "many", "a few", "any of"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "人に物を勧める疑問文では some を使う。",
+      "translation": "昼食のあとにコーヒーはいかがですか。"
+    }
+  },
+  {
+    "id": "g-0267",
+    "type": "grammar",
+    "prompt": "The girl _____ a red hat is my cousin.",
+    "level": 500,
+    "choices": ["wears", "wore", "wearing", "is wearing"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "名詞を後ろから説明する現在分詞。「赤い帽子をかぶっている女の子」。",
+      "translation": "赤い帽子をかぶっている女の子は私のいとこだ。"
+    }
+  },
+  {
+    "id": "g-0268",
+    "type": "grammar",
+    "prompt": "We moved to this town three years _____.",
+    "level": 500,
+    "choices": ["before", "ago", "since", "for"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "過去形の文で「今から～前に」は ago。",
+      "translation": "私たちは3年前にこの町に引っ越してきた。"
+    }
+  },
+  {
+    "id": "g-0269",
+    "type": "grammar",
+    "prompt": "You should _____ a doctor if you have a fever.",
+    "level": 500,
+    "choices": ["to see", "seeing", "saw", "see"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "助動詞 should の後ろは動詞の原形。",
+      "translation": "熱があるなら、医者に診てもらうべきだ。"
+    }
+  },
+  {
+    "id": "g-0270",
+    "type": "grammar",
+    "prompt": "This bag is cheaper _____ that one.",
+    "level": 500,
+    "choices": ["as", "than", "from", "then"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "比較級 cheaper の後ろは than「～より」。",
+      "translation": "このかばんはあのかばんより安い。"
+    }
+  },
+  {
+    "id": "g-0271",
+    "type": "grammar",
+    "prompt": "The teacher told us an _____ story about his first job.",
+    "level": 500,
+    "choices": ["interesting", "interested", "interest", "interestingly"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "物事が「おもしろい」は interesting。名詞 story を説明する形容詞。",
+      "translation": "先生は初めての仕事についておもしろい話をしてくれた。"
+    }
+  },
+  {
+    "id": "g-0272",
+    "type": "grammar",
+    "prompt": "Did you _____ your keys in the taxi yesterday?",
+    "level": 500,
+    "choices": ["left", "leaving", "leave", "leaves"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "Did で始まる疑問文では動詞は原形。",
+      "translation": "昨日、タクシーに鍵を置き忘れましたか。"
+    }
+  }
+]

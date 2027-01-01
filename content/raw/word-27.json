@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0524",
+    "type": "word",
+    "level": 500,
+    "prompt": "abroad",
+    "choices": ["船内で", "国内で", "海外へ", "屋外で"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "副詞",
+      "example": {
+        "en": "She wants to study abroad next year.",
+        "ja": "彼女は来年、留学したいと思っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0525",
+    "type": "word",
+    "level": 500,
+    "prompt": "attractive",
+    "choices": ["積極的な", "退屈な", "危険な", "魅力的な"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The town is attractive to young families.",
+        "ja": "その町は若い家族にとって魅力的だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0526",
+    "type": "word",
+    "level": 500,
+    "prompt": "audience",
+    "choices": ["俳優", "聴衆", "試験", "司会者"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The audience enjoyed the concert.",
+        "ja": "聴衆はコンサートを楽しんだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0527",
+    "type": "word",
+    "level": 500,
+    "prompt": "average",
+    "choices": ["平均", "最高", "合計", "半分"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The average of these three numbers is ten.",
+        "ja": "この3つの数の平均は10だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0528",
+    "type": "word",
+    "level": 500,
+    "prompt": "careful",
+    "choices": ["不注意な", "親切な", "注意深い", "忙しい"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Be careful when you cross the street.",
+        "ja": "通りを渡るときは気をつけてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0529",
+    "type": "word",
+    "level": 500,
+    "prompt": "choose",
+    "choices": ["選ぶ", "捨てる", "閉める", "追いかける"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "You can choose any seat you like.",
+        "ja": "好きな席をどれでも選べます。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0530",
+    "type": "word",
+    "level": 500,
+    "prompt": "clothes",
+    "choices": ["布巾", "時計", "靴", "衣服"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "This store sells clothes for children.",
+        "ja": "この店は子ども用の衣服を売っている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0531",
+    "type": "word",
+    "level": 500,
+    "prompt": "dangerous",
+    "choices": ["安全な", "危険な", "有名な", "簡単な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "It is dangerous to swim in this river.",
+        "ja": "この川で泳ぐのは危険だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0532",
+    "type": "word",
+    "level": 500,
+    "prompt": "empty",
+    "choices": ["いっぱいの", "清潔な", "重い", "空の"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The box was empty.",
+        "ja": "その箱は空だった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0533",
+    "type": "word",
+    "level": 500,
+    "prompt": "explain",
+    "choices": ["探検する", "説明する", "輸出する", "質問する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please explain the rules to the new members.",
+        "ja": "新しい会員に規則を説明してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0534",
+    "type": "word",
+    "level": 500,
+    "prompt": "forget",
+    "choices": ["思い出す", "許す", "忘れる", "手に入れる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Don't forget your passport.",
+        "ja": "パスポートを忘れないでください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0535",
+    "type": "word",
+    "level": 500,
+    "prompt": "guest",
+    "choices": ["客", "主人", "案内人", "店員"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The hotel welcomed its first guest yesterday.",
+        "ja": "そのホテルは昨日、最初の客を迎えた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0536",
+    "type": "word",
+    "level": 500,
+    "prompt": "healthy",
+    "choices": ["病気の", "裕福な", "健康的な", "重たい"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Walking every day keeps you healthy.",
+        "ja": "毎日歩くと健康でいられる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0537",
+    "type": "word",
+    "level": 500,
+    "prompt": "invite",
+    "choices": ["招待する", "発明する", "訪問する", "断る"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We invited our neighbors to dinner.",
+        "ja": "私たちは隣人を夕食に招待した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0538",
+    "type": "word",
+    "level": 500,
+    "prompt": "popular",
+    "choices": ["人口の多い", "正しい", "珍しい", "人気のある"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This café is popular with students.",
+        "ja": "この喫茶店は学生に人気がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0539",
+    "type": "word",
+    "level": 500,
+    "prompt": "protect",
+    "choices": ["攻撃する", "守る", "生産する", "計画する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Wear a hat to protect your head from the sun.",
+        "ja": "頭を日光から守るために帽子をかぶりなさい。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0540",
+    "type": "word",
+    "level": 500,
+    "prompt": "quiet",
+    "choices": ["騒がしい", "素早い", "静かな", "かなり"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The library is always quiet.",
+        "ja": "図書館はいつも静かだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0541",
+    "type": "word",
+    "level": 500,
+    "prompt": "several",
+    "choices": ["すべての", "いくつかの", "厳しい", "7番目の"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "I have visited Kyoto several times.",
+        "ja": "私は京都を何度か訪れたことがある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0542",
+    "type": "word",
+    "level": 500,
+    "prompt": "stairs",
+    "choices": ["階段", "星", "廊下", "椅子"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please use the stairs during a fire.",
+        "ja": "火災のときは階段を使ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0543",
+    "type": "word",
+    "level": 500,
+    "prompt": "useful",
+    "choices": ["無駄な", "美しい", "いつもの", "役に立つ"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This map is useful for tourists.",
+        "ja": "この地図は観光客の役に立つ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
