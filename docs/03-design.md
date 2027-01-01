@@ -176,3 +176,4 @@ PRごとにGitHub Actionsで、Lint、型チェック、単体テスト、ビル
 | 2026-12-30 | 学習記録に `xp`・`stars`・`daily`・`streak` を追加（古い記録は既定の値で読む）。計算は src/domain/progress.ts、記録の更新は record.ts の `login`・`addProgress`・`addStageWin`。ホームに `Profile`（レベル・ミッション）、結果画面に星と獲得経験値 | PMが選択したやり込み要素（#78〜#80） |
 | 2026-12-30 | 復活の呪文：src/storage/transfer.ts（記録のJSONを deflate-raw で縮め base64url、先頭 `TM1.`。読み込みはスキーマで検査）。学習記録画面に `TransferPanel` | 記録がブラウザ内だけで消えることへの対策（#82） |
 | 2026-12-30 | ガチャと装備・ペット：アイテムと効果・ガチャの計算は src/domain/gear.ts。学習記録に `stones`・`items`・`equipped`（古い記録は魔石100で読む）。`startBattle` に `BattleBonus`（守り・コンボ開始・攻撃増）を渡し、回答に `blocked`。星はHPの減りで数える。画面は `GachaScreen`・`GearScreen`、絵は src/assets/items/（`art:generate -- item-<ID>`） | PMの依頼（#84） |
+| 2027-01-01 | 忘却曲線にそった復習：計算は src/domain/srs.ts（段階0〜6、間隔 1/3/7/14/30日）。学習記録に `reviews`（問題ID→段階・復習日・間違えた回数）。`wrongIds` は形式のため残すが、読むときに `reviews` へ移して空にする。`addAnswer` は mode の代わりに今日の日付を受け取る。学習記録画面に `ForgettingCurve` | PMの依頼（#87） |

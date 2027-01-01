@@ -3,7 +3,6 @@
  * 形式は docs/03-design.md の「学習記録データ」のとおり。
  */
 import { z } from 'zod'
-import type { BattleMode } from '../domain/battle.ts'
 import {
   XP_DAILY_COMPLETE,
   XP_LOGIN,
@@ -29,6 +28,7 @@ import {
   totalEffect,
 } from '../domain/gear.ts'
 import type { Random } from '../domain/quiz.ts'
+import { MASTERED, type Reviews, updateReview } from '../domain/srs.ts'
 
 export const STORAGE_KEY = 'toeic-magic:v1'
 /** 保存する回答の上限。超えたら古いものから消す（localStorageの容量対策） */
@@ -40,7 +40,7 @@ const RecordedAnswerSchema = z.object({
   at: z.string(),
 })
 
-const LearningRecordSchema = z.object({
+const RecordFieldsSchema = z.object({
   version: z.literal(1),
   answers: z.array(RecordedAnswerSchema),
   wrongIds: z.array(z.string()),
@@ -79,6 +79,31 @@ const LearningRecordSchema = z.object({
       pet: z.string().optional(),
     })
     .default({}),
+  // ここから下は #87 で追加
+  /** 間違えた問題の復習の記録（忘却曲線）。キーは問題のID */
+  reviews: z
+    .record(
+      z.string(),
+      z.object({
+        box: z.number().int().min(0),
+        due: z.string(),
+        misses: z.number().int().min(0),
+      }),
+    )
+    .default({}),
+})
+
+/**
+ * 古い記録の「間違えた問題の一覧」（wrongIds）は、すぐ復習できる段階0として reviews に移す（#87）。
+ * wrongIds は形式を変えないために残すが、使わない（いつも空）
+ */
+const LearningRecordSchema = RecordFieldsSchema.transform((record) => {
+  if (record.wrongIds.length === 0) return record
+  const reviews: Reviews = { ...record.reviews }
+  for (const id of record.wrongIds) {
+    reviews[id] ??= { box: 0, due: '', misses: 1 }
+  }
+  return { ...record, reviews, wrongIds: [] }
 })
 
 export type RecordedAnswer = z.infer<typeof RecordedAnswerSchema>
@@ -97,6 +122,7 @@ export function emptyRecord(): LearningRecord {
     stones: STARTING_STONES,
     items: [],
     equipped: {},
+    reviews: {},
   }
 }
 
@@ -149,22 +175,24 @@ export function clearRecord(storage: Storage = localStorage): void {
 
 /**
  * 回答を1件足した、新しい記録を返す。
- * - 間違えた問題は「間違えた問題」の一覧に入れる（重複はさせない）
- * - 復習モードで正解した問題は一覧から外す（要件の決定事項3）
+ * 間違えた問題には印を付け、忘却曲線にそって次の復習日を決める（#87、src/domain/srs.ts）
  */
 export function addAnswer(
   record: LearningRecord,
   answer: RecordedAnswer,
-  mode: BattleMode,
+  today: string = answer.at.slice(0, 10),
 ): LearningRecord {
   const answers = [...record.answers, answer].slice(-MAX_ANSWERS)
-  let wrongIds = record.wrongIds
-  if (!answer.correct && !wrongIds.includes(answer.questionId)) {
-    wrongIds = [...wrongIds, answer.questionId]
-  } else if (answer.correct && mode === 'review') {
-    wrongIds = wrongIds.filter((id) => id !== answer.questionId)
+  return {
+    ...record,
+    answers,
+    reviews: updateReview(
+      record.reviews,
+      answer.questionId,
+      answer.correct,
+      today,
+    ),
   }
-  return { ...record, answers, wrongIds }
 }
 
 /** ステージを倒したことを記録する。前に倒したステージより手前なら変えない */
@@ -185,6 +213,7 @@ export type TypeStats = {
 export type RecordSummary = {
   word: TypeStats
   grammar: TypeStats
+  /** 復習中（習得していない）の問題の数 */
   wrongCount: number
 }
 
@@ -202,7 +231,8 @@ export function summarizeRecord(record: LearningRecord): RecordSummary {
   return {
     word: stats(record.answers.filter((a) => a.questionId.startsWith('w-'))),
     grammar: stats(record.answers.filter((a) => a.questionId.startsWith('g-'))),
-    wrongCount: record.wrongIds.length,
+    wrongCount: Object.values(record.reviews).filter((r) => r.box < MASTERED)
+      .length,
   }
 }
 
