@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0384",
+    "type": "word",
+    "prompt": "absence",
+    "level": 600,
+    "choices": ["不在", "出席", "昇進", "遅刻"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Ms. Kim will lead the team during my absence.",
+        "ja": "私の不在中はキムさんがチームを率いる。"
+      }
+    }
+  },
+  {
+    "id": "w-0385",
+    "type": "word",
+    "prompt": "accompany",
+    "level": 600,
+    "choices": ["見送る", "同行する", "追い越す", "招待する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "An interpreter will accompany the visitors.",
+        "ja": "通訳が来訪者に同行する。"
+      }
+    }
+  },
+  {
+    "id": "w-0386",
+    "type": "word",
+    "prompt": "admission",
+    "level": 600,
+    "choices": ["退場", "出版", "交換", "入場"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Admission to the museum is free on Sundays.",
+        "ja": "その博物館は日曜日は入場無料だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0387",
+    "type": "word",
+    "prompt": "aisle",
+    "level": 600,
+    "choices": ["階段", "屋根", "通路", "倉庫"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The shampoo is in the third aisle.",
+        "ja": "シャンプーは3番目の通路にある。"
+      }
+    }
+  },
+  {
+    "id": "w-0388",
+    "type": "word",
+    "prompt": "brief",
+    "level": 600,
+    "choices": ["高価な", "短い", "複雑な", "重い"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The manager gave a brief speech.",
+        "ja": "部長は短い演説をした。"
+      }
+    }
+  },
+  {
+    "id": "w-0389",
+    "type": "word",
+    "prompt": "cautious",
+    "level": 600,
+    "choices": ["用心深い", "怠けた", "陽気な", "気前のよい"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Investors are cautious about the new market.",
+        "ja": "投資家は新しい市場に用心深い。"
+      }
+    }
+  },
+  {
+    "id": "w-0390",
+    "type": "word",
+    "prompt": "celebrate",
+    "level": 600,
+    "choices": ["批判する", "忘れる", "祝う", "延期する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We celebrated the company's tenth anniversary.",
+        "ja": "私たちは会社の創立10周年を祝った。"
+      }
+    }
+  },
+  {
+    "id": "w-0391",
+    "type": "word",
+    "prompt": "circumstance",
+    "level": 600,
+    "choices": ["円周", "習慣", "証拠", "状況"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Under the circumstances, we had to close early.",
+        "ja": "そのような状況のため、早く閉めなければならなかった。"
+      }
+    }
+  },
+  {
+    "id": "w-0392",
+    "type": "word",
+    "prompt": "congestion",
+    "level": 600,
+    "choices": ["混雑", "建設", "静けさ", "消化"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Traffic congestion is worst at 8 A.M.",
+        "ja": "交通の混雑は午前8時が最もひどい。"
+      }
+    }
+  },
+  {
+    "id": "w-0393",
+    "type": "word",
+    "prompt": "crucial",
+    "level": 600,
+    "choices": ["残酷な", "極めて重要な", "不必要な", "一般的な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Good communication is crucial to our success.",
+        "ja": "良い意思疎通は私たちの成功に極めて重要だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0394",
+    "type": "word",
+    "prompt": "detour",
+    "level": 600,
+    "choices": ["近道", "観光", "回り道", "入口"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "We took a detour because the bridge was closed.",
+        "ja": "橋が閉鎖されていたので、回り道をした。"
+      }
+    }
+  },
+  {
+    "id": "w-0395",
+    "type": "word",
+    "prompt": "donate",
+    "level": 600,
+    "choices": ["借りる", "盗む", "販売する", "寄付する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The firm donated computers to a local school.",
+        "ja": "その会社は地元の学校にパソコンを寄付した。"
+      }
+    }
+  },
+  {
+    "id": "w-0396",
+    "type": "word",
+    "prompt": "emphasize",
+    "level": 600,
+    "choices": ["省略する", "否定する", "強調する", "翻訳する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The speaker emphasized the need for teamwork.",
+        "ja": "講演者は協力の必要性を強調した。"
+      }
+    }
+  },
+  {
+    "id": "w-0397",
+    "type": "word",
+    "prompt": "establish",
+    "level": 600,
+    "choices": ["閉鎖する", "破壊する", "訪問する", "設立する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company was established in 1985.",
+        "ja": "その会社は1985年に設立された。"
+      }
+    }
+  },
+  {
+    "id": "w-0398",
+    "type": "word",
+    "prompt": "gradually",
+    "level": 600,
+    "choices": ["突然", "徐々に", "完全に", "めったに～ない"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "副詞",
+      "example": {
+        "en": "Sales are gradually improving.",
+        "ja": "売上は徐々に改善している。"
+      }
+    }
+  },
+  {
+    "id": "w-0399",
+    "type": "word",
+    "prompt": "ingredient",
+    "level": 600,
+    "choices": ["材料", "料理人", "食器", "味見"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The chef uses only fresh ingredients.",
+        "ja": "その料理長は新鮮な材料だけを使う。"
+      }
+    }
+  },
+  {
+    "id": "w-0400",
+    "type": "word",
+    "prompt": "luggage",
+    "level": 600,
+    "choices": ["言語", "荷物", "乗客", "座席"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please do not leave your luggage unattended.",
+        "ja": "荷物を置いたままにしないでください。"
+      }
+    }
+  },
+  {
+    "id": "w-0401",
+    "type": "word",
+    "prompt": "minimum",
+    "level": 600,
+    "choices": ["最大限", "平均", "合計", "最小限"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A minimum of ten people is needed for the tour.",
+        "ja": "その見学には最低10人が必要だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0402",
+    "type": "word",
+    "prompt": "obstacle",
+    "level": 600,
+    "choices": ["障害", "支援", "目標", "機会"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Lack of funds is the main obstacle to the plan.",
+        "ja": "資金不足がその計画の主な障害だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0403",
+    "type": "word",
+    "prompt": "furnish",
+    "level": 600,
+    "choices": ["解体する", "塗装する", "家具を備え付ける", "賃借する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The apartment is furnished with modern chairs and tables.",
+        "ja": "その部屋には現代的な椅子や机が備え付けられている。"
+      }
+    }
+  }
+]
