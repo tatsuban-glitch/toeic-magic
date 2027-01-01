@@ -8068,5 +8068,405 @@
         "ja": "その投資は高い収益を生んだ。"
       }
     }
+  },
+  {
+    "id": "w-0444",
+    "type": "word",
+    "prompt": "advice",
+    "level": 500,
+    "choices": ["広告", "冒険", "命令", "助言"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Thank you for your helpful advice.",
+        "ja": "役に立つ助言をありがとうございます。"
+      }
+    }
+  },
+  {
+    "id": "w-0445",
+    "type": "word",
+    "prompt": "borrow",
+    "level": 500,
+    "choices": ["借りる", "貸す", "埋める", "買う"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "May I borrow your umbrella?",
+        "ja": "傘を借りてもいいですか。"
+      }
+    }
+  },
+  {
+    "id": "w-0446",
+    "type": "word",
+    "prompt": "career",
+    "level": 500,
+    "choices": ["運送業者", "職歴", "趣味", "学校"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "He started his career as a salesperson.",
+        "ja": "彼は販売員として職歴を始めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0447",
+    "type": "word",
+    "prompt": "ceiling",
+    "level": 500,
+    "choices": ["床", "壁", "天井", "窓"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A large light hangs from the ceiling.",
+        "ja": "大きな照明が天井からつり下がっている。"
+      }
+    }
+  },
+  {
+    "id": "w-0448",
+    "type": "word",
+    "prompt": "comfortable",
+    "level": 500,
+    "choices": ["快適な", "不便な", "古い", "騒がしい"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new office chairs are very comfortable.",
+        "ja": "新しい事務用の椅子はとても快適だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0449",
+    "type": "word",
+    "prompt": "decrease",
+    "level": 500,
+    "choices": ["増加する", "飾る", "減少する", "決定する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The number of visitors decreased in winter.",
+        "ja": "冬は来訪者の数が減少した。"
+      }
+    }
+  },
+  {
+    "id": "w-0450",
+    "type": "word",
+    "prompt": "departure",
+    "level": 500,
+    "choices": ["到着", "出発", "部署", "予約"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please check the departure time of your flight.",
+        "ja": "便の出発時刻を確認してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0451",
+    "type": "word",
+    "prompt": "difference",
+    "level": 500,
+    "choices": ["類似", "困難", "方向", "違い"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "What is the difference between these two plans?",
+        "ja": "この2つの計画の違いは何ですか。"
+      }
+    }
+  },
+  {
+    "id": "w-0452",
+    "type": "word",
+    "prompt": "document",
+    "level": 500,
+    "choices": ["書類", "医師", "机", "辞書"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Please sign this document.",
+        "ja": "この書類に署名してください。"
+      }
+    }
+  },
+  {
+    "id": "w-0453",
+    "type": "word",
+    "prompt": "expect",
+    "level": 500,
+    "choices": ["説明する", "予期する", "輸出する", "後悔する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We expect many guests at the party.",
+        "ja": "パーティーには多くの客が来ると予想している。"
+      }
+    }
+  },
+  {
+    "id": "w-0454",
+    "type": "word",
+    "prompt": "factory",
+    "level": 500,
+    "choices": ["事実", "農場", "工場", "図書館"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The factory makes car parts.",
+        "ja": "その工場は自動車の部品を作っている。"
+      }
+    }
+  },
+  {
+    "id": "w-0455",
+    "type": "word",
+    "prompt": "foreign",
+    "level": 500,
+    "choices": ["地元の", "有名な", "正式な", "外国の"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Many foreign tourists visit this temple.",
+        "ja": "多くの外国人観光客がこの寺を訪れる。"
+      }
+    }
+  },
+  {
+    "id": "w-0456",
+    "type": "word",
+    "prompt": "improve",
+    "level": 500,
+    "choices": ["輸入する", "証明する", "改善する", "悪くなる"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She wants to improve her English.",
+        "ja": "彼女は英語を上達させたいと思っている。"
+      }
+    }
+  },
+  {
+    "id": "w-0457",
+    "type": "word",
+    "prompt": "neighborhood",
+    "level": 500,
+    "choices": ["近所", "外国", "親戚", "職場"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There are many good cafés in this neighborhood.",
+        "ja": "この近所には良い喫茶店がたくさんある。"
+      }
+    }
+  },
+  {
+    "id": "w-0458",
+    "type": "word",
+    "prompt": "provide",
+    "level": 500,
+    "choices": ["保護する", "禁止する", "練習する", "提供する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The hotel provides free Wi-Fi.",
+        "ja": "そのホテルは無料のWi-Fiを提供している。"
+      }
+    }
+  },
+  {
+    "id": "w-0459",
+    "type": "word",
+    "prompt": "repair",
+    "level": 500,
+    "choices": ["繰り返す", "修理する", "壊す", "返事をする"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "A worker is repairing the roof.",
+        "ja": "作業員が屋根を修理している。"
+      }
+    }
+  },
+  {
+    "id": "w-0460",
+    "type": "word",
+    "prompt": "schedule",
+    "level": 500,
+    "choices": ["学者", "規模", "秘密", "予定"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "My schedule is full this week.",
+        "ja": "今週は予定がいっぱいだ。"
+      }
+    }
+  },
+  {
+    "id": "w-0461",
+    "type": "word",
+    "prompt": "successful",
+    "level": 500,
+    "choices": ["悲しい", "連続した", "成功した", "失敗した"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The event was very successful.",
+        "ja": "その催しは大成功だった。"
+      }
+    }
+  },
+  {
+    "id": "w-0462",
+    "type": "word",
+    "prompt": "traffic",
+    "level": 500,
+    "choices": ["交通", "悲劇", "伝統", "税金"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "There is heavy traffic on this road every morning.",
+        "ja": "この道路は毎朝交通量が多い。"
+      }
+    }
+  },
+  {
+    "id": "w-0463",
+    "type": "word",
+    "prompt": "weather",
+    "level": 500,
+    "choices": ["重さ", "天気", "温泉", "健康"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The weather will be fine tomorrow.",
+        "ja": "明日は天気が良いだろう。"
+      }
+    }
   }
 ]
