@@ -3622,5 +3622,345 @@
       "point": "過去のある時点まで続いていた動作なので過去完了進行形。",
       "translation": "監査人が先週の火曜日に訪れたとき、会計士は何時間も数字を確認し続けていた。"
     }
+  },
+  {
+    "id": "g-0233",
+    "type": "grammar",
+    "prompt": "Mr. Bauer denied _____ the confidential file to anyone outside the firm.",
+    "level": 800,
+    "choices": ["to have shown", "to show", "having shown", "show"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "deny は動名詞を目的語にとる。過去のことを表すときは having ＋過去分詞。",
+      "translation": "バウアーさんは、社外の誰かに機密ファイルを見せたことを否定した。"
+    }
+  },
+  {
+    "id": "g-0234",
+    "type": "grammar",
+    "prompt": "What the investors want to know _____ when the plant will reopen.",
+    "level": 800,
+    "choices": ["is", "are", "have", "being"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "What で始まる節が主語になるときは単数扱い。",
+      "translation": "投資家が知りたいのは、工場がいつ再開するかだ。"
+    }
+  },
+  {
+    "id": "g-0235",
+    "type": "grammar",
+    "prompt": "Were it not _____ the new subsidy, many small farms would have to close.",
+    "level": 800,
+    "choices": ["of", "with", "by", "for"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "Were it not for ～ は If it were not for ～ の倒置で「～がなければ」。",
+      "translation": "新しい補助金がなければ、多くの小さな農場は閉鎖しなければならないだろう。"
+    }
+  },
+  {
+    "id": "g-0236",
+    "type": "grammar",
+    "prompt": "The chairperson objected to _____ left out of the discussion.",
+    "level": 800,
+    "choices": ["be", "being", "been", "have been"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "object to の to は前置詞なので動名詞が続く。受動の意味なので being left out。",
+      "translation": "議長は議論から外されることに反対した。"
+    }
+  },
+  {
+    "id": "g-0237",
+    "type": "grammar",
+    "prompt": "The novel, the author _____ which remains unknown, has sold a million copies.",
+    "level": 800,
+    "choices": ["in", "with", "to", "of"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "the author of which で「その（小説の）著者」。which は the novel を指す。",
+      "translation": "その小説は、著者がいまだ不明だが、100万部売れている。"
+    }
+  },
+  {
+    "id": "g-0238",
+    "type": "grammar",
+    "prompt": "Much _____ the surprise of the staff, the store manager resigned suddenly.",
+    "level": 800,
+    "choices": ["for", "at", "to", "in"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "to one's surprise で「驚いたことに」。Much to ～ は強調の形。",
+      "translation": "従業員がとても驚いたことに、店長は突然辞職した。"
+    }
+  },
+  {
+    "id": "g-0239",
+    "type": "grammar",
+    "prompt": "The more expensive plan is no more effective _____ the basic one.",
+    "level": 800,
+    "choices": ["as", "than", "to", "that"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "no more ～ than … で「…と同じく～でない」。",
+      "translation": "高いほうの計画は、基本の計画と同様に効果的ではない。"
+    }
+  },
+  {
+    "id": "g-0240",
+    "type": "grammar",
+    "prompt": "Young _____ she is, Ms. Farah has already led three major projects.",
+    "level": 800,
+    "choices": ["as", "so", "if", "since"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "形容詞＋ as ＋主語＋動詞で「～だけれども」という譲歩を表す。",
+      "translation": "ファラーさんは若いが、すでに3つの大きな事業を率いてきた。"
+    }
+  },
+  {
+    "id": "g-0241",
+    "type": "grammar",
+    "prompt": "The warehouse was empty except _____ a few broken crates.",
+    "level": 800,
+    "choices": ["for", "to", "of", "with"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "except for ～ で「～を除いて」。",
+      "translation": "壊れた木箱がいくつかあるほかは、倉庫は空だった。"
+    }
+  },
+  {
+    "id": "g-0242",
+    "type": "grammar",
+    "prompt": "The technician must _____ the cable by accident, because it was connected this morning.",
+    "level": 800,
+    "choices": ["unplug", "be unplugged", "unplugging", "have unplugged"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "must have ＋過去分詞で「～したに違いない」という過去の推量。",
+      "translation": "今朝はつながっていたのだから、技術者が誤ってケーブルを抜いたに違いない。"
+    }
+  },
+  {
+    "id": "g-0243",
+    "type": "grammar",
+    "prompt": "Visitors are requested to refrain _____ using their phones in the gallery.",
+    "level": 800,
+    "choices": ["to", "from", "of", "against"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "refrain from ＋ -ing で「～するのを控える」。",
+      "translation": "来館者は展示室で電話の使用を控えるよう求められている。"
+    }
+  },
+  {
+    "id": "g-0244",
+    "type": "grammar",
+    "prompt": "Of all the applicants, Mr. Silva is by _____ the most experienced.",
+    "level": 800,
+    "choices": ["much", "very", "far", "more"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "by far は最上級を強めて「断然」。",
+      "translation": "すべての応募者の中で、シルバさんが断然最も経験豊富だ。"
+    }
+  },
+  {
+    "id": "g-0245",
+    "type": "grammar",
+    "prompt": "We would appreciate _____ if you could reply by the end of the week.",
+    "level": 800,
+    "choices": ["that", "it", "this", "you"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "I would appreciate it if you could ～ で「～していただけるとありがたい」。it が必要。",
+      "translation": "週末までにご返信いただけるとありがたく存じます。"
+    }
+  },
+  {
+    "id": "g-0246",
+    "type": "grammar",
+    "prompt": "There is no point _____ about a decision that has already been made.",
+    "level": 800,
+    "choices": ["in arguing", "to argue", "argue", "of argue"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "There is no point in ＋ -ing で「～しても意味がない」。",
+      "translation": "すでに下された決定について議論しても意味がない。"
+    }
+  },
+  {
+    "id": "g-0247",
+    "type": "grammar",
+    "prompt": "The speaker talked as if he _____ the product himself, but he had only read about it.",
+    "level": 800,
+    "choices": ["has invented", "invents", "had invented", "will invent"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "as if の後ろで、実際と違う過去のことを表すときは過去完了（仮定法過去完了）。",
+      "translation": "講演者はまるで自分がその製品を発明したかのように話したが、実はそれについて読んだだけだった。"
+    }
+  },
+  {
+    "id": "g-0248",
+    "type": "grammar",
+    "prompt": "Ms. Aoki could not help _____ at the unexpected award.",
+    "level": 800,
+    "choices": ["smile", "to smile", "smiled", "smiling"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "cannot help ＋ -ing で「～せずにはいられない」。",
+      "translation": "青木さんは思いがけない受賞に、ほほえまずにはいられなかった。"
+    }
+  },
+  {
+    "id": "g-0249",
+    "type": "grammar",
+    "prompt": "The committee has yet _____ a date for the next conference.",
+    "level": 800,
+    "choices": ["set", "setting", "sets", "to set"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "have yet to ＋動詞の原形で「まだ～していない」。",
+      "translation": "委員会は次の会議の日程をまだ決めていない。"
+    }
+  },
+  {
+    "id": "g-0250",
+    "type": "grammar",
+    "prompt": "Nowhere else in the region _____ such a wide selection of fabrics.",
+    "level": 800,
+    "choices": ["can you find", "you can find", "you find", "finding you"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "否定の副詞句 nowhere が文頭に来ると、後ろは疑問文の語順になる。",
+      "translation": "この地域でこれほど豊富な種類の布地が見つかる場所はほかにない。"
+    }
+  },
+  {
+    "id": "g-0251",
+    "type": "grammar",
+    "prompt": "The refund was issued on the condition _____ the customer return the damaged item.",
+    "level": 800,
+    "choices": ["which", "that", "what", "whose"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "on the condition that ～ で「～という条件で」。同格の that を使う。",
+      "translation": "顧客が破損した商品を返送するという条件で、返金が行われた。"
+    }
+  },
+  {
+    "id": "g-0252",
+    "type": "grammar",
+    "prompt": "The supervisor left the office without so much _____ saying goodbye to the team.",
+    "level": 800,
+    "choices": ["to", "than", "as", "for"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "point": "without so much as ＋ -ing で「～さえしないで」。",
+      "translation": "監督者は、チームにさよならさえ言わずに職場を出た。"
+    }
   }
 ]
