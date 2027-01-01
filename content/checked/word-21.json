@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0404",
+    "type": "word",
+    "prompt": "abolish",
+    "level": 700,
+    "choices": ["廃止する", "導入する", "研磨する", "延長する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The company abolished its strict dress code.",
+        "ja": "その会社は厳しい服装規定を廃止した。"
+      }
+    }
+  },
+  {
+    "id": "w-0405",
+    "type": "word",
+    "prompt": "accumulate",
+    "level": 700,
+    "choices": ["分散する", "計算する", "蓄積する", "消費する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Dust had accumulated on the old shelves.",
+        "ja": "古い棚にほこりがたまっていた。"
+      }
+    }
+  },
+  {
+    "id": "w-0406",
+    "type": "word",
+    "prompt": "acknowledge",
+    "level": 700,
+    "choices": ["無視する", "否定する", "要求する", "認める"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The firm acknowledged its mistake and apologized.",
+        "ja": "その会社は誤りを認めて謝罪した。"
+      }
+    }
+  },
+  {
+    "id": "w-0407",
+    "type": "word",
+    "prompt": "aggressive",
+    "level": 700,
+    "choices": ["消極的な", "積極的な", "平凡な", "臆病な"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The company launched an aggressive sales campaign.",
+        "ja": "その会社は積極的な販売活動を始めた。"
+      }
+    }
+  },
+  {
+    "id": "w-0408",
+    "type": "word",
+    "prompt": "appraisal",
+    "level": 700,
+    "choices": ["抗議", "昇給", "評価", "称号"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Each employee has a performance appraisal in March.",
+        "ja": "各従業員は3月に業績評価を受ける。"
+      }
+    }
+  },
+  {
+    "id": "w-0409",
+    "type": "word",
+    "prompt": "asset",
+    "level": 700,
+    "choices": ["資産", "負債", "税金", "損失"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The building is the company's largest asset.",
+        "ja": "その建物は会社の最大の資産だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0410",
+    "type": "word",
+    "prompt": "bankruptcy",
+    "level": 700,
+    "choices": ["合併", "倒産", "創業", "投資"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The airline avoided bankruptcy by cutting costs.",
+        "ja": "その航空会社は経費を削減して倒産を免れた。"
+      }
+    }
+  },
+  {
+    "id": "w-0411",
+    "type": "word",
+    "prompt": "breakthrough",
+    "level": 700,
+    "choices": ["故障", "休憩", "規則違反", "飛躍的な進歩"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The researchers announced a breakthrough in battery technology.",
+        "ja": "研究者たちは電池技術における飛躍的な進歩を発表した。"
+      }
+    }
+  },
+  {
+    "id": "w-0412",
+    "type": "word",
+    "prompt": "collaborate",
+    "level": 700,
+    "choices": ["共同で取り組む", "競争する", "対立する", "独立する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The two firms collaborated on a new engine.",
+        "ja": "その2社は新しいエンジンの開発に共同で取り組んだ。"
+      }
+    }
+  },
+  {
+    "id": "w-0413",
+    "type": "word",
+    "prompt": "competent",
+    "level": 700,
+    "choices": ["無責任な", "満足した", "有能な", "競争の激しい"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "We need a competent accountant for this task.",
+        "ja": "この仕事には有能な会計士が必要だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0414",
+    "type": "word",
+    "prompt": "constraint",
+    "level": 700,
+    "choices": ["自由", "制約", "契約", "建設"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The project was shortened because of budget constraints.",
+        "ja": "予算の制約のため、その事業は短縮された。"
+      }
+    }
+  },
+  {
+    "id": "w-0415",
+    "type": "word",
+    "prompt": "diminish",
+    "level": 700,
+    "choices": ["増加する", "完成する", "回転する", "減少する"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Demand for paper maps has diminished.",
+        "ja": "紙の地図の需要は減少した。"
+      }
+    }
+  },
+  {
+    "id": "w-0416",
+    "type": "word",
+    "prompt": "disrupt",
+    "level": 700,
+    "choices": ["整理する", "支援する", "配布する", "混乱させる"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The storm disrupted train service for two days.",
+        "ja": "嵐で列車の運行が2日間混乱した。"
+      }
+    }
+  },
+  {
+    "id": "w-0417",
+    "type": "word",
+    "prompt": "diversify",
+    "level": 700,
+    "choices": ["単純化する", "多様化する", "統一する", "縮小する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The food maker is diversifying its product range.",
+        "ja": "その食品会社は製品の種類を多様化している。"
+      }
+    }
+  },
+  {
+    "id": "w-0418",
+    "type": "word",
+    "prompt": "drastic",
+    "level": 700,
+    "choices": ["ささいな", "一時的な", "抜本的な", "伝統的な"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new president made drastic changes to the organization.",
+        "ja": "新社長は組織に抜本的な変更を加えた。"
+      }
+    }
+  },
+  {
+    "id": "w-0419",
+    "type": "word",
+    "prompt": "eliminate",
+    "level": 700,
+    "choices": ["排除する", "追加する", "発明する", "選出する"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new software eliminates the need for paper forms.",
+        "ja": "新しいソフトは紙の書式の必要性をなくす。"
+      }
+    }
+  },
+  {
+    "id": "w-0420",
+    "type": "word",
+    "prompt": "flaw",
+    "level": 700,
+    "choices": ["欠陥", "長所", "床", "流れ"],
+    "answer": 0,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Engineers found a flaw in the design.",
+        "ja": "技術者は設計に欠陥を見つけた。"
+      }
+    }
+  },
+  {
+    "id": "w-0421",
+    "type": "word",
+    "prompt": "predecessor",
+    "level": 700,
+    "choices": ["後任者", "部下", "競争相手", "前任者"],
+    "answer": 3,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Ms. Gray is more outgoing than her predecessor.",
+        "ja": "グレイさんは前任者より社交的だ。"
+      }
+    }
+  },
+  {
+    "id": "w-0422",
+    "type": "word",
+    "prompt": "preserve",
+    "level": 700,
+    "choices": ["破壊する", "保存する", "提供する", "予測する"],
+    "answer": 1,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The city works hard to preserve its historic buildings.",
+        "ja": "その市は歴史的な建物の保存に力を入れている。"
+      }
+    }
+  },
+  {
+    "id": "w-0423",
+    "type": "word",
+    "prompt": "unveil",
+    "level": 700,
+    "choices": ["隠す", "撤回する", "公開する", "模倣する"],
+    "answer": 2,
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": true,
+      "humanReviewed": false
+    },
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The carmaker unveiled its latest model on Friday.",
+        "ja": "その自動車会社は金曜日に最新型を公開した。"
+      }
+    }
+  }
+]
