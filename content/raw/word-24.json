@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0464",
+    "type": "word",
+    "level": 600,
+    "prompt": "abandon",
+    "choices": ["放棄する", "継続する", "禁止する", "発見する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The plan was abandoned because of its high cost.",
+        "ja": "その計画は費用が高いため放棄された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0465",
+    "type": "word",
+    "level": 600,
+    "prompt": "adjust",
+    "choices": ["固定する", "測定する", "調整する", "購入する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "You can adjust the height of this chair.",
+        "ja": "この椅子の高さは調整できる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0466",
+    "type": "word",
+    "level": 600,
+    "prompt": "amount",
+    "choices": ["山", "量", "種類", "場所"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A large amount of paper is used every day.",
+        "ja": "毎日大量の紙が使われている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0467",
+    "type": "word",
+    "level": 600,
+    "prompt": "appropriate",
+    "choices": ["無礼な", "おおよその", "高価な", "適切な"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "Please wear appropriate clothes for the interview.",
+        "ja": "面接には適切な服装をしてください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0468",
+    "type": "word",
+    "level": 600,
+    "prompt": "architect",
+    "choices": ["考古学者", "音楽家", "建築家", "弁護士"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "A famous architect designed this library.",
+        "ja": "有名な建築家がこの図書館を設計した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0469",
+    "type": "word",
+    "level": 600,
+    "prompt": "ban",
+    "choices": ["許可する", "縛る", "提案する", "禁止する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Smoking is banned in this building.",
+        "ja": "この建物では喫煙が禁止されている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0470",
+    "type": "word",
+    "level": 600,
+    "prompt": "behavior",
+    "choices": ["信念", "行動", "利益", "背景"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The survey studies the behavior of online shoppers.",
+        "ja": "その調査はネットで買い物をする人の行動を調べている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0471",
+    "type": "word",
+    "level": 600,
+    "prompt": "capacity",
+    "choices": ["収容能力", "首都", "能率", "注意"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The hall has a capacity of 500 people.",
+        "ja": "そのホールの収容能力は500人だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0472",
+    "type": "word",
+    "level": 600,
+    "prompt": "certificate",
+    "choices": ["請求書", "証明書", "招待状", "辞表"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "You will receive a certificate after the course.",
+        "ja": "講座のあとに修了証明書を受け取ります。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0473",
+    "type": "word",
+    "level": 600,
+    "prompt": "combine",
+    "choices": ["分ける", "比べる", "組み合わせる", "登る"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The new device combines a phone with a camera.",
+        "ja": "新しい機器は電話とカメラを組み合わせたものだ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0474",
+    "type": "word",
+    "level": 600,
+    "prompt": "concentrate",
+    "choices": ["集中する", "感謝する", "翻訳する", "散らかす"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "I cannot concentrate because of the noise.",
+        "ja": "騒音のせいで集中できない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0475",
+    "type": "word",
+    "level": 600,
+    "prompt": "conduct",
+    "choices": ["中止する", "乾かす", "推測する", "実施する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "We conduct a customer survey every year.",
+        "ja": "私たちは毎年、顧客調査を実施している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0476",
+    "type": "word",
+    "level": 600,
+    "prompt": "considerable",
+    "choices": ["わずかな", "思いやりのある", "無料の", "かなりの"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The project took a considerable amount of time.",
+        "ja": "その事業にはかなりの時間がかかった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0477",
+    "type": "word",
+    "level": 600,
+    "prompt": "decade",
+    "choices": ["10年間", "100年間", "1週間", "半年"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The shop has been here for over a decade.",
+        "ja": "その店は10年以上ここにある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0478",
+    "type": "word",
+    "level": 600,
+    "prompt": "enormous",
+    "choices": ["ごく小さい", "巨大な", "普通の", "安全な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The company built an enormous factory near the port.",
+        "ja": "その会社は港の近くに巨大な工場を建てた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0479",
+    "type": "word",
+    "level": 600,
+    "prompt": "frequently",
+    "choices": ["まれに", "率直に", "頻繁に", "静かに"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "副詞",
+      "example": {
+        "en": "The printer breaks down frequently.",
+        "ja": "その印刷機は頻繁に故障する。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0480",
+    "type": "word",
+    "level": 600,
+    "prompt": "inspire",
+    "choices": ["検査する", "奮い立たせる", "失望させる", "吸収する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Her speech inspired many young workers.",
+        "ja": "彼女の演説は多くの若い社員を奮い立たせた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0481",
+    "type": "word",
+    "level": 600,
+    "prompt": "pedestrian",
+    "choices": ["運転手", "小児科医", "歩行者", "住民"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "This street is for pedestrians only.",
+        "ja": "この通りは歩行者専用だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0482",
+    "type": "word",
+    "level": 600,
+    "prompt": "ruin",
+    "choices": ["修復する", "支配する", "準備する", "台無しにする"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The heavy rain ruined our outdoor event.",
+        "ja": "大雨が屋外の催しを台無しにした。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0483",
+    "type": "word",
+    "level": 600,
+    "prompt": "vacant",
+    "choices": ["空いている", "使用中の", "汚れた", "高層の"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "There is a vacant office on the second floor.",
+        "ja": "2階に空いている事務所がある。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
