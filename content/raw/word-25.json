@@ -1,0 +1,402 @@
+[
+  {
+    "id": "w-0484",
+    "type": "word",
+    "level": 700,
+    "prompt": "advocate",
+    "choices": ["提唱する", "反対する", "延期する", "翻訳する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The group advocates flexible working hours.",
+        "ja": "その団体は柔軟な勤務時間を提唱している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0485",
+    "type": "word",
+    "level": 700,
+    "prompt": "allege",
+    "choices": ["証明する", "撤回する", "和らげる", "主張する"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The customer alleges that the product was broken.",
+        "ja": "顧客は製品が壊れていたと主張している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0486",
+    "type": "word",
+    "level": 700,
+    "prompt": "aspire",
+    "choices": ["断念する", "呼吸する", "熱望する", "軽蔑する"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "She aspires to become a company president.",
+        "ja": "彼女は社長になることを熱望している。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0487",
+    "type": "word",
+    "level": 700,
+    "prompt": "coincide",
+    "choices": ["衝突を避ける", "同時に起こる", "偽造する", "説得する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The sale coincides with the national holiday.",
+        "ja": "そのセールは国の祝日と重なる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0488",
+    "type": "word",
+    "level": 700,
+    "prompt": "contaminate",
+    "choices": ["浄化する", "汚染する", "含む", "封鎖する"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "The river was contaminated by factory waste.",
+        "ja": "その川は工場の廃棄物で汚染された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0489",
+    "type": "word",
+    "level": 700,
+    "prompt": "criterion",
+    "choices": ["批評家", "犯罪", "例外", "基準"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Price is not the only criterion for choosing a supplier.",
+        "ja": "価格は仕入れ先を選ぶ唯一の基準ではない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0490",
+    "type": "word",
+    "level": 700,
+    "prompt": "dispatch",
+    "choices": ["派遣する", "呼び戻す", "解雇する", "展示する"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "A repair team was dispatched to the site.",
+        "ja": "修理班が現場に派遣された。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0491",
+    "type": "word",
+    "level": 700,
+    "prompt": "dispose",
+    "choices": ["保管する", "公開する", "処分する", "組み立てる"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Please dispose of old batteries properly.",
+        "ja": "古い電池は適切に処分してください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0492",
+    "type": "word",
+    "level": 700,
+    "prompt": "elaborate",
+    "choices": ["簡素な", "協力的な", "疲れ切った", "手の込んだ"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The designer prepared an elaborate window display.",
+        "ja": "デザイナーは手の込んだショーウインドーの飾り付けを用意した。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0493",
+    "type": "word",
+    "level": 700,
+    "prompt": "excerpt",
+    "choices": ["専門家", "抜粋", "例外", "全文"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The magazine printed an excerpt from her new book.",
+        "ja": "その雑誌は彼女の新刊からの抜粋を載せた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0494",
+    "type": "word",
+    "level": 700,
+    "prompt": "inevitable",
+    "choices": ["避けられない", "信じられない", "目に見えない", "貴重な"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "A price increase is inevitable this year.",
+        "ja": "今年の値上げは避けられない。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0495",
+    "type": "word",
+    "level": 700,
+    "prompt": "legitimate",
+    "choices": ["違法な", "読みやすい", "正当な", "文学的な"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "He had a legitimate reason for being late.",
+        "ja": "彼には遅刻の正当な理由があった。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0496",
+    "type": "word",
+    "level": 700,
+    "prompt": "morale",
+    "choices": ["士気", "道徳の授業", "給料", "記憶"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "The bonus improved employee morale.",
+        "ja": "賞与は従業員の士気を高めた。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0497",
+    "type": "word",
+    "level": 700,
+    "prompt": "ongoing",
+    "choices": ["終了した", "進行中の", "外向的な", "今後の"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The repairs on the third floor are ongoing.",
+        "ja": "3階の修理は進行中だ。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0498",
+    "type": "word",
+    "level": 700,
+    "prompt": "renowned",
+    "choices": ["無名の", "改装された", "更新された", "名高い"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The chef is renowned for his desserts.",
+        "ja": "その料理長はデザートで名高い。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0499",
+    "type": "word",
+    "level": 700,
+    "prompt": "reside",
+    "choices": ["辞任する", "抵抗する", "居住する", "引っ越す"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "動詞",
+      "example": {
+        "en": "Most of our customers reside in the suburbs.",
+        "ja": "当社の顧客のほとんどは郊外に住んでいる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0500",
+    "type": "word",
+    "level": 700,
+    "prompt": "robust",
+    "choices": ["弱々しい", "力強い", "強盗の", "不安定な"],
+    "answer": 1,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The country has a robust economy.",
+        "ja": "その国の経済は力強い。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0501",
+    "type": "word",
+    "level": 700,
+    "prompt": "sequence",
+    "choices": ["順序", "結果", "秘密", "文章"],
+    "answer": 0,
+    "explanation": {
+      "partOfSpeech": "名詞",
+      "example": {
+        "en": "Follow the steps in the correct sequence.",
+        "ja": "正しい順序で手順に従ってください。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0502",
+    "type": "word",
+    "level": 700,
+    "prompt": "spacious",
+    "choices": ["窮屈な", "特別な", "宇宙の", "広々とした"],
+    "answer": 3,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "The new office is bright and spacious.",
+        "ja": "新しい事務所は明るく広々としている。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "w-0503",
+    "type": "word",
+    "level": 700,
+    "prompt": "versatile",
+    "choices": ["単調な", "垂直の", "用途の広い", "壊れやすい"],
+    "answer": 2,
+    "explanation": {
+      "partOfSpeech": "形容詞",
+      "example": {
+        "en": "This versatile tool can cut wood and metal.",
+        "ja": "この用途の広い道具は木も金属も切れる。"
+      }
+    },
+    "quality": {
+      "generatedBy": "claude",
+      "crossChecked": false,
+      "humanReviewed": false
+    }
+  }
+]
